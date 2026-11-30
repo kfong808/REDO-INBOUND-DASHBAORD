@@ -1,27 +1,60 @@
 {
-  "updated": "2026-11-30T04:59:05.876278+00:00",
+  "updated": "2026-11-30T16:35:52.194441+00:00",
   "items": [
     {
-      "title": "The Agentic Commerce Dilemma, Startup Funding Tanks & More - Inc42",
+      "title": "Why Agentic Commerce Needs More Than a Checkout Button - Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaV84MFJwX3FiblhVWl9paVYxNE5HdEpOdi1DYjFSeVEtR0N1QmJ0SWktR3FKNFllWTRtVndBMVVLcG5tY1FkaGtxTlljVlpXOHJXaExSZ09sb1o4YVh3OUFuSjNlOEdISXF6cVRtOG1ldDZ6alNtMDNKVFBVcmNtb0V3?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Mon, 30 Nov 2026 15:41:20 GMT",
+      "summary": "Why Agentic Commerce Needs More Than a Checkout Button &nbsp;&nbsp; Unite.AI",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1796053280.0
+    },
+    {
+      "title": "AI Shopping Agents Are Starting To Buy: What Websites Need For 2027 - Search Engine Journal",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNW53QjRjWlF2eVBHSjE3elJGc2pkRXpkaGd3cTN0MXREQUhmQVRlbElEMDBLRDVWOWdpM1RTYm90VTAwTGJMTVhrQ2R4cTJrR0doM250UU4tTFZaMDAwajBlVnpnd3pMSVNEOXJOX3FyMVJ4eEZoX2lMWWloUHlfZVowZE14WFFuVEREYkU4NEI5OXRTblBNVUQ5aXZkQ05mdjRr?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Mon, 30 Nov 2026 13:00:48 GMT",
+      "summary": "AI Shopping Agents Are Starting To Buy: What Websites Need For 2027 &nbsp;&nbsp; Search Engine Journal",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1796043648.0
+    },
+    {
+      "title": "Klaviyo Co-Founder & CEO Andrew Bialecki on holiday sales and AI shopping - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUhpdnoxRExPaHVCc2poMEsxS2J6eFRjMUpNVHJ4N3FqVG5YY0VJZHVXQm84OW1UampzQ0hNZUVSdHQtVk1nZ1VMa1FoNnBpV2prWWRZeTF2QlBiMm9namxIcENOZm5uVDM3bFpKbmlod3NhNnk2Z1V0VEhtdWE4UUx0cHR0Wl9QQ29zU2U3YnBZXzg1b1NmM3dwMGNsczZIbGhKbW5fTXpOQ25fX1RZMDZYMTI?oc=5",
+      "source": "Google News: Klaviyo",
+      "published": "Mon, 30 Nov 2026 12:18:24 GMT",
+      "summary": "Klaviyo Co-Founder & CEO Andrew Bialecki on holiday sales and AI shopping &nbsp;&nbsp; CNBC",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1796041104.0
+    },
+    {
+      "title": "Agentic Commerce Clash: Why AI Shopping Agents Are Reshaping BFCM 2026 While Human Buyers Guard the Checkout + Video - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBBWUEydUNqSU9uVUhzWEU2eDhzSlJId1BiZUJ1WS1jQ0pBTmpfcEJCMjZyMXoxOGswN1pJ?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Mon, 30 Nov 2026 03:53:27 GMT",
+      "summary": "Agentic Commerce Clash: Why AI Shopping Agents Are Reshaping BFCM 2026 While Human Buyers Guard the Checkout + Video &nbsp;&nbsp; Howl.Link",
+      "classification": "opportunity",
+      "confidence": "high",
+      "reasoning": "Matched: agentic commerce, ai shopping",
+      "published_ts": 1796010807.0
+    },
+    {
+      "title": "The Agentic Commerce Catch-22, Weekly Funding Rundown & More - Inc42",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU1VKc3dSUHJ2YmsyUjF6Mkw5aU8tbnNMMnlfTWpTUXNTMWtoZ0lhTV9LSUdYZFo4TW5mdEd5NE0zZkNfQ2kyYnBlUHVKNU9WeFNCUnVjenQzQVpMaS11OTNNdVhrVXJ6MW1KTDRwOVZLY1gzdjh1X1Bsb19IMnlKQklLNFNLR1VO?oc=5",
       "source": "Google News: agentic commerce",
       "published": "Mon, 30 Nov 2026 02:30:11 GMT",
-      "summary": "The Agentic Commerce Dilemma, Startup Funding Tanks & More &nbsp;&nbsp; Inc42",
+      "summary": "The Agentic Commerce Catch-22, Weekly Funding Rundown & More &nbsp;&nbsp; Inc42",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1796005811.0
-    },
-    {
-      "title": "Cyber Monday 2026: Amazon, Alphabet, Shopify, Visa Could Win From AI Shopping Shift, Says Luke Lango - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQR182cmhUME5IcGVWQ21CcWRJemZ0alptMEY4ZV9DU25Pc0UzOWFtRTVaNDJkS1M1eWJrMW1idzVGbmlwZTJaRkhTVmlCdzVyYWhMU1BFVlZZS0E4SEplNU45Z21TbDEtNVdNdTJGTDJlbVVfRERmRTk4N0ZIYnU3T3ZHZmxfWXNPalNVTWdlWmpTNjZ4Tm1MbEFfRDQ0RzY5YXN2Q29ONk1ic0swOU1tSThmSlRuM0JHSmNnZDNQZVBqYjZIRXNhWDdmMjBwN3p6X0plOEs2RzQ4OVJNeDZVdFB6Y3NYUjQ?oc=5",
-      "source": "Google News: Shopify",
-      "published": "Sun, 29 Nov 2026 13:30:07 GMT",
-      "summary": "Cyber Monday 2026: Amazon, Alphabet, Shopify, Visa Could Win From AI Shopping Shift, Says Luke Lango &nbsp;&nbsp; Benzinga",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1795959007.0
     },
     {
       "title": "Lessons from AI Shopping Thus Far",
@@ -33,6 +66,17 @@
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1795946430.0
+    },
+    {
+      "title": "Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNUU4Yk5rZHFSRWhEZXNaNmg0TlFXbUhmV2FDNTlqYlowV3JkSDlpQnEwUW8tT3NwdGVEX204TFNrZFNBR0N0RUZUd3F3bHhXRkVWUU1XTEpPb0NYY2J5aGNXNjhGUWhQVTdUekd3VmY2dXBKWElqVHpST3VJYWNwT0ZGU1hqNVQ3bE13d1Y4aHFvNF9WRUYtWGFYR1lFd1RpWTBz?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Sat, 28 Nov 2026 20:18:00 GMT",
+      "summary": "Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges &nbsp;&nbsp; Yahoo Finance",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1795897080.0
     },
     {
       "title": "TrueLayer and Papa Johns Pit Pay by Bank Against Cards in Agentic Commerce - PYMNTS.com",
@@ -81,24 +125,13 @@
     {
       "title": "Black Friday will put AI shopping agents to the test. Consumers aren’t buying it yet - Fortune",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVEU4blA5ZW44bFZfcHR4NjVVODA4bjdIaEw3eXg5WW5Vc0hLT1VQaUtQWThPbjV0OG9HQUp2MUEwemJHQTZSWk9rSlJndHJib2t0UG91WHUxZmhzSUVCeEh5TFE2M2VqY3lMdk1nc0draW5xS3Rrc1pQOXlrVjhtRWV4amQwQQ?oc=5",
-      "source": "Google News: agentic commerce",
+      "source": "Google News: AI shopping agent",
       "published": "Fri, 27 Nov 2026 08:00:00 GMT",
       "summary": "Black Friday will put AI shopping agents to the test. Consumers aren’t buying it yet &nbsp;&nbsp; Fortune",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1795766400.0
-    },
-    {
-      "title": "Digital regulators looking at agentic commerce - Lewis Silkin",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEI1cENEWEU3cFEzbU9UUXpmdHAtelFybmVoRWZ0M1hvWTdlX3F1SWVYTmhyeGZrNkxQU2k3SmY5RFZndVRBVExSNThNUzg5V0JFNWdJVGVLdF9oSkc3Xy1TaVNTU29vU2Yyemp3dnZvU2ZmZXVndU9ub1FFZklOVDV2c0NJRmZYUDVHV3pZNWh1d2ZUSUFqc21ncXRSemlIcThzTg?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Fri, 27 Nov 2026 03:18:06 GMT",
-      "summary": "Digital regulators looking at agentic commerce &nbsp;&nbsp; Lewis Silkin",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1795749486.0
     },
     {
       "title": "Your AI shopping agent may not spot a fake online store this Black Friday - CBS News",
@@ -112,28 +145,6 @@
       "published_ts": 1795707900.0
     },
     {
-      "title": "Singapore-based Debia partners with Mastercard to pilot agentic commerce - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNjBBVGpicmxBQ1Zwa190WWZOOFBfYWh4S2ZHMG1uSEpaVG1wSVlNNWc2b256RDF6UTUycW1OMDBQZi0wR0JNRlBhemY3cUJLOHVRZjBxZExVUURfU3M4SjJmYUpSajljNjcycWZES0pqQjItVWlSQ0FIdVhPM1h2LVlJVEFvZkQ2RXdzS2ZWSTg?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Thu, 26 Nov 2026 07:54:00 GMT",
-      "summary": "Singapore-based Debia partners with Mastercard to pilot agentic commerce &nbsp;&nbsp; Yahoo Finance",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1795679640.0
-    },
-    {
-      "title": "Amazon and Meta are in talks to end the block on Meta's AI shopping agent Muse in Amazon's online store. - The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeGo2RnJ1SlhabnBnTlp1d2lkcEFsVG51Qy1mQmVlbnlDcnVOdEpFd0lEdTdseHBsXzVaSFZQdEU2dElWWUVyWjVEWVNkd1g1bW5lTE12UDN4Z0h4dV9rWDFJN1hNbEFaVE5idmdTUkFLWDVsQkhqY1hGWWJKem1iSVVydXpPUWtLbmd2SHpCUzVNWXNSUHF6Q0l3UEU5dnk3TkJuSHlXeDNDR2gwUnBuaUtKeDNRWU5qanZnWUxSUV9EcHB3?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Wed, 25 Nov 2026 16:44:37 GMT",
-      "summary": "Amazon and Meta are in talks to end the block on Meta's AI shopping agent Muse in Amazon's online store. &nbsp;&nbsp; The Decoder",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1795625077.0
-    },
-    {
       "title": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? - ClickPost",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JVTVMYkpjVHNQQjFQTG5kZ1ltQVZ6WDdDZ0M2N0xTVHJPWE03RmlJTUR3ZXZEai1SUTRHSkxjZzBGNkhEa1UxYTlTbi1XTkhicjQtYmc5MHpweXYtMkc2dl8wRjl0dw?oc=5",
       "source": "Google News: Narvar",
@@ -145,26 +156,15 @@
       "published_ts": 1795621492.0
     },
     {
-      "title": "Amazon and Meta are negotiating the future of AI shopping. Consumers aren't quite there yet. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQU19jRHZ4WVFEZFZDcXo1OC02WUhsYVByc1VCeWRLVzRyMFluLW1zOHJtWEV2SDRJR1NCc3BVaWZoQWM3Y014OE1KdjV3blR1TlhJUkUxZFdYdnE0OTQ1TS1LcXA5S3NNRS1idFBpR1pYZktmbTlZNjJubHEtUlJOelZwcTlENEI3dmZ4SkV3Q1JpS05LWlduVDNfQlU3LTdmQWlxcW5FRDNjMFNqenFrWnlkNzFnZEw0Tng1NXA4OEEybmt0ZVlFOHBLajBVNnRJc3pNZjIzaXF6ZHlydDBuQnJiUQ?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Wed, 25 Nov 2026 14:42:15 GMT",
-      "summary": "Amazon and Meta are negotiating the future of AI shopping. Consumers aren't quite there yet. &nbsp;&nbsp; Yahoo Finance",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1795617735.0
-    },
-    {
-      "title": "How CPGs Can Prepare for the Rise of Agentic Commerce - Consumer Goods Technology",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1XN0ZQZ25SN212YXBPbXNUNEJxQ0VPaU1uMndldGk1T1U4a2QyaGNyMHBwVGRybl94Nkl3dnFmUU13WFMxUU90dkhxSWRjeWw1VGZCRWpDandNYlVreGhQaWJhQ09VaU5tVUNQdWpJUmRrLXdQUXd3?oc=5",
+      "title": "What Is Agentic Commerce and Why Does It Matter? - The American Action Forum",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSnJIcl9fSXp2LVp2RWJsZ3JCZHpHbktpREZ0LWhxMkRsdXFNVW5XaDZGaVExekxvdmZQN3VzTGpUSUZmTjF1ek9YYkh0U0ZsZFF0SHBiQkJLazAtX0xWcDhsSTctdVZ3cWl1c0l0bzdFYWZxMWoxbTBRaEVMeXg5U09zZ1I5MmRoZ0E3aFhyNk15NGxuMnc4?oc=5",
       "source": "Google News: agentic commerce",
-      "published": "Wed, 25 Nov 2026 14:10:49 GMT",
-      "summary": "How CPGs Can Prepare for the Rise of Agentic Commerce &nbsp;&nbsp; Consumer Goods Technology",
+      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
+      "summary": "What Is Agentic Commerce and Why Does It Matter? &nbsp;&nbsp; The American Action Forum",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
-      "published_ts": 1795615849.0
+      "published_ts": 1794902400.0
     },
     {
       "title": "EXCLUSIVE: Amazon’s plan to own the world’s product data and fight AI shopping agents - Reuters",
@@ -187,17 +187,6 @@
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1794410034.0
-    },
-    {
-      "title": "Agentic Commerce on Shopify: How It Works (2027) - Shopify",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xRGg2YjlxbHgySXF6ZXRBV3RUSFlVZVBNSDVyUWRrMDRQUjdnUzh6WnhCUmVPeWRVMXVpOEpYUklWRnV5UzROMTBjSmRub1JGNjlqWEs2SFpFQThVWHJmM1NBNXhoZw?oc=5",
-      "source": "Google News: Shopify",
-      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
-      "summary": "Agentic Commerce on Shopify: How It Works (2027) &nbsp;&nbsp; Shopify",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1794384000.0
     },
     {
       "title": "Branded Tracking Page: Redefining the Post-Purchase Journey in 2026 - ClickPost",
@@ -242,17 +231,6 @@
       "confidence": "medium",
       "reasoning": "Matched: post-purchase",
       "published_ts": 1792479600.0
-    },
-    {
-      "title": "American Express Publishes Intent Intelligence Framework for Trusted Agentic Commerce - American Express",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV2NYaktManBjYzl3a2xyQWM2V29JN2t6a0xwVWQtOFRjNnVkMHFHOUFQay1mT0lLMkc4LU5XV1ZZaUY1SUx5Z0xWZWJ4MnBLS1ZkOUxXWS01YUtJZ0xHbDJsYjVaWHU2d3BnV1ByWTZ5VW9HNDFyZWU3Zzg3ZmhfZ0JTTjRaWGNEWnZXV3ZicjQ0WDhsSlB5bHVOejctNlZYZUMyQng4V2NDZXcyWjRyT1U5cEVpNzg?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "summary": "American Express Publishes Intent Intelligence Framework for Trusted Agentic Commerce &nbsp;&nbsp; American Express",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1791874800.0
     },
     {
       "title": "Post-Purchase Experience: Best Practices for Ecommerce - Salesforce",
@@ -343,6 +321,17 @@
       "published_ts": 1795957991.0
     },
     {
+      "title": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers - The Clarion-Ledger",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRWRXUXRlSjExdXBvYklUeUVQV0JIT1dvWm93RENaa1V6aWRJOE4yRjF2bmEyQTlCWVM0d3ZBVFNwSFc3ZUp4clF0cHM4Z2gwZFBRQTF1VmlfSTh3T0hFOHhwcUdKZEMyRE0xVThCcXhBZlZmYkpkVy1hR3NZXzN3NmNxeHBqcGZrZWlHU3RGNUNGNDNHek9zM0tIU1RpOXhZSklWczFSbkhZdzJ4VDN0WWZ3aTI0a2hNMllucmw4QnJCNS0zWnluR25Oczc1ZHhpZzR0OV94ME9LbHZxR3VCcTBZSDU?oc=5",
+      "source": "Google News: ShipStation",
+      "published": "Fri, 27 Nov 2026 14:31:07 GMT",
+      "summary": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers &nbsp;&nbsp; The Clarion-Ledger",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Shipstation + launches",
+      "published_ts": 1795789867.0
+    },
+    {
       "title": "Attentive MCP Launches on Snowflake Marketplace - Destination CRM",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeXpnb3IyQm5DX1hlTUVNeFE0UGNvREVmM19ERDdpYUVfMXR4RWdaOHNwUmFCWDNKb1NuUmlmclBWeTdDVmpOaUFJRHFNdlZMY0FJNjdyU0Z0TmNyZnBWaHVOVmVQQl9ZQjBHWm9SclhIaElmRGdMNGpsWW1BY09Ea0JzdWRFYmd0Rk5KNVVRdXpvXzNER1NCQVMtSExvaVJyMVdjaFpmZ0xjQjNtNnNPYU9BbVVMNGNTaE5Rakp2aDlyWkdXRGFV?oc=5",
       "source": "Google News: Attentive",
@@ -363,17 +352,6 @@
       "confidence": "medium",
       "reasoning": "Attentive + launches",
       "published_ts": 1795442400.0
-    },
-    {
-      "title": "Italy's Bending Spoons to buy Mailchimp for €3.35bn - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmtXV083T3M1Mk80bjgxSlJVWjJQQUVsbTdEY2YtbVVmb0dnZWFCWEt3QjYwdXJYLUNBNG1SSjhDbnBNLXhZSDFHWFpJejEyamJpbjJpNE5OVk5oaVROblZDNjJwOVRQdTJTdU51Z05EbDhmWjVmUUJlODEzQzc1NzVweUFjdVhTemFmdUIxLTdUVG1IVTVFQmJpeDNnajl0?oc=5",
-      "source": "Google News: Mailchimp",
-      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "summary": "Italy's Bending Spoons to buy Mailchimp for €3.35bn &nbsp;&nbsp; Euronews.com",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Mailchimp",
-      "published_ts": 1795161600.0
     },
     {
       "title": "Yotpo Launches Sampling to Help Brands Bring New Products to Market With Reviews Already in Place - mykxlg.com",
@@ -431,6 +409,17 @@
       "published_ts": 1793170800.0
     },
     {
+      "title": "This Week in Retail: Zendaya × On Pop-Ups, Omnisend Tracks Holiday Spending, Dwyane Wade Joins REVOLVE, Lacoste’s Foundation Activations, Golden Goose’s Padel Launch, and AMIRI’s Barcelona Wardrobe - RETAILBOSS | Substack",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56SURKV0VuanZrSDFDckNObjd5anM3NzRZbzZpQm9kRjY5R3ZRZGRoVFdzYzlfQmV6dE1Icll1dXFwbEdWWmk5M1hQUi1wVnA3N2k2YWloMEstaW94UXdoUG13bURtaDA2ei15OGNySVZOaEM4bTlB?oc=5",
+      "source": "Google News: Omnisend",
+      "published": "Thu, 22 Oct 2026 07:00:00 GMT",
+      "summary": "This Week in Retail: Zendaya × On Pop-Ups, Omnisend Tracks Holiday Spending, Dwyane Wade Joins REVOLVE, Lacoste’s Foundation Activations, Golden Goose’s Padel Launch, and AMIRI’s Barcelona Wardrobe &nbsp;&nbsp; RETAILBOSS | Substack",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Omnisend",
+      "published_ts": 1792652400.0
+    },
+    {
       "title": "Yotpo Discover Helps Ecommerce Brands Influence How AI Recommends Their Products - Winchester News Gazette",
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPa19lMHRZSFRxYm44Y3dOeHlPQTZ1b2FoeXMxby1GVktJOTZERHBzUmJnQ0NjU1h0RElheDhMN2FhWk5ueDc4bnJLQ194SlEyTUhRUm1hbXlYeHV0YnpLY2YwaDcwWkpDa001b2xZeWhuS1pTSE40V2pJUlVXWUQzbEZlVl9sbkVWb0dySVBxVnhza0dFTW5pQTZRdHJtbDBKQTJFaXhhTzBqRm9abkRkZGVielVKb3Q4cDZnNl9UcEdsNkdjQXNTQ0xqU1NMMTJKaUlRd1JxNGZVSi1OUUlLdkxLb0tUWjRVbDV5cHhaYWhvZEZHZDYwQWMwekdJYk5HOXRVZUdhWnMwcVNrd2pfOHB6UmU4bWVkc3k1ZVdOTG9GbnVlYmc?oc=5",
       "source": "Google News: Yotpo",
@@ -451,6 +440,28 @@
       "confidence": "low",
       "reasoning": "Mentions Loop Returns",
       "published_ts": 1792135681.0
+    },
+    {
+      "title": "E-commerce facilitator ShipStation eyes major global expansion - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYkxzMk9JYUFlMnhPY3RkR1B1LXphOUYxZS10TXE1RmowcmZsS2NydXlMQlNWbHZQSEhOVWE0ME9KYVdOYUl1U29VOTIzWUNfS0tCYk5GbnNLMzRmYXA1RFdLdzhza1dDdlBzWWJYWVQ4eXVNY3hzUzlmXzNUNnR5VnZzT3hIdnN2MTNIWXlPQTY3ZEdBNVppelllOGU?oc=5",
+      "source": "Google News: ShipStation",
+      "published": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "summary": "E-commerce facilitator ShipStation eyes major global expansion &nbsp;&nbsp; FreightWaves",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Shipstation + expansion",
+      "published_ts": 1788850800.0
+    },
+    {
+      "title": "ShipStation LTL Launch: The Time-Saving Play for SMBs - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekRlTjg0MUVGOEUxQW9tNWlwQ2t4TzFvRF9TTEtzR1VSYVM2SU03M25oZ2NJZWJTTG85MThRSWFxVmFyVkh2Qm56QjNpMjdIVVBDMkRKTDRUVGlma1BvSU1mX2xCNjFNMklZUkxsc2lEaUVSZWVsQ0RJOWdaYkZ3Rk1jSGhJemRwZ0dtT1ZScw?oc=5",
+      "source": "Google News: ShipStation",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "summary": "ShipStation LTL Launch: The Time-Saving Play for SMBs &nbsp;&nbsp; FreightWaves",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Shipstation",
+      "published_ts": 1788418800.0
     },
     {
       "title": "Learn how to rank in ChatGPT with Yotpo Discover today - London Business News",
@@ -530,6 +541,17 @@
       "published_ts": 1780988400.0
     },
     {
+      "title": "Gear Break: Meteorological Spring — Tifosi Narvar, BMC Timemachine Mpc., LOOK 795 Blade RS, Basso Palta III, Continental Terra Competition, Giro Eclipse Pro - PezCycling News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc21MZUthNmhtSkM1cnVVYnA3NVFUcnlvSkpIaU0tNXJwT3BPN045ckdKUFBZQmpoNWFHVnVOSFJTOTB4bktMMzI3SEhjeG5YeXg0eEx6dUtCYmswZ1pOa3Zmb1hiVVJKUmZEc0M0WlAzM3VPT3VSY2lSVVB2WjBrcVp0WnV3MVVmbWlFMG9malQ2Z0dTY3pWX3FtMzRxaWlMMFptV1poZC1LZVlfeG15YkFGYW5LSTJPQXZHSzZkd2wzYmJKbzk1WA?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Fri, 27 Feb 2026 08:00:00 GMT",
+      "summary": "Gear Break: Meteorological Spring — Tifosi Narvar, BMC Timemachine Mpc., LOOK 795 Blade RS, Basso Palta III, Continental Terra Competition, Giro Eclipse Pro &nbsp;&nbsp; PezCycling News",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Narvar",
+      "published_ts": 1772179200.0
+    },
+    {
       "title": "New Omnisend Report Shows eCommerce Shift Toward High-Intent Engagement in 2025 - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXhybTFhVVdQS1ZZVnpwczlpQVAtRGJtRGxwRHVnVzAxY1lrRHBjM0JYNFJGOXlLQS1QVzJfM1pMUDY4S2xrS1MzeDdwMTlHejgxTl9EWUEza0JKaXRHRHpiZ212X2FQRzNjSlNCb2VHbVN3Z3JvOUZ2TVY5Tk16UklqU3llcXljSDQ0?oc=5",
       "source": "Google News: Omnisend",
@@ -561,25 +583,14 @@
       "confidence": "medium",
       "reasoning": "Narvar + launches",
       "published_ts": 1646640000.0
-    },
-    {
-      "title": "Post-purchase firm Narvar raises $30M - Retail Dive",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUWE1d2V5bF9GazRHODdJNmRIcjd4bUpoZll3S19oM0NOUk1NRmsxRWlTV2puTllvY2Z2eFNlS1dFMlkxVVNJQVd0ZWJfaVF4R1lfaUh1NGNGWEJPZlFLa25iRkwwNTlVMHZUYjh5Z2FfZUpiQTBjOXNpci1aNW9Wbkt3?oc=5",
-      "source": "Google News: Narvar",
-      "published": "Wed, 29 Aug 2018 07:00:00 GMT",
-      "summary": "Post-purchase firm Narvar raises $30M &nbsp;&nbsp; Retail Dive",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Narvar + raises",
-      "published_ts": 1535526000.0
     }
   ],
   "stats": {
-    "total_fetched": 248,
-    "kept": 52,
-    "opportunities": 30,
-    "threats": 22,
+    "total_fetched": 249,
+    "kept": 53,
+    "opportunities": 28,
+    "threats": 25,
     "classifier_mode": "keyword",
-    "runtime_seconds": 10.1
+    "runtime_seconds": 10.4
   }
 }
