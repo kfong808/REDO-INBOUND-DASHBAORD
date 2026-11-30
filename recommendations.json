@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T19:04:36.047773+00:00",
+  "generated": "2026-11-30T23:58:00.135853+00:00",
   "recommendations": [],
   "status": "no_recommendations",
   "reason": "ANTHROPIC_API_KEY is not set. Add it to GitHub Secrets to enable AI-generated recommendations. See the README for instructions."
