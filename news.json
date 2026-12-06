@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T02:51:10.206729+00:00",
+  "updated": "2026-12-06T11:06:43.331312+00:00",
   "items": [
     {
       "title": "Shopify’s BFCM 2026: Agentic Commerce Crosses the Revenue Threshold - The Futurum Group",
@@ -112,17 +112,6 @@
       "published_ts": 1796169660.0
     },
     {
-      "title": "Perplexity fends off some claims in Amazon lawsuit over AI shopping agents - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUGxMSnpvMVpXVVVwRE5hVHNta25XYVNWXzJON0stcGx5a19SREE3ZVVUTE9hbmJXaXhyano0bnZSWjliZFROUUFhVmlTRHhUU0I1eGJIR09HRWQ0Z1RkX1BLYzk5TlV4RWRwNlRmeHVlc2hRYnJEcFpLSXNUT3VCeTI3Y0NvZkg1eGN4a2dQemhSUzhjN2tXZWlidmExTnJNOTBleDFjcUhGaFp6UEszRVRlaDNZUDJLSHRxRHRpQjFKZw?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Tue, 01 Dec 2026 17:00:08 GMT",
-      "summary": "Perplexity fends off some claims in Amazon lawsuit over AI shopping agents &nbsp;&nbsp; Reuters",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1796144408.0
-    },
-    {
       "title": "5 layers that could make or break trust in agentic commerce - Tearsheet",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSlpiOGNENzdqOXk5VEIzUVhrMlRJTXhSY2dzR3VFcWYtRll6YS1Ja0JQQmlublJzbUZ4ekhYaVEydjNZaE1GS3pJQ0ZfX25yakowYU52eVdqWkliRGc2ZUFub3FUdUZWQXpqSC1YRXY0YXlzWEtPRlR2eGFIMy1yVkRiN3dPbGVhdTdMeC04REpuQlU5Rmw3OVpybw?oc=5",
       "source": "Google News: agentic commerce",
@@ -222,6 +211,17 @@
       "published_ts": 1795161600.0
     },
     {
+      "title": "EXCLUSIVE: Amazon’s plan to own the world’s product data and fight AI shopping agents - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2FJOXhDLWZqYzRxQ3BNVGRyeDNGWGZYU0VwNm5PV09tWGVwRklHdGFQaDRGWEQwM3pBZ1g2X0lYQVFGUU9RdHhyVk9kSnhrcWxob3o2ZUVNTE5SWW5OSWtkZEVlZm83ZUdrZHJ6X1N6bjhqT2F2WWxpWXVaUGhBZldsU0N5MEhjS19yR1pJcFlDN2N4ekpfWDZmR1FPT3k4eGY0bkdEQldjVnVZX21BYlVXX0h4d1JwbFVSaQ?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "summary": "EXCLUSIVE: Amazon’s plan to own the world’s product data and fight AI shopping agents &nbsp;&nbsp; Reuters",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1794556800.0
+    },
+    {
       "title": "New Ecommerce Tools: November 11, 2026",
       "url": "https://www.practicalecommerce.com/new-ecommerce-tools-november-11-2026",
       "source": "Practical Ecommerce",
@@ -231,6 +231,28 @@
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1794410034.0
+    },
+    {
+      "title": "Branded Tracking Page: Redefining the Post-Purchase Journey in 2026 - ClickPost",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84UmM0b0JXeFJYZU1XanJiSUFFRnVtMlg1WjdmWnExXzFkd0ZFbnIwWG5wa1ZZMHVTaXNLN0VtcF9kWEZzLWppU0ZoWkpWV0pqUGFHdldUQlg3Q0JtXzlCWGlmYXRnNVJh?oc=5",
+      "source": "Google News: post-purchase ecommerce",
+      "published": "Wed, 11 Nov 2026 08:00:00 GMT",
+      "summary": "Branded Tracking Page: Redefining the Post-Purchase Journey in 2026 &nbsp;&nbsp; ClickPost",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1794384000.0
+    },
+    {
+      "title": "8 Best Post-Purchase Experience Platforms for US DTC Brands (2026) - ClickPost",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DYm5GYlVpM0FteVdIcXpPSmN3dTlub0N2OHFjeGJsRmRtazAxNDU2elZiQ2x0SE5rczFTbU94bVBnOVBscjl2UnJlMkE1VDNWMkdfS20tS2lncnZ5Q0NUTGxiZi1SNEIzV0E?oc=5",
+      "source": "Google News: post-purchase ecommerce",
+      "published": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "summary": "8 Best Post-Purchase Experience Platforms for US DTC Brands (2026) &nbsp;&nbsp; ClickPost",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1793865600.0
     },
     {
       "title": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO - Retail Technology Innovation Hub",
@@ -244,6 +266,28 @@
       "published_ts": 1792479600.0
     },
     {
+      "title": "Post-Purchase Experience: Best Practices for Ecommerce - Salesforce",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwbGZ1X2VndzRtUzdhR0J1T01JOGFnQllscmpYMXJ3ODU2Ni13TnRMR1J5UTIzaHV2blkyN1Byc3J2M3F4RjNPWHkxbVJteTh6V2E4MzRrbVhfQlA1azc4Z1lTMm9way1lcEpZc0dR?oc=5",
+      "source": "Google News: post-purchase ecommerce",
+      "published": "Tue, 25 Aug 2026 07:22:48 GMT",
+      "summary": "Post-Purchase Experience: Best Practices for Ecommerce &nbsp;&nbsp; Salesforce",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1787642568.0
+    },
+    {
+      "title": "Post-Purchase Experience and How to Turn Buyers Into Fans (2026) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9McWxXNXY1bWdhZkxNU205Rk1yRm15QzN5SWg2cmNYQzVtX2ZtZnBHU25jQVNBUEZza0gtSTRLaVNDenJFRXhheDVlamtLaGh0SHNrUDlTeFJiOXhUbnJqd2pZRHJXTGdFNUdzZDU0a3M1dkcz?oc=5",
+      "source": "Google News: post-purchase ecommerce",
+      "published": "Wed, 19 Aug 2026 07:00:00 GMT",
+      "summary": "Post-Purchase Experience and How to Turn Buyers Into Fans (2026) &nbsp;&nbsp; Shopify",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1787122800.0
+    },
+    {
       "title": "Levi (LEVI) Keeps DTC On Top As Ecommerce Growth And AI Efforts Build - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd2YzWkdmd01raGFxeHdodVpvc090NVlfUHk4NVFkVmVOWGxFMkgxemFLS2FaYXRKdDBZV3REbUlrd1FHYkRoREtZOVRXZzRpU2xRQ3Jpc3hFcWRRX0ZVY2FpTGxobVpha3dxTFV0Y2I4MXhGRFpQOElRODhScmZ0c2V6ZVZQQ1hscjQzMkVMRENWZw?oc=5",
       "source": "Google News: DTC ecommerce",
@@ -253,6 +297,39 @@
       "confidence": "medium",
       "reasoning": "Matched: ecommerce growth",
       "published_ts": 1783753200.0
+    },
+    {
+      "title": "How Shipway Is Using AI To Drive Post-Purchase Efficiency For India’s D2C Brands - Inc42",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOGxIVEwwRFcwREs4UUhlY2N6ZlVyeTJ0T0EyNEdvR1diZjZwYVk3T1dkRGZFZXNUX3ItSjNkR2IyQlB5bkhCU0Zyd2dSRG84OTlGcjdOTjk1eTRjMTJBdUFSZ29mZ3l6UjdBQ3ozUWVYZWwzM1BleVpvSDE2VThQUVlKdkJZU1pEcVRHVlNaN3ZQbExXYzJZWVdCTUJEYmtSYnVKbGgzeVRpLXM?oc=5",
+      "source": "Google News: post-purchase ecommerce",
+      "published": "Mon, 22 Jun 2026 07:00:00 GMT",
+      "summary": "How Shipway Is Using AI To Drive Post-Purchase Efficiency For India’s D2C Brands &nbsp;&nbsp; Inc42",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1782111600.0
+    },
+    {
+      "title": "Authentic Brands to use Seel’s agentic AI for post-purchase processes - Digital Commerce 360",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnR6YnFHSVR1d1prSUo5ZFpHamFfTXlSVmlJTEVNbzk2dHo2dTlHNGhfeS00NktkTmFUdkhTY255UWdTUHpzaUFnWDNYU1dLWFpBQmVnRndITVpoc2JrclJOWG9WV19aT29XVlQ2OV9KRFVqQlZZei1xZFpzb0dJaXpSOUplcHVJR2xFeDZ5UmQzZEFlREtYaNIBngFBVV95cUxQQi16dHNrV2VNS3Bnb05wT2tITjhieUpUSzBUd2toNVkxMmhwV2U5bmRZVHRNNkN4MWNIMG1CUk40YjloT2VmR0VMbXVHbkZGcm9GT3M0ZHk2SnV0R09CV0lGQlRtTkRSMkdIM0hNcGwxWGxSU0lDZnVBbUhHY3hzbDlud3dyb2pOVkhiVXBCems5c3BiR3ZON2Vub3ZQUQ?oc=5",
+      "source": "Google News: post-purchase ecommerce",
+      "published": "Wed, 04 Mar 2026 08:00:00 GMT",
+      "summary": "Authentic Brands to use Seel’s agentic AI for post-purchase processes &nbsp;&nbsp; Digital Commerce 360",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1772611200.0
+    },
+    {
+      "title": "PinchAI develops an ecommerce post-purchase risk operating system - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDNSRWxxMjk0NFhJcm9CODF1N3hCVVhXTnU1NXJpTVVmd0FvS3dERVdkWUJUQzZWenhsa0NtQTkyWkJQTVJ5WWlGYjNhQUZGbkNRRVhmVHNHd2xPRlJqRWs3OWtZVzVsTFZEYTU1eDYzX2tNTk5GeEdnOGwwVU5hX1p2Z1ptcXJSbE9DUDNCTDlFaVFTQ3RKMFY4cDhMXzRY?oc=5",
+      "source": "Google News: post-purchase ecommerce",
+      "published": "Thu, 15 Jan 2026 08:00:00 GMT",
+      "summary": "PinchAI develops an ecommerce post-purchase risk operating system &nbsp;&nbsp; FreightWaves",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1768464000.0
     },
     {
       "title": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -269,12 +346,12 @@
       "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance Singapore",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wTkJENUlJTXQ4WEVRUl81RTFCM2hNNkZQWmgzeXM0em5tb2cyUnVKalBEb05NbUNWYzAzd2IyNkpvYmhkM3ktOVJxSldBYkNSTGc?oc=5",
       "source": "Google News: Klaviyo",
-      "published": "Thu, 03 Dec 2026 23:54:43 GMT",
+      "published": "Fri, 04 Dec 2026 22:44:38 GMT",
       "summary": "Klaviyo, Inc. (KVYO) stock price, news, quote and history &nbsp;&nbsp; Yahoo Finance Singapore",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Klaviyo",
-      "published_ts": 1796342083.0
+      "published_ts": 1796424278.0
     },
     {
       "title": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers - The Des Moines Register",
@@ -352,6 +429,17 @@
       "confidence": "medium",
       "reasoning": "Attentive + acquires",
       "published_ts": 1794470400.0
+    },
+    {
+      "title": "This Week in Retail: Zendaya × On Pop-Ups, Omnisend Tracks Holiday Spending, Dwyane Wade Joins REVOLVE, Lacoste’s Foundation Activations, Golden Goose’s Padel Launch, and AMIRI’s Barcelona Wardrobe - RETAILBOSS | Substack",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56SURKV0VuanZrSDFDckNObjd5anM3NzRZbzZpQm9kRjY5R3ZRZGRoVFdzYzlfQmV6dE1Icll1dXFwbEdWWmk5M1hQUi1wVnA3N2k2YWloMEstaW94UXdoUG13bURtaDA2ei15OGNySVZOaEM4bTlB?oc=5",
+      "source": "Google News: Omnisend",
+      "published": "Thu, 22 Oct 2026 07:00:00 GMT",
+      "summary": "This Week in Retail: Zendaya × On Pop-Ups, Omnisend Tracks Holiday Spending, Dwyane Wade Joins REVOLVE, Lacoste’s Foundation Activations, Golden Goose’s Padel Launch, and AMIRI’s Barcelona Wardrobe &nbsp;&nbsp; RETAILBOSS | Substack",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Omnisend",
+      "published_ts": 1792652400.0
     },
     {
       "title": "Shop the Loop returns with student-run businesses and booths - theechonews.com",
@@ -520,11 +608,11 @@
     }
   ],
   "stats": {
-    "total_fetched": 237,
-    "kept": 47,
-    "opportunities": 23,
-    "threats": 24,
+    "total_fetched": 248,
+    "kept": 55,
+    "opportunities": 30,
+    "threats": 25,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.5
+    "runtime_seconds": 9.6
   }
 }
