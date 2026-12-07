@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:38:11.073173+00:00",
+  "updated": "2026-12-07T01:34:57.197216+00:00",
   "items": [
     {
       "title": "AI Agents Blur Ecommerce Authorization",
@@ -66,17 +66,6 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1796306175.0
-    },
-    {
-      "title": "AI shopping agents are fueling a holiday shopping boom - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHdKSDdOT3N2b2RndVhycEh4UHdNV3FBODNDNFVLUXZiMWw4bjVYWEpiT3lua0JYcWdpeFZuaHY4OHdFYWpJR2lKc0ItYUVQTjlVNzk1S05VcnVuUzR3ajU1ZzF4eWNNczJFMTZUUkFvTjQwOG1rMFRYZmxkc3FuWVVGU29OcTBUZ2o4NDExWlpwd0lyc3Nla3doczZOSm5LZjFRdGZFeE1pbnZCdi1XUjQzMFY?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Thu, 03 Dec 2026 11:00:00 GMT",
-      "summary": "AI shopping agents are fueling a holiday shopping boom &nbsp;&nbsp; Yahoo Finance",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1796295600.0
     },
     {
       "title": "Thredd Links Agentic Commerce and Stablecoins for APAC Issuers - FinanceX Magazine",
@@ -189,11 +178,11 @@
       "published_ts": 1795946430.0
     },
     {
-      "title": "Your AI shopping agent may not spot a fake online store this Black Friday - CBS News",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV1lUYlFaR2V5UTk2TGNNbEFrV1JVTHBQenVQWEhFdGJlZlJvWW5QT3dkWHd4U3dSUENCaDBPWlhlUTRtVDdEVmNhbmxXczMxWEpQSmVXVi00VHhTMTVrVHlaOGlSbk9fbG5ycnlKNThzVFdNdFJvZDhMd19UYl9xREZWczROMFk?oc=5",
+      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54ZXNvblZCUW1PNHlzZml6b1BHQ2dTUHdCSkhpQXF6Qm1PQVVWYTFMTUxwa0U3WTFhQkwzbkd2OHYtM3RHMDBMVWtWaUdrcE1mWHlKOE1fbWd2OTZPUmk2VzVEb2RBSkdwZ19WcUFNSGdyQWZWbFY3dXhxUdIBgAFBVV95cUxNVmNNVzY0S1prMG1pVmR6WjM2WmVQaEY3SnRGR3JGVFFRNktENEk3SFlvb2FwODVEaEpHZ1oxcF93NEF0Ymk3ZVRGOVRmdG1lcXJtamhhR25qNUlSNWRJUkI3YUlWTjFEOW9VOGpwMm1oejhXYU5LZUZoQTVzYWFNZQ?oc=5",
       "source": "Google News: AI shopping agent",
       "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "summary": "Your AI shopping agent may not spot a fake online store this Black Friday &nbsp;&nbsp; CBS News",
+      "summary": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth &nbsp;&nbsp; CNBC",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -209,6 +198,17 @@
       "confidence": "medium",
       "reasoning": "Matched: post-purchase",
       "published_ts": 1795621492.0
+    },
+    {
+      "title": "Amazon and Meta are negotiating the future of AI shopping. Consumers aren't quite there yet. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQU19jRHZ4WVFEZFZDcXo1OC02WUhsYVByc1VCeWRLVzRyMFluLW1zOHJtWEV2SDRJR1NCc3BVaWZoQWM3Y014OE1KdjV3blR1TlhJUkUxZFdYdnE0OTQ1TS1LcXA5S3NNRS1idFBpR1pYZktmbTlZNjJubHEtUlJOelZwcTlENEI3dmZ4SkV3Q1JpS05LWlduVDNfQlU3LTdmQWlxcW5FRDNjMFNqenFrWnlkNzFnZEw0Tng1NXA4OEEybmt0ZVlFOHBLajBVNnRJc3pNZjIzaXF6ZHlydDBuQnJiUQ?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "summary": "Amazon and Meta are negotiating the future of AI shopping. Consumers aren't quite there yet. &nbsp;&nbsp; Yahoo Finance",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1795593600.0
     },
     {
       "title": "Reality Check: Agentic Commerce in Retail - Bain & Company",
@@ -572,25 +572,14 @@
       "confidence": "medium",
       "reasoning": "Narvar + launches",
       "published_ts": 1646640000.0
-    },
-    {
-      "title": "Post-purchase firm Narvar raises $30M - Retail Dive",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUWE1d2V5bF9GazRHODdJNmRIcjd4bUpoZll3S19oM0NOUk1NRmsxRWlTV2puTllvY2Z2eFNlS1dFMlkxVVNJQVd0ZWJfaVF4R1lfaUh1NGNGWEJPZlFLa25iRkwwNTlVMHZUYjh5Z2FfZUpiQTBjOXNpci1aNW9Wbkt3?oc=5",
-      "source": "Google News: Narvar",
-      "published": "Wed, 29 Aug 2018 07:00:00 GMT",
-      "summary": "Post-purchase firm Narvar raises $30M &nbsp;&nbsp; Retail Dive",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Narvar + raises",
-      "published_ts": 1535526000.0
     }
   ],
   "stats": {
-    "total_fetched": 249,
-    "kept": 53,
+    "total_fetched": 250,
+    "kept": 52,
     "opportunities": 29,
-    "threats": 24,
+    "threats": 23,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.8
+    "runtime_seconds": 10.1
   }
 }
