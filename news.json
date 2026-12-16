@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-16T12:57:49.238207+00:00",
+  "updated": "2026-12-16T21:29:41.694651+00:00",
   "items": [
+    {
+      "title": "Spotlight on agentic commerce: Selling in an agentic world (via Passle) - Bristows",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU1hNWm1pWk9CS2JNTnotTmdBN1hwRGNob3kyeEdiSnctYUxDLTdZb1NqQXJveEY4SHRVZnNiOVowWS1GR0t2N0NCTlk5SlkyRzBuc0JQZUlLS0VOUUs0ZXlXQlZNeEN3ZzZncFpTQWZjRFc5bGNFdUM0d0VaSXlLck9xYk52TnpuZ0ZHWUxXOVFKUnpuWWxQQnZ0ZmptT3ZjeGNnNWV2R0pMbmZI?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Wed, 16 Dec 2026 17:07:45 GMT",
+      "summary": "Spotlight on agentic commerce: Selling in an agentic world (via Passle) &nbsp;&nbsp; Bristows",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1797440865.0
+    },
+    {
+      "title": "New Ecommerce Tools: December 16, 2026",
+      "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
+      "source": "Practical Ecommerce",
+      "published": "Wed, 16 Dec 2026 13:43:58 +0000",
+      "summary": "This week: Opera browser AI, checkout from YouTube ads, agent payments, AI shopping assistants, ad creative scoring, U.K. fulfillment, international returns, and more. The post New Ecommerce Tools: December 16, 2026 appeared first on Practical Ecommerce .",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1797428638.0
+    },
+    {
+      "title": "Celent Highlights Know Your Agent as a Key Layer in Agentic Commerce Fraud Prevention - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZG9mME9TbGdMR0JtU2Jta2dPLTBoMVR4VFpPWFNWMlJ4REhrcGpsdk1LbDhmVHlOZU41SDRxbVlkaUNqSExDa0tFcFFlY0hBOVBoMS1aWTNxMjAyZGhHTWRSdUh0UmRfRW50QVJvdlh2UXNZRjZ2TGN5R3AyRk9tSkIzbHlsdDNO?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Wed, 16 Dec 2026 13:00:00 GMT",
+      "summary": "Celent Highlights Know Your Agent as a Key Layer in Agentic Commerce Fraud Prevention &nbsp;&nbsp; Yahoo! Finance Canada",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1797426000.0
+    },
     {
       "title": "Meta Muse Lands in India: The Agentic Commerce Land-Grab Begins - The Futurum Group",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVzdLaFZtcEViS3JZZ2x4enZGQW1MSEg3RUdkOTRjczdjYmV6aHhadWtBd2JMVk11Nk9PZ2E1d1dkQms5S0loTmtYS1FzcnZjTGQ5NW4tUV9pOS1SV2JTMmtxTUgza083Q3VSOUdFMEE1WUpubjdmMFQzbmRiekxja1hqaVVPeXpYVkwzLXF0SWVCTlZqOHZCTXR0cDB5dw?oc=5",
@@ -13,11 +46,11 @@
       "published_ts": 1797423280.0
     },
     {
-      "title": "We tested this year’s AI shopping chatbots. This is how they work - Star Tribune",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObHlUdVNKbDBvVXVLU3BBbFhqVHdmQjFpM3pTX1BmSks2aFJJRngwbzBXc3VaZEZVbm5lT3d4X0NmZG5mOG5pXzBHc3VuWl9LT1dZV2wwVjNXM2pXc2UxMjlydE13aUk0b0FVUWpVUFBEZWJYaUZWaUtQOGVPdkZMQ0YxLXVtQzduQXNuMlRlZW9fMTVTY1psS0Vn?oc=5",
+      "title": "AI shopping is glitchy, messy, and maybe great for business - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDNYVWZZbUdHOWlhdEp2Z1hMTWZ4R0h5T1MwbHRlRTZYV0dCcjZPdFF3ZHN1a25OaXktUEhjZVdYSTZmdGRkeG91TkYtQUJoY3p4NzFQWVY4cFM1dEJVN1BmUmxQbTRvTEF5NmdudjgwakVJNE5la3ZoREZWSkExRlowZ0ZKSkFl?oc=5",
       "source": "Google News: AI shopping agent",
       "published": "Wed, 16 Dec 2026 12:00:00 GMT",
-      "summary": "We tested this year’s AI shopping chatbots. This is how they work &nbsp;&nbsp; Star Tribune",
+      "summary": "AI shopping is glitchy, messy, and maybe great for business &nbsp;&nbsp; The Verge",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -35,50 +68,6 @@
       "published_ts": 1797361200.0
     },
     {
-      "title": "Why AI Shopping Agents Are Problematic - Knowledge at Wharton",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1pNTTlXQUhYVmhGQVEyWEU3VG1NSUdUdmJYTTRVZlh5VGNZRjY3cjVLY1dzZGs1elYzNnZJYzZaUDZtc2d4ajM4QnZtNHJ0ck9nR0t5U0owMFpVa0s5RzlRSm1GYVpGS2JvOWV6RnZWR1AyWGc4cGNmZHJqUXhlcFI2UHl4bHpFcXNJ?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Tue, 15 Dec 2026 16:43:59 GMT",
-      "summary": "Why AI Shopping Agents Are Problematic &nbsp;&nbsp; Knowledge at Wharton",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1797353039.0
-    },
-    {
-      "title": "Agentic commerce in 2027: a new sovereignty test - The Paypers",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdHJzSkFDdDZWb1FDQkpuMWtQSDEzd19VbllnUmxWM2YtWFNIU0ZiYzJiVDJNVUdUdkxPM2E5WjZ4SE9fQWdIOFhJemRhejVfNUF3Vk1NTFowblFWVGFMTXJZUGdzTWZQNVRDUmhDVVlGNlhKQzB2MWVNczdDTldTaEIycU5TX191V0lpcEJ5Vzg5dWlWby1wLTRPVDYtcmNWM3JEY21DUEU?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Tue, 15 Dec 2026 16:16:23 GMT",
-      "summary": "Agentic commerce in 2027: a new sovereignty test &nbsp;&nbsp; The Paypers",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797351383.0
-    },
-    {
-      "title": "Building Agentic Commerce APIs with PHP and MPP - devmio",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93dEJjT3M2NG5fNnI0QkR4bGFsdnRJOVFxaVpSa3UtX01vSVczcU40aWR5ZWlMZjB2ZVJxZUZqZFcybUZ2c1VnbEhoUWhFWGRYc21UVEIwWEZGLVBRenpveUVZeC1pY3Z4SVBsMFlYZFRYWnNFRGc?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Tue, 15 Dec 2026 07:27:21 GMT",
-      "summary": "Building Agentic Commerce APIs with PHP and MPP &nbsp;&nbsp; devmio",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797319641.0
-    },
-    {
-      "title": "Agentic Commerce. Trust Starts with Testing. - ATM Marketplace",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeXRiWXF1S1NTTDVhZ091TGFZWnNYeDVzWmV3R1pnQXg1X2VmUUdadzRTc2Itc215SjF0dFYwNmpRRjN0cXdyMk5rVlFySG4zb3JaZEhQWTRmSTlSbGZtUHNfc05ENEt2ZkU0Nl8yWk51eE93V1AzZjM0MnluVlBSYVJ1MkhjbXc?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Tue, 15 Dec 2026 05:00:00 GMT",
-      "summary": "Agentic Commerce. Trust Starts with Testing. &nbsp;&nbsp; ATM Marketplace",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797310800.0
-    },
-    {
       "title": "NRF increases focus on agentic commerce public policy - Retail Dive",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE9ranVQZ1V1R1lQbUM0UGs3bjVVMTJpZ2dPZHBCN1ZqMHBmQ2pzdmplS0I5SnlaWDVnN1liTXV3T1NWTVZQUllKbjlaVWlnMjM0eXBJX3FHZVhWWjN0Wi1DUk9JOXJpczU4R0hmUGhUeHdMZjJrTnlVdzM2Z0dMQ0VPYW5sYmhuWVY3RUo1VU9seXlz?oc=5",
       "source": "Google News: agentic commerce",
@@ -88,17 +77,6 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1797267294.0
-    },
-    {
-      "title": "NRF increases focus on agentic commerce public policy",
-      "url": "https://www.retaildive.com/news/nrf-increases-focus-agentic-commerce-public-policy/877218/",
-      "source": "Retail Dive",
-      "published": "Mon, 14 Dec 2026 11:53:00 -0500",
-      "summary": "The trade organization created a new initiative to convene retail executives on the topic and develop public policy recommendations.&nbsp;",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797267180.0
     },
     {
       "title": "Popular AI Shopping Assistants And How To Best Use Them - Forbes",
@@ -112,33 +90,11 @@
       "published_ts": 1797166800.0
     },
     {
-      "title": "Amex: Why Trust Will Make or Break Agentic Commerce - CX Today",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YaDF3QXZFc3lvMmh1blo0anVBNlY3eE9WWjA3YlJpcXloNVRZMExQaW9SUFRCVjFVUzVlR0hfZTY1MDBVaFgyd1ZaN3pxY2tucFY3RGdCQVJRNk5RTExwbUFoUWpjZEdzRzM2b2N4djljUk05WFltZURB?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Fri, 11 Dec 2026 12:01:00 GMT",
-      "summary": "Amex: Why Trust Will Make or Break Agentic Commerce &nbsp;&nbsp; CX Today",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1796990460.0
-    },
-    {
-      "title": "When every shopper has an advocate: The overlooked opportunity in agentic commerce - Capgemini",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOem5zZ25CcG90OVdHUFBaaUtkRlVWX0xXZk9fRzRCUnFzVHN2MHZ2UTUzbkZmWXV1cmV5M1VNSHg0U0tXcFNTRjlMYXV1dDJoR1dpR09rbGpXTTN3Ym8xa2RPamlHQ3B6b1VlM2NlTmhZYWlYUkdPN2MteFF6RHBWUDdVZ1pZSHZpVWR0MGlVdnV4ZjNUTmZtZXRXaHh6aXZHeEpvRA?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Fri, 11 Dec 2026 09:49:13 GMT",
-      "summary": "When every shopper has an advocate: The overlooked opportunity in agentic commerce &nbsp;&nbsp; Capgemini",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1796982553.0
-    },
-    {
-      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services - Amazon Web Services (AWS)",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services - Amazon Web Services",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUZoUkZuNFFLTVJyeVhBSG9zbWNsRzQ4cFVkbE5lZHNMVTBNekRpSGlsX3lGVkl3NnhQWEc1azlYQkJsZW1QWnd3SHFpdHRNOUtXYTNLdkQtY2NlUHRFdzZsa3FfdURwZ1VnUnRGXzhqLTZKNWM2cmJGRlc4TDU0Ym40YnBNQmJ2VExnSXdaYWxQMlBBRXAzaDFnNU42T280elZiRUk3QmFoaFJPVHJtdjdRdll6ZEFWa0FrVjlNUzJIa1NJeHFOTw?oc=5",
       "source": "Google News: agentic commerce",
       "published": "Wed, 09 Dec 2026 17:59:36 GMT",
-      "summary": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services &nbsp;&nbsp; Amazon Web Services (AWS)",
+      "summary": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services &nbsp;&nbsp; Amazon Web Services",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
@@ -176,17 +132,6 @@
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1796284800.0
-    },
-    {
-      "title": "Best Post-Purchase Upsell Apps for Shopify in 2027 - ClickPost",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TVnAwUTF4Szc5VE5odXo3Qkd4WUhseHBLS2NxWFU4Y2F1LWlQb1hjRVhESzJJTjBsTTdkaDBiWGdwVHhId3psTFRiVmlURmxSd2ZWcVhHaEtDMDdDeVgyZUFjSUFhY2dpb21hU2NlbWYweUF1aDlRTzYwTnVxbnM?oc=5",
-      "source": "Google News: post-purchase ecommerce",
-      "published": "Thu, 03 Dec 2026 07:06:36 GMT",
-      "summary": "Best Post-Purchase Upsell Apps for Shopify in 2027 &nbsp;&nbsp; ClickPost",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: post-purchase",
-      "published_ts": 1796281596.0
     },
     {
       "title": "Lessons from AI Shopping Thus Far",
@@ -288,17 +233,6 @@
       "published_ts": 1768464000.0
     },
     {
-      "title": "Kathmandu and Rip Curl Customers Exposed in Yotpo Data Breach as More Retailers Emerge - Tech Business News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTlBRY2JzelBtUU9BdHFIWUVrRVFqU1dkalR6S3FneXZqNmNMNnphOEZKS2lWOUtHTG91alBPUElxVTMzUmdUM3hDT1dDdHNDejkwVGNaR3VWY09HOGdqREtOTFdha2hyQldzT05MSElKXzhMRkV5OFV1NUtySThhTXUwNTNWZ3dBSk9FLUJqTkJiN1BhM2NtLTlEZWhCZ3BtSEE5YkNvQlpQT3Q4VDA4Q2JkWC1HdnE3ZG1vQ0tLem9jbXJkLVJ3?oc=5",
-      "source": "Google News: Yotpo",
-      "published": "Wed, 16 Dec 2026 06:17:53 GMT",
-      "summary": "Kathmandu and Rip Curl Customers Exposed in Yotpo Data Breach as More Retailers Emerge &nbsp;&nbsp; Tech Business News",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Yotpo",
-      "published_ts": 1797401873.0
-    },
-    {
       "title": "Barnes and Noble customer data exposed in Yotpo breach - Cybernews",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RSE1GR2ZOUUhMSjVSR3RGby1YUEsxYmxjdEQ3V0twOXdNalZ6aFJiU185S0F4eG1rNlhaV19FYk9oSDBlUnpGSmwxR3NFbXZ3TXh6LWpnZUlGOGpnc0hsc2piMjFBZ00?oc=5",
       "source": "Google News: Yotpo",
@@ -332,26 +266,15 @@
       "published_ts": 1795161600.0
     },
     {
-      "title": "Italy's Bending Spoons to buy Mailchimp for €3.35bn - Euronews.com",
+      "title": "Italy's Bending Spoons to buy Mailchimp for €3.35bn - Euronews",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmtXV083T3M1Mk80bjgxSlJVWjJQQUVsbTdEY2YtbVVmb0dnZWFCWEt3QjYwdXJYLUNBNG1SSjhDbnBNLXhZSDFHWFpJejEyamJpbjJpNE5OVk5oaVROblZDNjJwOVRQdTJTdU51Z05EbDhmWjVmUUJlODEzQzc1NzVweUFjdVhTemFmdUIxLTdUVG1IVTVFQmJpeDNnajl0?oc=5",
       "source": "Google News: Mailchimp",
       "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "summary": "Italy's Bending Spoons to buy Mailchimp for €3.35bn &nbsp;&nbsp; Euronews.com",
+      "summary": "Italy's Bending Spoons to buy Mailchimp for €3.35bn &nbsp;&nbsp; Euronews",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Mailchimp",
       "published_ts": 1795161600.0
-    },
-    {
-      "title": "Attentive.ai acquires Takeoff Monkey to expand AI landscaping takeoffs - Landscape Management",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2J4Vkt1eFBqSC1xaExkYl9WOTYzUGVEOUZiQW5hckNkS0YtREtYRWN0djVvbGpvNkx1Rlk0U2VkR3ZEemZjdEk1a0YzYXU2QmdfRnZPTHpzZ0Mta3NPeEtTaDFVYnpaU09DLXkyd3JfaFozMzlzbHc1b0RLLV9XSXRnVTdVaHIzWDh5bTdqbkN2cGh6Z1RJRy15dGZLMjIwT2NPbTllb1U3TTA?oc=5",
-      "source": "Google News: Attentive",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "summary": "Attentive.ai acquires Takeoff Monkey to expand AI landscaping takeoffs &nbsp;&nbsp; Landscape Management",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Attentive + acquires",
-      "published_ts": 1794902400.0
     },
     {
       "title": "Attentive.ai acquires Takeoff Monkey - Lawn & Landscape",
@@ -387,6 +310,28 @@
       "published_ts": 1792134000.0
     },
     {
+      "title": "ShipStation® Launches Ship with Walmart, Bringing Discounted Rates and Seller Protections Directly In the Platform - Business Wire",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRWZOY0pobWxVeTY5eFY0WWtXVk9KbXozaXF6RXFyTmJTQ0lVYWVOdElCUkxOTDRlbEl2VUd6cjZvWGhETnkzNnktemtNWkRQbW94ZWRELUJjZUk2WVJMS19NaDYzZTJBeHAwTEpIMi1Razh3ODA3MWxqY0Q0VzF2b0E3cUxoR1J1WFdCd01VemZMbHRiVGtyQXF5NThzbmxPVzk5aEN5OTFIYnJnTHRMQllmV1k2XzN1ajlHX2RkaVZFQ2hfUVVLN0JBenFzcG90UFRvY2wyV2d0YVRDN3R3Ql9wbC11Vk5GbnFuUjNDa1d0MU1odDNUS0ZJWlJmUQ?oc=5",
+      "source": "Google News: ShipStation",
+      "published": "Tue, 06 Oct 2026 07:00:00 GMT",
+      "summary": "ShipStation® Launches Ship with Walmart, Bringing Discounted Rates and Seller Protections Directly In the Platform &nbsp;&nbsp; Business Wire",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Shipstation + launches",
+      "published_ts": 1791270000.0
+    },
+    {
+      "title": "Francesca Brittan Publishes New Book, The Attentive Ear Department of Music - Case Western Reserve University",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91N1BveEVRMk9IakdKYU43S0hVQ2pHWVlfRHNrcVdZdHFrbjRxQ3lrbVdqdkhvOVBtdTFqU0pNYkVBd3F3dmVXS2RDWFBfVFVHVHFUUzJYU0dJQUZyOEp6emdZQ0plQ0dLUTNFR1hrMGdtelRpYmc?oc=5",
+      "source": "Google News: Attentive",
+      "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "summary": "Francesca Brittan Publishes New Book, The Attentive Ear Department of Music &nbsp;&nbsp; Case Western Reserve University",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Attentive",
+      "published_ts": 1790146800.0
+    },
+    {
       "title": "E-commerce facilitator ShipStation eyes major global expansion - FreightWaves",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYkxzMk9JYUFlMnhPY3RkR1B1LXphOUYxZS10TXE1RmowcmZsS2NydXlMQlNWbHZQSEhOVWE0ME9KYVdOYUl1U29VOTIzWUNfS0tCYk5GbnNLMzRmYXA1RFdLdzhza1dDdlBzWWJYWVQ4eXVNY3hzUzlmXzNUNnR5VnZzT3hIdnN2MTNIWXlPQTY3ZEdBNVppelllOGU?oc=5",
       "source": "Google News: ShipStation",
@@ -396,6 +341,17 @@
       "confidence": "medium",
       "reasoning": "Shipstation + expansion",
       "published_ts": 1788850800.0
+    },
+    {
+      "title": "ShipStation LTL Launch: The Time-Saving Play for SMBs - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekRlTjg0MUVGOEUxQW9tNWlwQ2t4TzFvRF9TTEtzR1VSYVM2SU03M25oZ2NJZWJTTG85MThRSWFxVmFyVkh2Qm56QjNpMjdIVVBDMkRKTDRUVGlma1BvSU1mX2xCNjFNMklZUkxsc2lEaUVSZWVsQ0RJOWdaYkZ3Rk1jSGhJemRwZ0dtT1ZScw?oc=5",
+      "source": "Google News: ShipStation",
+      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
+      "summary": "ShipStation LTL Launch: The Time-Saving Play for SMBs &nbsp;&nbsp; FreightWaves",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Shipstation",
+      "published_ts": 1788418800.0
     },
     {
       "title": "Phase Two of Crunchyroll’s The LOOP Returns With a New Lineup of Series - The Outerhaven",
@@ -464,6 +420,17 @@
       "published_ts": 1769673600.0
     },
     {
+      "title": "Narvar Introduces NAVI, an Agentic Assistant for Post-Purchase Automation - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWxJbWNoQ2NMS1ozb1RVYXk0RW5wQUJfZzBPX2xXbWJ0TzZjMU9pbm1QaEt4MmVZYl9KemhXUDBrazRsNXNjdWFWdVlzbTY0cFhFZTFBV2tOdU1pN0c5NzdsOFVOV3dOY2hYX3VSYi1mZzRRYURvZXBPOWJLNk42bjZWRk1scVZuOW9tTGxaM0ZRUXpleC10eEJEZXk5VndjWWZubEF3ZlZ3UGhSRmgtcHFPeFpoelkyOHh6VVp2Um5ydVA1WDh3?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Mon, 12 Jan 2026 08:00:00 GMT",
+      "summary": "Narvar Introduces NAVI, an Agentic Assistant for Post-Purchase Automation &nbsp;&nbsp; PR Newswire",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Narvar + introduces",
+      "published_ts": 1768204800.0
+    },
+    {
       "title": "Returns Tech Company Narvar Launches Pickup Service - Business Insider",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWZhTjNSUTdWVWdzS1Q0RHZGTjdoZW9Wc2J6cjBIRDhTSjB6ZVI1RDRVOEh3T0ZoSzdQQUpBRnp6c0FOVEltYXJIbk51b1V1SV9kM3RtVHBhaUtVTlJEOXNwbkxOaWdiSkhoUHJlZmhuWlZObTk0Z2N3a1lnbmFtM0R3dlZLZVlRVzVCMDAzVkFoY0M4?oc=5",
       "source": "Google News: Narvar",
@@ -476,11 +443,11 @@
     }
   ],
   "stats": {
-    "total_fetched": 249,
-    "kept": 43,
-    "opportunities": 26,
-    "threats": 17,
+    "total_fetched": 250,
+    "kept": 40,
+    "opportunities": 21,
+    "threats": 19,
     "classifier_mode": "keyword",
-    "runtime_seconds": 10.2
+    "runtime_seconds": 11.5
   }
 }
