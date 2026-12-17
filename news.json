@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:29:41.694651+00:00",
+  "updated": "2026-12-17T01:57:54.876577+00:00",
   "items": [
     {
       "title": "Spotlight on agentic commerce: Selling in an agentic world (via Passle) - Bristows",
@@ -68,6 +68,28 @@
       "published_ts": 1797361200.0
     },
     {
+      "title": "Why AI Shopping Agents Are Problematic - Knowledge at Wharton",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1pNTTlXQUhYVmhGQVEyWEU3VG1NSUdUdmJYTTRVZlh5VGNZRjY3cjVLY1dzZGs1elYzNnZJYzZaUDZtc2d4ajM4QnZtNHJ0ck9nR0t5U0owMFpVa0s5RzlRSm1GYVpGS2JvOWV6RnZWR1AyWGc4cGNmZHJqUXhlcFI2UHl4bHpFcXNJ?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Tue, 15 Dec 2026 16:43:59 GMT",
+      "summary": "Why AI Shopping Agents Are Problematic &nbsp;&nbsp; Knowledge at Wharton",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1797353039.0
+    },
+    {
+      "title": "Agentic Commerce. Trust Starts with Testing. - ATM Marketplace",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeXRiWXF1S1NTTDVhZ091TGFZWnNYeDVzWmV3R1pnQXg1X2VmUUdadzRTc2Itc215SjF0dFYwNmpRRjN0cXdyMk5rVlFySG4zb3JaZEhQWTRmSTlSbGZtUHNfc05ENEt2ZkU0Nl8yWk51eE93V1AzZjM0MnluVlBSYVJ1MkhjbXc?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Tue, 15 Dec 2026 05:00:00 GMT",
+      "summary": "Agentic Commerce. Trust Starts with Testing. &nbsp;&nbsp; ATM Marketplace",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1797310800.0
+    },
+    {
       "title": "NRF increases focus on agentic commerce public policy - Retail Dive",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE9ranVQZ1V1R1lQbUM0UGs3bjVVMTJpZ2dPZHBCN1ZqMHBmQ2pzdmplS0I5SnlaWDVnN1liTXV3T1NWTVZQUllKbjlaVWlnMjM0eXBJX3FHZVhWWjN0Wi1DUk9JOXJpczU4R0hmUGhUeHdMZjJrTnlVdzM2Z0dMQ0VPYW5sYmhuWVY3RUo1VU9seXlz?oc=5",
       "source": "Google News: agentic commerce",
@@ -77,17 +99,6 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1797267294.0
-    },
-    {
-      "title": "Popular AI Shopping Assistants And How To Best Use Them - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVk1nbWszMHRJOExuSUVvNUtKOVE4aGpvZHNKUThOOGYtRnlWM0c3WDk4cENJSEJOZ2xWdklNNUM1clM0MkdqSEFmQ0pMWXVvRzhYdm90WFdkaE5ZM2lvX21pU3MwZTZINm9xdTdpdi1tQ0RUR2ZpVDdoUWlHT1F5SGRpUkU3OW1wbjVrM1cyaDBZOVQyM0ZfVllkVDQ?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Sun, 13 Dec 2026 13:00:00 GMT",
-      "summary": "Popular AI Shopping Assistants And How To Best Use Them &nbsp;&nbsp; Forbes",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1797166800.0
     },
     {
       "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services - Amazon Web Services",
@@ -123,17 +134,6 @@
       "published_ts": 1796284800.0
     },
     {
-      "title": "My AI shopping agent failed me on Black Friday - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2FUZktoWXUxLWgyS1dBUENuTUl5MmN2aFZxcW9ZN3ZXQ1M0TUZlU1VIZW5QTFlUb3VFbzVZU21zQVVaM0c4S29ZQWFFLUc0Mkx6Rkh2amlCTG5lOGdub2lQLU5SSkw1Y3hfcDBlTVZXNERUbm5RLWZYcE5mUFE4dGJzTXhkT05qa3QxVXBQNS1QODFw?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "summary": "My AI shopping agent failed me on Black Friday &nbsp;&nbsp; The Verge",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1796284800.0
-    },
-    {
       "title": "Lessons from AI Shopping Thus Far",
       "url": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
       "source": "Practical Ecommerce",
@@ -143,6 +143,17 @@
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1795946430.0
+    },
+    {
+      "title": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? - ClickPost",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JVTVMYkpjVHNQQjFQTG5kZ1ltQVZ6WDdDZ0M2N0xTVHJPWE03RmlJTUR3ZXZEai1SUTRHSkxjZzBGNkhEa1UxYTlTbi1XTkhicjQtYmc5MHpweXYtMkc2dl8wRjl0dw?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "summary": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? &nbsp;&nbsp; ClickPost",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1795766400.0
     },
     {
       "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth - CNBC",
@@ -233,6 +244,17 @@
       "published_ts": 1768464000.0
     },
     {
+      "title": "Liverpool hit with Yotpo data breach as club sends email to fans - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVllHRjU5aXpsZDRwRUlTNGFYdzFNZU5Uc1VpaXdVVTlWN1libDdCYU5ZRUlwejFXYnZxeWg0WHhNS0FsTGNWcHZDUlFlREhtdk5nMkJvdjJRcnh5bjNzS19SeFVfNTVDMmN6cWJkNnNXWTlwRUhHaHZWcFBIbHppcW9DN1JTa1NIVnIxZkdQeEdxQmdyUGtEVDloVWpOLWJVbnBQcmhYZWR0dTdfWDdBY2IwQ2pwQmhzaU9ZSkFtTGpjQ2xF?oc=5",
+      "source": "Google News: Yotpo",
+      "published": "Wed, 16 Dec 2026 16:38:08 GMT",
+      "summary": "Liverpool hit with Yotpo data breach as club sends email to fans &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Yotpo",
+      "published_ts": 1797439088.0
+    },
+    {
       "title": "Barnes and Noble customer data exposed in Yotpo breach - Cybernews",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RSE1GR2ZOUUhMSjVSR3RGby1YUEsxYmxjdEQ3V0twOXdNalZ6aFJiU185S0F4eG1rNlhaV19FYk9oSDBlUnpGSmwxR3NFbXZ3TXh6LWpnZUlGOGpnc0hsc2piMjFBZ00?oc=5",
       "source": "Google News: Yotpo",
@@ -266,11 +288,11 @@
       "published_ts": 1795161600.0
     },
     {
-      "title": "Italy's Bending Spoons to buy Mailchimp for €3.35bn - Euronews",
+      "title": "Italy's Bending Spoons to buy Mailchimp for €3.35bn - Euronews.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmtXV083T3M1Mk80bjgxSlJVWjJQQUVsbTdEY2YtbVVmb0dnZWFCWEt3QjYwdXJYLUNBNG1SSjhDbnBNLXhZSDFHWFpJejEyamJpbjJpNE5OVk5oaVROblZDNjJwOVRQdTJTdU51Z05EbDhmWjVmUUJlODEzQzc1NzVweUFjdVhTemFmdUIxLTdUVG1IVTVFQmJpeDNnajl0?oc=5",
       "source": "Google News: Mailchimp",
       "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "summary": "Italy's Bending Spoons to buy Mailchimp for €3.35bn &nbsp;&nbsp; Euronews",
+      "summary": "Italy's Bending Spoons to buy Mailchimp for €3.35bn &nbsp;&nbsp; Euronews.com",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Mailchimp",
@@ -310,17 +332,6 @@
       "published_ts": 1792134000.0
     },
     {
-      "title": "ShipStation® Launches Ship with Walmart, Bringing Discounted Rates and Seller Protections Directly In the Platform - Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRWZOY0pobWxVeTY5eFY0WWtXVk9KbXozaXF6RXFyTmJTQ0lVYWVOdElCUkxOTDRlbEl2VUd6cjZvWGhETnkzNnktemtNWkRQbW94ZWRELUJjZUk2WVJMS19NaDYzZTJBeHAwTEpIMi1Razh3ODA3MWxqY0Q0VzF2b0E3cUxoR1J1WFdCd01VemZMbHRiVGtyQXF5NThzbmxPVzk5aEN5OTFIYnJnTHRMQllmV1k2XzN1ajlHX2RkaVZFQ2hfUVVLN0JBenFzcG90UFRvY2wyV2d0YVRDN3R3Ql9wbC11Vk5GbnFuUjNDa1d0MU1odDNUS0ZJWlJmUQ?oc=5",
-      "source": "Google News: ShipStation",
-      "published": "Tue, 06 Oct 2026 07:00:00 GMT",
-      "summary": "ShipStation® Launches Ship with Walmart, Bringing Discounted Rates and Seller Protections Directly In the Platform &nbsp;&nbsp; Business Wire",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Shipstation + launches",
-      "published_ts": 1791270000.0
-    },
-    {
       "title": "Francesca Brittan Publishes New Book, The Attentive Ear Department of Music - Case Western Reserve University",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91N1BveEVRMk9IakdKYU43S0hVQ2pHWVlfRHNrcVdZdHFrbjRxQ3lrbVdqdkhvOVBtdTFqU0pNYkVBd3F3dmVXS2RDWFBfVFVHVHFUUzJYU0dJQUZyOEp6emdZQ0plQ0dLUTNFR1hrMGdtelRpYmc?oc=5",
       "source": "Google News: Attentive",
@@ -341,17 +352,6 @@
       "confidence": "medium",
       "reasoning": "Shipstation + expansion",
       "published_ts": 1788850800.0
-    },
-    {
-      "title": "ShipStation LTL Launch: The Time-Saving Play for SMBs - FreightWaves",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekRlTjg0MUVGOEUxQW9tNWlwQ2t4TzFvRF9TTEtzR1VSYVM2SU03M25oZ2NJZWJTTG85MThRSWFxVmFyVkh2Qm56QjNpMjdIVVBDMkRKTDRUVGlma1BvSU1mX2xCNjFNMklZUkxsc2lEaUVSZWVsQ0RJOWdaYkZ3Rk1jSGhJemRwZ0dtT1ZScw?oc=5",
-      "source": "Google News: ShipStation",
-      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "summary": "ShipStation LTL Launch: The Time-Saving Play for SMBs &nbsp;&nbsp; FreightWaves",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Shipstation",
-      "published_ts": 1788418800.0
     },
     {
       "title": "Phase Two of Crunchyroll’s The LOOP Returns With a New Lineup of Series - The Outerhaven",
@@ -398,17 +398,6 @@
       "published_ts": 1780988400.0
     },
     {
-      "title": "Gear Break: Meteorological Spring — Tifosi Narvar, BMC Timemachine Mpc., LOOK 795 Blade RS, Basso Palta III, Continental Terra Competition, Giro Eclipse Pro - PezCycling News",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc21MZUthNmhtSkM1cnVVYnA3NVFUcnlvSkpIaU0tNXJwT3BPN045ckdKUFBZQmpoNWFHVnVOSFJTOTB4bktMMzI3SEhjeG5YeXg0eEx6dUtCYmswZ1pOa3Zmb1hiVVJKUmZEc0M0WlAzM3VPT3VSY2lSVVB2WjBrcVp0WnV3MVVmbWlFMG9malQ2Z0dTY3pWX3FtMzRxaWlMMFptV1poZC1LZVlfeG15YkFGYW5LSTJPQXZHSzZkd2wzYmJKbzk1WA?oc=5",
-      "source": "Google News: Narvar",
-      "published": "Fri, 27 Feb 2026 08:00:00 GMT",
-      "summary": "Gear Break: Meteorological Spring — Tifosi Narvar, BMC Timemachine Mpc., LOOK 795 Blade RS, Basso Palta III, Continental Terra Competition, Giro Eclipse Pro &nbsp;&nbsp; PezCycling News",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Narvar",
-      "published_ts": 1772179200.0
-    },
-    {
       "title": "New Omnisend Report Shows eCommerce Shift Toward High-Intent Engagement in 2025 - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXhybTFhVVdQS1ZZVnpwczlpQVAtRGJtRGxwRHVnVzAxY1lrRHBjM0JYNFJGOXlLQS1QVzJfM1pMUDY4S2xrS1MzeDdwMTlHejgxTl9EWUEza0JKaXRHRHpiZ212X2FQRzNjSlNCb2VHbVN3Z3JvOUZ2TVY5Tk16UklqU3llcXljSDQ0?oc=5",
       "source": "Google News: Omnisend",
@@ -443,11 +432,11 @@
     }
   ],
   "stats": {
-    "total_fetched": 250,
-    "kept": 40,
-    "opportunities": 21,
-    "threats": 19,
+    "total_fetched": 249,
+    "kept": 39,
+    "opportunities": 22,
+    "threats": 17,
     "classifier_mode": "keyword",
-    "runtime_seconds": 11.5
+    "runtime_seconds": 10.6
   }
 }
