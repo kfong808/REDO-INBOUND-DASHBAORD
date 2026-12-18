@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-18T20:53:04.199107+00:00",
+  "updated": "2026-12-18T23:59:13.399267+00:00",
   "items": [
+    {
+      "title": "Pushback Against Meta's Muse Highlights That Agentic Commerce Still Has Some Major Trust Issues - International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSXZDcmRScE5TZjVsRlY3WHRQWWF1NUtfeHVISmN3SEwzRTgxczg1TmowOXc2NlJmR2VhUHdLMXc2MTZIUDlXMGJheWlIc3NQcWxDRmMweENURUZFbmZ2SHpQZVJwclZRWmptb1BBZ1hmMFNxdFBteDZfV2FTelg0dkJiUXFCTzF2?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Fri, 18 Dec 2026 23:50:02 GMT",
+      "summary": "Pushback Against Meta's Muse Highlights That Agentic Commerce Still Has Some Major Trust Issues &nbsp;&nbsp; International Business Times",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1797637802.0
+    },
     {
       "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales - PYMNTS.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTMxMzF3VzJFU0VZVXJlMGRzRml5OVc3aDk0ZW5yNzZDYWNPNVZxTlNqNnQtYWs1Zmd4Uzh1ekZsdkZGaFBlcXJTc1B5M0FtblRRS1V3UTVkSUpZZ0U3YnluZ01kVVFFRUZZQnJWUFpDRFZqTVppZkl6Y1hweS0ybkZkM0J0ejRiSXF6STRXMzFaNm9vWHhGZDdfMmt0YjVIRHEtSzNWTExkZEkw?oc=5",
@@ -33,17 +44,6 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1797616335.0
-    },
-    {
-      "title": "Wio Bank taps Mastercard for agentic commerce - The Paypers",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSHZGdmNvX0FId0x6UUltdk5INUI1YVQtelkzZVFqWDVWaENmVzJMUkJBN3BZb1J5dFg1YVg5MUNMSTFldlZmYlAxLXZPMmJJNW1QaFltS3d3UnB2RDA5TXIzWGt0bVU4NElaeEt2YnVoOHNaNW5xQl95NS00aWw4NWRtQWRsNjJDQjdYQVhRbTQwZS1SRV91d3gtQU55V2IwVDRreVRn?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Fri, 18 Dec 2026 14:48:04 GMT",
-      "summary": "Wio Bank taps Mastercard for agentic commerce &nbsp;&nbsp; The Paypers",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797605284.0
     },
     {
       "title": "Visa expands agentic commerce initiative to more than 50 partners across CEMEA - Fast Company Middle East",
@@ -288,6 +288,17 @@
       "published_ts": 1768464000.0
     },
     {
+      "title": "Kmart alerts customers after Yotpo data breach - Ticker News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NTUd6elZqLWJia1NnUjEzcEhmcVhuZ3VERmk2TXh2MHlkNXNhRklkWTRWdkQ2VlBxbnlKczhwM1ZGMEZTS1JPTVptaTdrVkhpNHNHUGFqblVnWVZpSldtQ24ydjBDWFpaU3dRQThPRzhPYVQyMXY0Zw?oc=5",
+      "source": "Google News: Yotpo",
+      "published": "Fri, 18 Dec 2026 20:56:28 GMT",
+      "summary": "Kmart alerts customers after Yotpo data breach &nbsp;&nbsp; Ticker News",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Yotpo",
+      "published_ts": 1797627388.0
+    },
+    {
       "title": "Yotpo Sued by Consumer After Hacker Compromises Order Details - Bloomberg Law News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMTlMM1U5VlJQY3FyOTRkTE45dXk0MHdKSThuVk41UF9qUjZZYUhyYmhoYmZsTExyVkhtdzFIMUJMcWZvMllBa2g3SDBwOGUxWTRZRnEwMnRVY19PUW5LVmNJakJLZVRMNUx3WFBLd2lGRnlVdmdBLTVEd2FDdC1BQ1k2UDJGNVRyMWZzVG9JZ29CQ2RMQ2EydEFDZ1VvRVhyX3kxakIwbw?oc=5",
       "source": "Google News: Yotpo",
@@ -310,6 +321,17 @@
       "published_ts": 1797609600.0
     },
     {
+      "title": "How One Obscure Hack Compromised Long List of Australian Brands - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRjhldHRnQkFPelRaM3psVzVLcUxfd0EzalVYeEI3NEZyT2c2S2VtQVY4OTI1bWtCWm54QUpIVHgwYnc4Q3dfMXNfRTAyMkJEbEduSXB0bjl3MDA3Qzh2ZEVqQWFUOWVmMklzX3VXZ3ZyYkJfN3VIazVvUnQteXAzUVk4MWNFMXJlUUxtY3RBdHlaRjlIWlpEaHItMVR3MHVZcjdfdG0tRlgtdXJzTjlCRU1uMmg?oc=5",
+      "source": "Google News: Yotpo",
+      "published": "Fri, 18 Dec 2026 06:02:00 GMT",
+      "summary": "How One Obscure Hack Compromised Long List of Australian Brands &nbsp;&nbsp; Bloomberg Hackers net Liverpool FC fans' personal data in Yotpo break-in &nbsp;&nbsp; The Register Liverpool FC issues warning to fans after data breach &nbsp;&nbsp; BBC Yotpo data breach hits Australian major retailers. Here's what you should know &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation What is Yotpo? The platform hit by a cyberattack &nbsp;&nbsp; Nine.com.au",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Yotpo",
+      "published_ts": 1797573720.0
+    },
+    {
       "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance Singapore",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wTkJENUlJTXQ4WEVRUl81RTFCM2hNNkZQWmgzeXM0em5tb2cyUnVKalBEb05NbUNWYzAzd2IyNkpvYmhkM3ktOVJxSldBYkNSTGc?oc=5",
       "source": "Google News: Klaviyo",
@@ -319,17 +341,6 @@
       "confidence": "low",
       "reasoning": "Mentions Klaviyo",
       "published_ts": 1797523311.0
-    },
-    {
-      "title": "Yotpo data breach hits Australian major retailers. Here's what you should know - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
-      "source": "Google News: Yotpo",
-      "published": "Thu, 17 Dec 2026 04:25:54 GMT",
-      "summary": "Yotpo data breach hits Australian major retailers. Here's what you should know &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Yotpo",
-      "published_ts": 1797481554.0
     },
     {
       "title": "Attentive - Company Level (AENVZZX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -354,17 +365,6 @@
       "published_ts": 1797421009.0
     },
     {
-      "title": "New Zealand retailers including Sleepstore, Kathmandu face breach of third-party app Yotpo - RNZ",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU2lYWmFJU29yTngwM2RTOGlkS3FHQzFtcHBJMGNSNTRwbFR6bFktTjk0dU9UdDFXQmNBTk81R0l2aEJaR1VxelZnTncxSldrZlRrYWkxbmxhRUdwX0Y3c0NyLW9jUHZzelVlMXNYZkFOeEJ5dU5BX05SeFFrWENMUU9kX2JvUzZfYVE0T3Y3UmxPMmkwalk3UDJCempnQUpsWXRMOHFaQmtuNDRoVVU3QnhEVnVfQzU1RENqYXdUUE0wZHp6X1BWRWFQV0w0dw?oc=5",
-      "source": "Google News: Yotpo",
-      "published": "Tue, 15 Dec 2026 20:03:20 GMT",
-      "summary": "New Zealand retailers including Sleepstore, Kathmandu face breach of third-party app Yotpo &nbsp;&nbsp; RNZ",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Yotpo",
-      "published_ts": 1797365000.0
-    },
-    {
       "title": "Omnisend Launches Instagram-to-email Automation and Gamified Popups to Help Merchants Prepare for the Holiday Season - CustomerThink",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjhaZjdSaVMyNVVxRFFPZXIwcDg4enVKUXF2NFkxYm9MMXBPUi1KN0xsSWNWSU1zSFROckE1ZW13Q3l6MXlSTmpfdTQ0dVltRHpicEVfNDZuSkRqX0FYbUNEV3A3X05uM00wNktkcVFJZnA1MERNT1FENkxTR21FcXBwM0FCUkc0aTd6TGVaUnNMbXlnRG1jT3RDZlNDZGQ3TV9tc2JrYjFPR2NSbDRtMnV0WjAxOVZuSHlfU0RuX2ZVUzNlblZfNGJzMFZja2JiYmVZd2ZrYnRYYUU?oc=5",
       "source": "Google News: Omnisend",
@@ -373,6 +373,17 @@
       "classification": "threat",
       "confidence": "medium",
       "reasoning": "Omnisend + launches",
+      "published_ts": 1795161600.0
+    },
+    {
+      "title": "Italy's Bending Spoons to buy Mailchimp for €3.35bn - Euronews",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmtXV083T3M1Mk80bjgxSlJVWjJQQUVsbTdEY2YtbVVmb0dnZWFCWEt3QjYwdXJYLUNBNG1SSjhDbnBNLXhZSDFHWFpJejEyamJpbjJpNE5OVk5oaVROblZDNjJwOVRQdTJTdU51Z05EbDhmWjVmUUJlODEzQzc1NzVweUFjdVhTemFmdUIxLTdUVG1IVTVFQmJpeDNnajl0?oc=5",
+      "source": "Google News: Mailchimp",
+      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "summary": "Italy's Bending Spoons to buy Mailchimp for €3.35bn &nbsp;&nbsp; Euronews",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Mailchimp",
       "published_ts": 1795161600.0
     },
     {
@@ -429,50 +440,6 @@
       "confidence": "low",
       "reasoning": "Mentions Attentive",
       "published_ts": 1790146800.0
-    },
-    {
-      "title": "ShipStation LTL Launch: The Time-Saving Play for SMBs - FreightWaves",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekRlTjg0MUVGOEUxQW9tNWlwQ2t4TzFvRF9TTEtzR1VSYVM2SU03M25oZ2NJZWJTTG85MThRSWFxVmFyVkh2Qm56QjNpMjdIVVBDMkRKTDRUVGlma1BvSU1mX2xCNjFNMklZUkxsc2lEaUVSZWVsQ0RJOWdaYkZ3Rk1jSGhJemRwZ0dtT1ZScw?oc=5",
-      "source": "Google News: ShipStation",
-      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "summary": "ShipStation LTL Launch: The Time-Saving Play for SMBs &nbsp;&nbsp; FreightWaves",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Shipstation",
-      "published_ts": 1788418800.0
-    },
-    {
-      "title": "Phase Two of Crunchyroll’s The LOOP Returns With a New Lineup of Series - The Outerhaven",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOWt3MVdBTU1tem85eHNTaVo4c1VhYnN1cmtMRkNEUGQ2eE9Ud2NtcVJud0Nlcm1paEVkLXpadUJPR2sydjdUXzBPbjVJVEJYa0VLXzNlbERqZnFnLWFmdVVEV0tDVXpLZ0hJSFZLNFRoMXBjUjkyY1hxRllDU1BvSV9QczVfSERRSjA2MDdXcHpGOVZKTXZqa0xMeEM3YXZRNWI0?oc=5",
-      "source": "Google News: Loop Returns",
-      "published": "Tue, 11 Aug 2026 07:00:00 GMT",
-      "summary": "Phase Two of Crunchyroll’s The LOOP Returns With a New Lineup of Series &nbsp;&nbsp; The Outerhaven",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Loop Returns",
-      "published_ts": 1786431600.0
-    },
-    {
-      "title": "Scooping the Loop returns to downtown Ripon - Ripon Commonwealth Press",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDFwNUc0T0RQZWs3dzRTR1F0dTU0a2ZuQ3R2OWZ6M2cyNjd6STZZZGo3YVVBZVdWTl9Dc1Fzd2hIRHVua3ZieUcyWHlNeV91dmZ3WExVU1EtSzdHLVhNR0JhUTE3MTYwNDY1dFRYT2xHRmFwZUhzTlJfaERPNERCTm1fNTVtS1A4Wl83VTU0ckhiaWV5clBlOGR1bXdIY0ZZQkZNUUE0LVdhWDZxcHJXRTZ0SnVzMkgwUW9sMTc2RUxhZ3c?oc=5",
-      "source": "Google News: Loop Returns",
-      "published": "Thu, 30 Jul 2026 07:00:00 GMT",
-      "summary": "Scooping the Loop returns to downtown Ripon &nbsp;&nbsp; Ripon Commonwealth Press",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Loop Returns + ipo",
-      "published_ts": 1785394800.0
-    },
-    {
-      "title": "Postscript: Mark Singer - The New Yorker",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZcGpGUW4zU0RKSV9ZbmpSSFdybFFEdG1YdWxIakNzTHpPQTFRaUJHXzQzLUxzTlBJQ0lVZHowU1dhWEFHclJLZS11X1J4UWVMNTlMeTlDaWN3Z2xNWDBlSW1ZUHlEa0RwU1dHc0NTb1BLaGVZOC1j?oc=5",
-      "source": "Google News: Postscript",
-      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
-      "summary": "Postscript: Mark Singer &nbsp;&nbsp; The New Yorker",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Postscript",
-      "published_ts": 1782716400.0
     },
     {
       "title": "Reward or threat? Omnisend offers quarterly raises for employees who use AI to drive business impact—and says those who don’t will get left behind - Fortune",
@@ -532,10 +499,10 @@
   ],
   "stats": {
     "total_fetched": 249,
-    "kept": 48,
+    "kept": 45,
     "opportunities": 26,
-    "threats": 22,
+    "threats": 19,
     "classifier_mode": "keyword",
-    "runtime_seconds": 12.2
+    "runtime_seconds": 9.9
   }
 }
