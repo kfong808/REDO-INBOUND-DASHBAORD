@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T10:23:25.372291+00:00",
+  "updated": "2026-12-19T15:38:15.806541+00:00",
   "items": [
     {
       "title": "Pushback Against Meta's Muse Highlights That Agentic Commerce Still Has Some Major Trust Issues - International Business Times",
@@ -11,17 +11,6 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1797637802.0
-    },
-    {
-      "title": "American Express's Casey Klyszeiko: Agentic Commerce Is Already Live, and the Average Ticket Is $240 - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5adXgxTlI1d2JIMFAxYWdxZmJId0hKQm5jeFN5UTVlVjVkMEJHRUFQc092MlRKNTRMbl83RXhWcnEtZmtWZ0lDQXZZSVV3RTBRUGtRd0djdHVhZ28?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Fri, 18 Dec 2026 23:08:00 GMT",
-      "summary": "American Express's Casey Klyszeiko: Agentic Commerce Is Already Live, and the Average Ticket Is $240 &nbsp;&nbsp; BigGo Finance",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797635280.0
     },
     {
       "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales - PYMNTS.com",
@@ -303,7 +292,7 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlYWpFY2Fod0c3WXRCeDVLRzdrOEhvX2pxakh5RkxrbG9rYXRtVXpBMm5YOHEyZUlOcHZ1MzBrLXJES2tMM282Nng4WEx1QkhpZkFfOV9vRldMZzVHSmE1OGY2SzRYay00SjZyb0xRXzFKOUMxc2Ribm4ydTQ?oc=5",
       "source": "Google News: Yotpo",
       "published": "Fri, 18 Dec 2026 22:35:45 GMT",
-      "summary": "Kmart, Officeworks latest to reveal customer data breach via third party &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation Hackers net Liverpool FC fans' personal data in Yotpo break-in &nbsp;&nbsp; The Register How One Obscure Hack Hit Long List of Australian Brands &nbsp;&nbsp; Bloomberg Plug-in hacks hit AMP loan customers, Rip Curl, Bonds and Kathmandu, sparking identity theft fears &nbsp;&nbsp; SMH.com.au What is Yotpo? The platform hit by a cyberattack &nbsp;&nbsp; Ni",
+      "summary": "Kmart, Officeworks latest to reveal customer data breach via third party &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation How One Obscure Hack Hit Long List of Australian Brands &nbsp;&nbsp; Bloomberg What is Yotpo? The platform hit by a cyberattack &nbsp;&nbsp; Nine.com.au Hackers net Liverpool FC fans' personal data in Yotpo break-in &nbsp;&nbsp; The Register Liverpool FC issues warning to fans after data breach &nbsp;&nbsp; BBC Yotpo data breach hits Australian major re",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Yotpo",
@@ -376,17 +365,6 @@
       "published_ts": 1795161600.0
     },
     {
-      "title": "Italy's Bending Spoons to buy Mailchimp for €3.35bn - Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmtXV083T3M1Mk80bjgxSlJVWjJQQUVsbTdEY2YtbVVmb0dnZWFCWEt3QjYwdXJYLUNBNG1SSjhDbnBNLXhZSDFHWFpJejEyamJpbjJpNE5OVk5oaVROblZDNjJwOVRQdTJTdU51Z05EbDhmWjVmUUJlODEzQzc1NzVweUFjdVhTemFmdUIxLTdUVG1IVTVFQmJpeDNnajl0?oc=5",
-      "source": "Google News: Mailchimp",
-      "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "summary": "Italy's Bending Spoons to buy Mailchimp for €3.35bn &nbsp;&nbsp; Euronews.com",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Mailchimp",
-      "published_ts": 1795161600.0
-    },
-    {
       "title": "Attentive.ai acquires Takeoff Monkey - Lawn & Landscape",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1N6ZGRUR3pBZ1RJOWdYQTVodk41dmFScWs3TVpwQmpBaWRraHJPU3Nqdm9zQVgzeGtHejBLM3FsODRuTnFoVWtYZkQwcFhSN3Q0YVhxazN6ajh6YXdNTkMxZDNvV0JIaG5RSjFHSmJvQTZrZjhDRlo4QWItdnBndg?oc=5",
       "source": "Google News: Attentive",
@@ -429,6 +407,28 @@
       "confidence": "medium",
       "reasoning": "Shipstation + launches",
       "published_ts": 1791270000.0
+    },
+    {
+      "title": "Francesca Brittan Publishes New Book, The Attentive Ear Department of Music - Case Western Reserve University",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91N1BveEVRMk9IakdKYU43S0hVQ2pHWVlfRHNrcVdZdHFrbjRxQ3lrbVdqdkhvOVBtdTFqU0pNYkVBd3F3dmVXS2RDWFBfVFVHVHFUUzJYU0dJQUZyOEp6emdZQ0plQ0dLUTNFR1hrMGdtelRpYmc?oc=5",
+      "source": "Google News: Attentive",
+      "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "summary": "Francesca Brittan Publishes New Book, The Attentive Ear Department of Music &nbsp;&nbsp; Case Western Reserve University",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Attentive",
+      "published_ts": 1790146800.0
+    },
+    {
+      "title": "E-commerce facilitator ShipStation eyes major global expansion - FreightWaves",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYkxzMk9JYUFlMnhPY3RkR1B1LXphOUYxZS10TXE1RmowcmZsS2NydXlMQlNWbHZQSEhOVWE0ME9KYVdOYUl1U29VOTIzWUNfS0tCYk5GbnNLMzRmYXA1RFdLdzhza1dDdlBzWWJYWVQ4eXVNY3hzUzlmXzNUNnR5VnZzT3hIdnN2MTNIWXlPQTY3ZEdBNVppelllOGU?oc=5",
+      "source": "Google News: ShipStation",
+      "published": "Tue, 08 Sep 2026 07:00:00 GMT",
+      "summary": "E-commerce facilitator ShipStation eyes major global expansion &nbsp;&nbsp; FreightWaves",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Shipstation + expansion",
+      "published_ts": 1788850800.0
     },
     {
       "title": "ShipStation LTL Launch: The Time-Saving Play for SMBs - FreightWaves",
@@ -475,17 +475,6 @@
       "published_ts": 1772179200.0
     },
     {
-      "title": "New Omnisend Report Shows eCommerce Shift Toward High-Intent Engagement in 2025 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXhybTFhVVdQS1ZZVnpwczlpQVAtRGJtRGxwRHVnVzAxY1lrRHBjM0JYNFJGOXlLQS1QVzJfM1pMUDY4S2xrS1MzeDdwMTlHejgxTl9EWUEza0JKaXRHRHpiZ212X2FQRzNjSlNCb2VHbVN3Z3JvOUZ2TVY5Tk16UklqU3llcXljSDQ0?oc=5",
-      "source": "Google News: Omnisend",
-      "published": "Thu, 29 Jan 2026 08:00:00 GMT",
-      "summary": "New Omnisend Report Shows eCommerce Shift Toward High-Intent Engagement in 2025 &nbsp;&nbsp; Yahoo Finance",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Omnisend",
-      "published_ts": 1769673600.0
-    },
-    {
       "title": "Narvar Introduces NAVI, an Agentic Assistant for Post-Purchase Automation - PR Newswire",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWxJbWNoQ2NMS1ozb1RVYXk0RW5wQUJfZzBPX2xXbWJ0TzZjMU9pbm1QaEt4MmVZYl9KemhXUDBrazRsNXNjdWFWdVlzbTY0cFhFZTFBV2tOdU1pN0c5NzdsOFVOV3dOY2hYX3VSYi1mZzRRYURvZXBPOWJLNk42bjZWRk1scVZuOW9tTGxaM0ZRUXpleC10eEJEZXk5VndjWWZubEF3ZlZ3UGhSRmgtcHFPeFpoelkyOHh6VVp2Um5ydVA1WDh3?oc=5",
       "source": "Google News: Narvar",
@@ -509,11 +498,11 @@
     }
   ],
   "stats": {
-    "total_fetched": 249,
-    "kept": 46,
-    "opportunities": 26,
+    "total_fetched": 250,
+    "kept": 45,
+    "opportunities": 25,
     "threats": 20,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.4
+    "runtime_seconds": 11.5
   }
 }
