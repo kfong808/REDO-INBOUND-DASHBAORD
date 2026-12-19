@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T15:38:15.806541+00:00",
+  "updated": "2026-12-19T19:25:02.130901+00:00",
   "items": [
     {
       "title": "Pushback Against Meta's Muse Highlights That Agentic Commerce Still Has Some Major Trust Issues - International Business Times",
@@ -288,17 +288,6 @@
       "published_ts": 1797634197.0
     },
     {
-      "title": "Kmart, Officeworks latest to reveal customer data breach via third party - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlYWpFY2Fod0c3WXRCeDVLRzdrOEhvX2pxakh5RkxrbG9rYXRtVXpBMm5YOHEyZUlOcHZ1MzBrLXJES2tMM282Nng4WEx1QkhpZkFfOV9vRldMZzVHSmE1OGY2SzRYay00SjZyb0xRXzFKOUMxc2Ribm4ydTQ?oc=5",
-      "source": "Google News: Yotpo",
-      "published": "Fri, 18 Dec 2026 22:35:45 GMT",
-      "summary": "Kmart, Officeworks latest to reveal customer data breach via third party &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation How One Obscure Hack Hit Long List of Australian Brands &nbsp;&nbsp; Bloomberg What is Yotpo? The platform hit by a cyberattack &nbsp;&nbsp; Nine.com.au Hackers net Liverpool FC fans' personal data in Yotpo break-in &nbsp;&nbsp; The Register Liverpool FC issues warning to fans after data breach &nbsp;&nbsp; BBC Yotpo data breach hits Australian major re",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Yotpo",
-      "published_ts": 1797633345.0
-    },
-    {
       "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfS0Z4azdlSzhRUTdldEJIallqT1MtZ2pscHZsWGlOdlRqVmkyX1Y0cjl5NmJCQjFZTGpPODBHQUFSYVlzc0lNenRVMVg5ekFGM2c?oc=5",
       "source": "Google News: Klaviyo",
@@ -310,26 +299,15 @@
       "published_ts": 1797632878.0
     },
     {
-      "title": "Kmart alerts customers after Yotpo data breach - Ticker News",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NTUd6elZqLWJia1NnUjEzcEhmcVhuZ3VERmk2TXh2MHlkNXNhRklkWTRWdkQ2VlBxbnlKczhwM1ZGMEZTS1JPTVptaTdrVkhpNHNHUGFqblVnWVZpSldtQ24ydjBDWFpaU3dRQThPRzhPYVQyMXY0Zw?oc=5",
+      "title": "Yotpo data breach hits Australian major retailers. Here's what you should know - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
       "source": "Google News: Yotpo",
-      "published": "Fri, 18 Dec 2026 20:56:52 GMT",
-      "summary": "Kmart alerts customers after Yotpo data breach &nbsp;&nbsp; Ticker News",
+      "published": "Thu, 17 Dec 2026 04:25:54 GMT",
+      "summary": "Yotpo data breach hits Australian major retailers. Here's what you should know &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Yotpo",
-      "published_ts": 1797627412.0
-    },
-    {
-      "title": "Yotpo Sued by Consumer After Hacker Compromises Order Details - Bloomberg Law News",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMTlMM1U5VlJQY3FyOTRkTE45dXk0MHdKSThuVk41UF9qUjZZYUhyYmhoYmZsTExyVkhtdzFIMUJMcWZvMllBa2g3SDBwOGUxWTRZRnEwMnRVY19PUW5LVmNJakJLZVRMNUx3WFBLd2lGRnlVdmdBLTVEd2FDdC1BQ1k2UDJGNVRyMWZzVG9JZ29CQ2RMQ2EydEFDZ1VvRVhyX3kxakIwbw?oc=5",
-      "source": "Google News: Yotpo",
-      "published": "Fri, 18 Dec 2026 16:14:00 GMT",
-      "summary": "Yotpo Sued by Consumer After Hacker Compromises Order Details &nbsp;&nbsp; Bloomberg Law News",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Yotpo",
-      "published_ts": 1797610440.0
+      "published_ts": 1797481554.0
     },
     {
       "title": "Attentive - Company Level (AENVZZX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -352,6 +330,17 @@
       "confidence": "medium",
       "reasoning": "Shipstation + launches",
       "published_ts": 1797421009.0
+    },
+    {
+      "title": "New Zealand retailers including Sleepstore, Kathmandu face breach of third-party app Yotpo - RNZ",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU2lYWmFJU29yTngwM2RTOGlkS3FHQzFtcHBJMGNSNTRwbFR6bFktTjk0dU9UdDFXQmNBTk81R0l2aEJaR1VxelZnTncxSldrZlRrYWkxbmxhRUdwX0Y3c0NyLW9jUHZzelVlMXNYZkFOeEJ5dU5BX05SeFFrWENMUU9kX2JvUzZfYVE0T3Y3UmxPMmkwalk3UDJCempnQUpsWXRMOHFaQmtuNDRoVVU3QnhEVnVfQzU1RENqYXdUUE0wZHp6X1BWRWFQV0w0dw?oc=5",
+      "source": "Google News: Yotpo",
+      "published": "Tue, 15 Dec 2026 19:52:54 GMT",
+      "summary": "New Zealand retailers including Sleepstore, Kathmandu face breach of third-party app Yotpo &nbsp;&nbsp; RNZ",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Yotpo",
+      "published_ts": 1797364374.0
     },
     {
       "title": "Omnisend Launches Instagram-to-email Automation and Gamified Popups to Help Merchants Prepare for the Holiday Season - CustomerThink",
@@ -499,10 +488,10 @@
   ],
   "stats": {
     "total_fetched": 250,
-    "kept": 45,
+    "kept": 44,
     "opportunities": 25,
-    "threats": 20,
+    "threats": 19,
     "classifier_mode": "keyword",
-    "runtime_seconds": 11.5
+    "runtime_seconds": 11.0
   }
 }
