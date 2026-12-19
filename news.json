@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T04:01:05.885246+00:00",
+  "updated": "2026-12-19T10:23:25.372291+00:00",
   "items": [
     {
       "title": "Pushback Against Meta's Muse Highlights That Agentic Commerce Still Has Some Major Trust Issues - International Business Times",
@@ -35,17 +35,6 @@
       "published_ts": 1797624851.0
     },
     {
-      "title": "AI Shopping Agents Will Hand the Power Back to Bargain Hunters in 2027 - WWD",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVExnQmVHSVBRUmpOSy1USkg2emU1MlVQZUhFSWk3ZzlQWTlzWDFBM3VnMlFaMUY0TnFCbWFsMHk1eXNLTVNNUTV6RW5OTkFEb2NJNWtyX29DbzV3MVVrdENtWkRMaHdqOVZlWEdydE1femZuTmo4S0tlWlpwNTVfTVJoZVdoR2g3d1lPZGU0cFVwV2VJcTdDMDAxOUJENnZiZC1mc25SSnRXQmpfQXRULXVB?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Fri, 18 Dec 2026 19:12:47 GMT",
-      "summary": "AI Shopping Agents Will Hand the Power Back to Bargain Hunters in 2027 &nbsp;&nbsp; WWD",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1797621167.0
-    },
-    {
       "title": "How banks can make agentic commerce trustworthy - American Banker",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUhtdjllc1pYaEZkclhZZTQ2NERaY2N3UDdzVy1IcGpBcjNXMHRELWF0M0N5QmFfazc3X2thbVJId1B5SjhreGVwSjhOWmxUckZZWVJ4cWR4ZmRNUmJtamxMVVVLU0dhNElPQ2xENXphbWMxR1ZROFpmT2tXbXAyMFF0bnhrTVJURGU0?oc=5",
       "source": "Google News: agentic commerce",
@@ -55,17 +44,6 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1797616335.0
-    },
-    {
-      "title": "Visa expands agentic commerce initiative to more than 50 partners across CEMEA - Fast Company Middle East",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZzFFcmlPTUk4aXlXeWFSb3FjaHZXV3VGUU5qbjczaE9KaXRibE95R0hYNmJXanZQNkg4MGc1LURIOVphLXhOZ3Q0ZGJoanNYejFVMUJXMmd4R3dKa3R1RjJuYjFUOWNsY056QmdwRkx4NDJuaEt5TDVQZGJDbTBMT05CcTBlUHFqNGZ4cHBMRFA0ZFZsbkM5VjVaWGwzZ3lBNUMwbElWYUpRbjVweVVF?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Fri, 18 Dec 2026 09:32:45 GMT",
-      "summary": "Visa expands agentic commerce initiative to more than 50 partners across CEMEA &nbsp;&nbsp; Fast Company Middle East",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797586365.0
     },
     {
       "title": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it - Modern Retail",
@@ -178,6 +156,17 @@
       "published_ts": 1797267294.0
     },
     {
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services - Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUZoUkZuNFFLTVJyeVhBSG9zbWNsRzQ4cFVkbE5lZHNMVTBNekRpSGlsX3lGVkl3NnhQWEc1azlYQkJsZW1QWnd3SHFpdHRNOUtXYTNLdkQtY2NlUHRFdzZsa3FfdURwZ1VnUnRGXzhqLTZKNWM2cmJGRlc4TDU0Ym40YnBNQmJ2VExnSXdaYWxQMlBBRXAzaDFnNU42T280elZiRUk3QmFoaFJPVHJtdjdRdll6ZEFWa0FrVjlNUzJIa1NJeHFOTw?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "summary": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services &nbsp;&nbsp; Amazon Web Services",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1796803200.0
+    },
+    {
       "title": "AI Agents Blur Ecommerce Authorization",
       "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
       "source": "Practical Ecommerce",
@@ -200,6 +189,17 @@
       "published_ts": 1796284800.0
     },
     {
+      "title": "Klaviyo Co-Founder & CEO Andrew Bialecki on holiday sales and AI shopping - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUhpdnoxRExPaHVCc2poMEsxS2J6eFRjMUpNVHJ4N3FqVG5YY0VJZHVXQm84OW1UampzQ0hNZUVSdHQtVk1nZ1VMa1FoNnBpV2prWWRZeTF2QlBiMm9namxIcENOZm5uVDM3bFpKbmlod3NhNnk2Z1V0VEhtdWE4UUx0cHR0Wl9QQ29zU2U3YnBZXzg1b1NmM3dwMGNsczZIbGhKbW5fTXpOQ25fX1RZMDZYMTI?oc=5",
+      "source": "Google News: Klaviyo",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "summary": "Klaviyo Co-Founder & CEO Andrew Bialecki on holiday sales and AI shopping &nbsp;&nbsp; CNBC",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1796025600.0
+    },
+    {
       "title": "Lessons from AI Shopping Thus Far",
       "url": "https://www.practicalecommerce.com/lessons-from-ai-shopping-thus-far",
       "source": "Practical Ecommerce",
@@ -211,6 +211,17 @@
       "published_ts": 1795946430.0
     },
     {
+      "title": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? - ClickPost",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JVTVMYkpjVHNQQjFQTG5kZ1ltQVZ6WDdDZ0M2N0xTVHJPWE03RmlJTUR3ZXZEai1SUTRHSkxjZzBGNkhEa1UxYTlTbi1XTkhicjQtYmc5MHpweXYtMkc2dl8wRjl0dw?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "summary": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? &nbsp;&nbsp; ClickPost",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1795766400.0
+    },
+    {
       "title": "8 Best Post-Purchase Experience Platforms for US DTC Brands (2026) - ClickPost",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DYm5GYlVpM0FteVdIcXpPSmN3dTlub0N2OHFjeGJsRmRtazAxNDU2elZiQ2x0SE5rczFTbU94bVBnOVBscjl2UnJlMkE1VDNWMkdfS20tS2lncnZ5Q0NUTGxiZi1SNEIzV0E?oc=5",
       "source": "Google News: post-purchase ecommerce",
@@ -220,6 +231,17 @@
       "confidence": "medium",
       "reasoning": "Matched: post-purchase",
       "published_ts": 1793865600.0
+    },
+    {
+      "title": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO - Retail Technology Innovation Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2RlbGNreXg5cmN5Y3c0b2JQOUtBNEYtNHRfb2hwY1B6ODE4eGNMakhGVXFRdlZ2WGtxVFROT2NzNm9ETkZGSFFxeWQ3QW1MOEFjVXFjMEFwNFpscjFXcHJwWFJZODFtelJGUm9JVHFmNHBVMzZlclc1RlhNYjBxRTlxdDZ5Z203d2ZPWmFRaDNNWWZOTmdVWmdrdE5UdWlpMUpBX01NUVg4MXJyUktYdG1kLXJwaGxXOVU3aUxpemVUQThDVWtzb2F4OUpKWUQ4T1JiQTdyWHZGYzVGWlE?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "summary": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO &nbsp;&nbsp; Retail Technology Innovation Hub",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1792479600.0
     },
     {
       "title": "Post-Purchase Experience: Best Practices for Ecommerce - Salesforce",
@@ -266,15 +288,37 @@
       "published_ts": 1768464000.0
     },
     {
-      "title": "Australian Discounter Kmart Joins Hacked Brands Blaming Yotpo - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmo5STBDRlo4a0FSc18tZW1GRGlUR0lVczA2T0daeUktdXdjZkEycXdFb2cwNEgtS0lzZldMY205RnZNN24xdkNGbndlV3Y2ektLSGRkcnlGcldxMG5EZ2k5WlUxbTI1TklCbVFqdXpWRXFuWlIwcVVLbHVLckVTSWZwR016MWRlVGdxdzQtQ3NCdU45UGI1Wjlqelp5NFdVSVc0Y1lndmxqbEZoYmQtenJn?oc=5",
+      "title": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cc0p5VkNQYmtJa0NFS2ZZQmMyUUtFdlI4a2RQT2hNOWRUUmFyRVEtcG5DaGo4aHlTVnBna2dURnFBZkRqQnRKSnBublkxNHZwekE?oc=5",
+      "source": "Google News: Klaviyo",
+      "published": "Fri, 18 Dec 2026 22:49:57 GMT",
+      "summary": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History &nbsp;&nbsp; Yahoo! Finance Canada",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Klaviyo",
+      "published_ts": 1797634197.0
+    },
+    {
+      "title": "Kmart, Officeworks latest to reveal customer data breach via third party - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlYWpFY2Fod0c3WXRCeDVLRzdrOEhvX2pxakh5RkxrbG9rYXRtVXpBMm5YOHEyZUlOcHZ1MzBrLXJES2tMM282Nng4WEx1QkhpZkFfOV9vRldMZzVHSmE1OGY2SzRYay00SjZyb0xRXzFKOUMxc2Ribm4ydTQ?oc=5",
       "source": "Google News: Yotpo",
-      "published": "Sat, 19 Dec 2026 01:25:00 GMT",
-      "summary": "Australian Discounter Kmart Joins Hacked Brands Blaming Yotpo &nbsp;&nbsp; Bloomberg Hackers net Liverpool FC fans' personal data in Yotpo break-in &nbsp;&nbsp; The Register Liverpool FC issues warning to fans after data breach &nbsp;&nbsp; BBC Yotpo data breach hits Australian major retailers. Here's what you should know &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation What is Yotpo? The platform hit by a cyberattack &nbsp;&nbsp; Nine.com.au Plug-in hacks hit AMP loan cus",
+      "published": "Fri, 18 Dec 2026 22:35:45 GMT",
+      "summary": "Kmart, Officeworks latest to reveal customer data breach via third party &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation Hackers net Liverpool FC fans' personal data in Yotpo break-in &nbsp;&nbsp; The Register How One Obscure Hack Hit Long List of Australian Brands &nbsp;&nbsp; Bloomberg Plug-in hacks hit AMP loan customers, Rip Curl, Bonds and Kathmandu, sparking identity theft fears &nbsp;&nbsp; SMH.com.au What is Yotpo? The platform hit by a cyberattack &nbsp;&nbsp; Ni",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Yotpo",
-      "published_ts": 1797643500.0
+      "published_ts": 1797633345.0
+    },
+    {
+      "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfS0Z4azdlSzhRUTdldEJIallqT1MtZ2pscHZsWGlOdlRqVmkyX1Y0cjl5NmJCQjFZTGpPODBHQUFSYVlzc0lNenRVMVg5ekFGM2c?oc=5",
+      "source": "Google News: Klaviyo",
+      "published": "Fri, 18 Dec 2026 22:27:58 GMT",
+      "summary": "Klaviyo, Inc. (KVYO) stock price, news, quote and history &nbsp;&nbsp; Yahoo Finance UK",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Klaviyo",
+      "published_ts": 1797632878.0
     },
     {
       "title": "Kmart alerts customers after Yotpo data breach - Ticker News",
@@ -297,39 +341,6 @@
       "confidence": "low",
       "reasoning": "Mentions Yotpo",
       "published_ts": 1797610440.0
-    },
-    {
-      "title": "Yotpo Sued by Consumer After Hacker Compromises Order Details - Bloomberg Law News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUWwzNDNKMk9lY0xuZDZrWDNvN29rdGxZclUyT1BxUnplWWwyMkhBbkpDNU1wY1JFT2RDaVY5YTZjS0hCVjNSWTBEWm5YdTUxclFkQkxwenhJUUxjU21RWmhMTXFPMVFGRlpzTkk4MEpoSUIzUEZjcVZDQmFaMFhmY0FxV3RxYVhHN09WMGxFbXlkNWdjNk16dTNuN2h4TUpEb0xkaVdKdEREaWR1Tlg2ZEl0bTBzT1M0?oc=5",
-      "source": "Google News: Yotpo",
-      "published": "Fri, 18 Dec 2026 16:14:00 GMT",
-      "summary": "Yotpo Sued by Consumer After Hacker Compromises Order Details &nbsp;&nbsp; Bloomberg Law News",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Yotpo",
-      "published_ts": 1797610440.0
-    },
-    {
-      "title": "Christmas Email Marketing Strategy Moves the Order-By Date to the Top of Klaviyo Emails - GlobeNewswire",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeWxreW5qLWlPY1B6UnlzUGJNclYwaDdkR2NLOWphS0wxeVJza2NOblUwUWdEenl0UUNlR2RZLWhBWnVnYTJOWk1fQ3FKT3hmVkszMGdIck1mSHhoOGxJYTktdmVydU1JSGg5LTNucEVnWDFYY00yYkdCZkh3T0ZDbmFQSXNBcUxKRXBMY1prZ1JkcE9aV1ktQ2llNXg1VEYwb1ZEYm5jTFhEUU44NWtIdGRjRzM0NTlYSXhzV192UVJrb01wc1d4T0JJZFNzaVRjWFR5dnczMW5tYS1GRUoxTXdhQWZPR01nRFNYVzBoSTQ?oc=5",
-      "source": "Google News: Klaviyo",
-      "published": "Fri, 18 Dec 2026 16:00:00 GMT",
-      "summary": "Christmas Email Marketing Strategy Moves the Order-By Date to the Top of Klaviyo Emails &nbsp;&nbsp; GlobeNewswire",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Klaviyo",
-      "published_ts": 1797609600.0
-    },
-    {
-      "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wTkJENUlJTXQ4WEVRUl81RTFCM2hNNkZQWmgzeXM0em5tb2cyUnVKalBEb05NbUNWYzAzd2IyNkpvYmhkM3ktOVJxSldBYkNSTGc?oc=5",
-      "source": "Google News: Klaviyo",
-      "published": "Thu, 17 Dec 2026 16:01:51 GMT",
-      "summary": "Klaviyo, Inc. (KVYO) stock price, news, quote and history &nbsp;&nbsp; Yahoo Finance Singapore",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Klaviyo",
-      "published_ts": 1797523311.0
     },
     {
       "title": "Attentive - Company Level (AENVZZX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -365,11 +376,11 @@
       "published_ts": 1795161600.0
     },
     {
-      "title": "Italy's Bending Spoons to buy Mailchimp for €3.35bn - Euronews",
+      "title": "Italy's Bending Spoons to buy Mailchimp for €3.35bn - Euronews.com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONmtXV083T3M1Mk80bjgxSlJVWjJQQUVsbTdEY2YtbVVmb0dnZWFCWEt3QjYwdXJYLUNBNG1SSjhDbnBNLXhZSDFHWFpJejEyamJpbjJpNE5OVk5oaVROblZDNjJwOVRQdTJTdU51Z05EbDhmWjVmUUJlODEzQzc1NzVweUFjdVhTemFmdUIxLTdUVG1IVTVFQmJpeDNnajl0?oc=5",
       "source": "Google News: Mailchimp",
       "published": "Fri, 20 Nov 2026 08:00:00 GMT",
-      "summary": "Italy's Bending Spoons to buy Mailchimp for €3.35bn &nbsp;&nbsp; Euronews",
+      "summary": "Italy's Bending Spoons to buy Mailchimp for €3.35bn &nbsp;&nbsp; Euronews.com",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Mailchimp",
@@ -420,17 +431,6 @@
       "published_ts": 1791270000.0
     },
     {
-      "title": "E-commerce facilitator ShipStation eyes major global expansion - FreightWaves",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYkxzMk9JYUFlMnhPY3RkR1B1LXphOUYxZS10TXE1RmowcmZsS2NydXlMQlNWbHZQSEhOVWE0ME9KYVdOYUl1U29VOTIzWUNfS0tCYk5GbnNLMzRmYXA1RFdLdzhza1dDdlBzWWJYWVQ4eXVNY3hzUzlmXzNUNnR5VnZzT3hIdnN2MTNIWXlPQTY3ZEdBNVppelllOGU?oc=5",
-      "source": "Google News: ShipStation",
-      "published": "Tue, 08 Sep 2026 07:00:00 GMT",
-      "summary": "E-commerce facilitator ShipStation eyes major global expansion &nbsp;&nbsp; FreightWaves",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Shipstation + expansion",
-      "published_ts": 1788850800.0
-    },
-    {
       "title": "ShipStation LTL Launch: The Time-Saving Play for SMBs - FreightWaves",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekRlTjg0MUVGOEUxQW9tNWlwQ2t4TzFvRF9TTEtzR1VSYVM2SU03M25oZ2NJZWJTTG85MThRSWFxVmFyVkh2Qm56QjNpMjdIVVBDMkRKTDRUVGlma1BvSU1mX2xCNjFNMklZUkxsc2lEaUVSZWVsQ0RJOWdaYkZ3Rk1jSGhJemRwZ0dtT1ZScw?oc=5",
       "source": "Google News: ShipStation",
@@ -440,6 +440,17 @@
       "confidence": "low",
       "reasoning": "Mentions Shipstation",
       "published_ts": 1788418800.0
+    },
+    {
+      "title": "Postscript: Mark Singer - The New Yorker",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZcGpGUW4zU0RKSV9ZbmpSSFdybFFEdG1YdWxIakNzTHpPQTFRaUJHXzQzLUxzTlBJQ0lVZHowU1dhWEFHclJLZS11X1J4UWVMNTlMeTlDaWN3Z2xNWDBlSW1ZUHlEa0RwU1dHc0NTb1BLaGVZOC1j?oc=5",
+      "source": "Google News: Postscript",
+      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
+      "summary": "Postscript: Mark Singer &nbsp;&nbsp; The New Yorker",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Postscript",
+      "published_ts": 1782716400.0
     },
     {
       "title": "Reward or threat? Omnisend offers quarterly raises for employees who use AI to drive business impact—and says those who don’t will get left behind - Fortune",
@@ -453,6 +464,17 @@
       "published_ts": 1780988400.0
     },
     {
+      "title": "Gear Break: Meteorological Spring — Tifosi Narvar, BMC Timemachine Mpc., LOOK 795 Blade RS, Basso Palta III, Continental Terra Competition, Giro Eclipse Pro - PezCycling News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc21MZUthNmhtSkM1cnVVYnA3NVFUcnlvSkpIaU0tNXJwT3BPN045ckdKUFBZQmpoNWFHVnVOSFJTOTB4bktMMzI3SEhjeG5YeXg0eEx6dUtCYmswZ1pOa3Zmb1hiVVJKUmZEc0M0WlAzM3VPT3VSY2lSVVB2WjBrcVp0WnV3MVVmbWlFMG9malQ2Z0dTY3pWX3FtMzRxaWlMMFptV1poZC1LZVlfeG15YkFGYW5LSTJPQXZHSzZkd2wzYmJKbzk1WA?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Fri, 27 Feb 2026 08:00:00 GMT",
+      "summary": "Gear Break: Meteorological Spring — Tifosi Narvar, BMC Timemachine Mpc., LOOK 795 Blade RS, Basso Palta III, Continental Terra Competition, Giro Eclipse Pro &nbsp;&nbsp; PezCycling News",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Narvar",
+      "published_ts": 1772179200.0
+    },
+    {
       "title": "New Omnisend Report Shows eCommerce Shift Toward High-Intent Engagement in 2025 - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXhybTFhVVdQS1ZZVnpwczlpQVAtRGJtRGxwRHVnVzAxY1lrRHBjM0JYNFJGOXlLQS1QVzJfM1pMUDY4S2xrS1MzeDdwMTlHejgxTl9EWUEza0JKaXRHRHpiZ212X2FQRzNjSlNCb2VHbVN3Z3JvOUZ2TVY5Tk16UklqU3llcXljSDQ0?oc=5",
       "source": "Google News: Omnisend",
@@ -462,14 +484,36 @@
       "confidence": "low",
       "reasoning": "Mentions Omnisend",
       "published_ts": 1769673600.0
+    },
+    {
+      "title": "Narvar Introduces NAVI, an Agentic Assistant for Post-Purchase Automation - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWxJbWNoQ2NMS1ozb1RVYXk0RW5wQUJfZzBPX2xXbWJ0TzZjMU9pbm1QaEt4MmVZYl9KemhXUDBrazRsNXNjdWFWdVlzbTY0cFhFZTFBV2tOdU1pN0c5NzdsOFVOV3dOY2hYX3VSYi1mZzRRYURvZXBPOWJLNk42bjZWRk1scVZuOW9tTGxaM0ZRUXpleC10eEJEZXk5VndjWWZubEF3ZlZ3UGhSRmgtcHFPeFpoelkyOHh6VVp2Um5ydVA1WDh3?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Mon, 12 Jan 2026 08:00:00 GMT",
+      "summary": "Narvar Introduces NAVI, an Agentic Assistant for Post-Purchase Automation &nbsp;&nbsp; PR Newswire",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Narvar + introduces",
+      "published_ts": 1768204800.0
+    },
+    {
+      "title": "Returns Tech Company Narvar Launches Pickup Service - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWZhTjNSUTdWVWdzS1Q0RHZGTjdoZW9Wc2J6cjBIRDhTSjB6ZVI1RDRVOEh3T0ZoSzdQQUpBRnp6c0FOVEltYXJIbk51b1V1SV9kM3RtVHBhaUtVTlJEOXNwbkxOaWdiSkhoUHJlZmhuWlZObTk0Z2N3a1lnbmFtM0R3dlZLZVlRVzVCMDAzVkFoY0M4?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Mon, 07 Mar 2022 08:00:00 GMT",
+      "summary": "Returns Tech Company Narvar Launches Pickup Service &nbsp;&nbsp; Business Insider",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Narvar + launches",
+      "published_ts": 1646640000.0
     }
   ],
   "stats": {
-    "total_fetched": 229,
-    "kept": 42,
-    "opportunities": 24,
-    "threats": 18,
+    "total_fetched": 249,
+    "kept": 46,
+    "opportunities": 26,
+    "threats": 20,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.6
+    "runtime_seconds": 9.4
   }
 }
