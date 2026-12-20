@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:20:00.855283+00:00",
+  "updated": "2026-12-20T13:55:22.367590+00:00",
   "items": [
     {
       "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales - PYMNTS.com",
@@ -288,37 +288,26 @@
       "published_ts": 1768464000.0
     },
     {
-      "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wTkJENUlJTXQ4WEVRUl81RTFCM2hNNkZQWmgzeXM0em5tb2cyUnVKalBEb05NbUNWYzAzd2IyNkpvYmhkM3ktOVJxSldBYkNSTGc?oc=5",
-      "source": "Google News: Klaviyo",
-      "published": "Sat, 19 Dec 2026 15:04:05 GMT",
-      "summary": "Klaviyo, Inc. (KVYO) stock price, news, quote and history &nbsp;&nbsp; Yahoo Finance Singapore",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Klaviyo",
-      "published_ts": 1797692645.0
-    },
-    {
       "title": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cc0p5VkNQYmtJa0NFS2ZZQmMyUUtFdlI4a2RQT2hNOWRUUmFyRVEtcG5DaGo4aHlTVnBna2dURnFBZkRqQnRKSnBublkxNHZwekE?oc=5",
       "source": "Google News: Klaviyo",
-      "published": "Sat, 19 Dec 2026 01:35:05 GMT",
+      "published": "Sun, 20 Dec 2026 09:34:54 GMT",
       "summary": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History &nbsp;&nbsp; Yahoo! Finance Canada",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Klaviyo",
-      "published_ts": 1797644105.0
+      "published_ts": 1797759294.0
     },
     {
-      "title": "Australian Discounter Kmart Joins Hacked Brands Blaming Yotpo - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRmo5STBDRlo4a0FSc18tZW1GRGlUR0lVczA2T0daeUktdXdjZkEycXdFb2cwNEgtS0lzZldMY205RnZNN24xdkNGbndlV3Y2ektLSGRkcnlGcldxMG5EZ2k5WlUxbTI1TklCbVFqdXpWRXFuWlIwcVVLbHVLckVTSWZwR016MWRlVGdxdzQtQ3NCdU45UGI1Wjlqelp5NFdVSVc0Y1lndmxqbEZoYmQtenJn?oc=5",
-      "source": "Google News: Yotpo",
-      "published": "Sat, 19 Dec 2026 01:25:00 GMT",
-      "summary": "Australian Discounter Kmart Joins Hacked Brands Blaming Yotpo &nbsp;&nbsp; Bloomberg.com How One Obscure Hack Hit Long List of Australian Brands &nbsp;&nbsp; Bloomberg.com Kmart, Officeworks latest to reveal customer data breach via third party &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation IKEA customer info exposed after data breach at third-party vendor Yotpo &nbsp;&nbsp; The Straits Times Hackers net Liverpool FC fans' personal data in Yotpo break-in &nbsp;&nbsp; The",
+      "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEdlZUNExDUV9fZkNzMFg3SzUwSXBlanR2bXRmY29ZNGJlWGFadWJtZjhHZGZOVWlRVzBNdXA5T3h2OXhxWEVVUDBUS1lxaW8wQ2c?oc=5",
+      "source": "Google News: Klaviyo",
+      "published": "Sun, 20 Dec 2026 08:37:34 GMT",
+      "summary": "Klaviyo, Inc. (KVYO) stock price, news, quote and history &nbsp;&nbsp; Yahoo Finance Australia",
       "classification": "threat",
       "confidence": "low",
-      "reasoning": "Mentions Yotpo",
-      "published_ts": 1797643500.0
+      "reasoning": "Mentions Klaviyo",
+      "published_ts": 1797755854.0
     },
     {
       "title": "Attentive - Company Level (AENVZZX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -352,17 +341,6 @@
       "confidence": "medium",
       "reasoning": "Omnisend + launches",
       "published_ts": 1795161600.0
-    },
-    {
-      "title": "Attentive.ai acquires Takeoff Monkey to expand AI landscaping takeoffs - Landscape Management",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2J4Vkt1eFBqSC1xaExkYl9WOTYzUGVEOUZiQW5hckNkS0YtREtYRWN0djVvbGpvNkx1Rlk0U2VkR3ZEemZjdEk1a0YzYXU2QmdfRnZPTHpzZ0Mta3NPeEtTaDFVYnpaU09DLXkyd3JfaFozMzlzbHc1b0RLLV9XSXRnVTdVaHIzWDh5bTdqbkN2cGh6Z1RJRy15dGZLMjIwT2NPbTllb1U3TTA?oc=5",
-      "source": "Google News: Attentive",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "summary": "Attentive.ai acquires Takeoff Monkey to expand AI landscaping takeoffs &nbsp;&nbsp; Landscape Management",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Attentive + acquires",
-      "published_ts": 1794902400.0
     },
     {
       "title": "Attentive.ai acquires Takeoff Monkey - Lawn & Landscape",
@@ -442,11 +420,11 @@
       "published_ts": 1780988400.0
     },
     {
-      "title": "Gear Break: Meteorological Spring — Tifosi Narvar, BMC Timemachine Mpc., LOOK 795 Blade RS, Basso Palta III, Continental Terra Competition, Giro Eclipse Pro - PezCycling News",
+      "title": "Gear Break: Meteorological Spring — Tifosi Narvar, BMC Timemachine Mpc., LOOK 795 Blade RS, Basso Palta III, Continental Terra Competition, Giro Eclipse Pro - PEZCycling News",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc21MZUthNmhtSkM1cnVVYnA3NVFUcnlvSkpIaU0tNXJwT3BPN045ckdKUFBZQmpoNWFHVnVOSFJTOTB4bktMMzI3SEhjeG5YeXg0eEx6dUtCYmswZ1pOa3Zmb1hiVVJKUmZEc0M0WlAzM3VPT3VSY2lSVVB2WjBrcVp0WnV3MVVmbWlFMG9malQ2Z0dTY3pWX3FtMzRxaWlMMFptV1poZC1LZVlfeG15YkFGYW5LSTJPQXZHSzZkd2wzYmJKbzk1WA?oc=5",
       "source": "Google News: Narvar",
       "published": "Fri, 27 Feb 2026 08:00:00 GMT",
-      "summary": "Gear Break: Meteorological Spring — Tifosi Narvar, BMC Timemachine Mpc., LOOK 795 Blade RS, Basso Palta III, Continental Terra Competition, Giro Eclipse Pro &nbsp;&nbsp; PezCycling News",
+      "summary": "Gear Break: Meteorological Spring — Tifosi Narvar, BMC Timemachine Mpc., LOOK 795 Blade RS, Basso Palta III, Continental Terra Competition, Giro Eclipse Pro &nbsp;&nbsp; PEZCycling News",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Narvar",
@@ -476,11 +454,11 @@
     }
   ],
   "stats": {
-    "total_fetched": 240,
-    "kept": 43,
+    "total_fetched": 250,
+    "kept": 41,
     "opportunities": 26,
-    "threats": 17,
+    "threats": 15,
     "classifier_mode": "keyword",
-    "runtime_seconds": 8.8
+    "runtime_seconds": 9.8
   }
 }
