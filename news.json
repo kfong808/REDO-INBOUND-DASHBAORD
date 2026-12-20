@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-20T18:02:45.530250+00:00",
+  "updated": "2026-12-20T22:00:08.639215+00:00",
   "items": [
+    {
+      "title": "Clarity forecasts 100x agentic commerce by 2027 and gives no baseline - PPC Land",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNczBMVHVndlBhTkhTWUh3N0RJZ1VWQUNoRmdiU0J0TzROX2VPb3lKSHZLdW1IanhqY1plSzRKNlRpWmZFVHA5NTB2M2tiLUFTbjVNYTNIckZhdk00Q05CdmVQR2xUZmFiU1M4UmZTNlJQSDVWZWRoaG14MXdzREJPM3paS25uak5aNU9keGQwQ1A?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Sun, 20 Dec 2026 21:46:25 GMT",
+      "summary": "Clarity forecasts 100x agentic commerce by 2027 and gives no baseline &nbsp;&nbsp; PPC Land",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1797803185.0
+    },
     {
       "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales - PYMNTS.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTMxMzF3VzJFU0VZVXJlMGRzRml5OVc3aDk0ZW5yNzZDYWNPNVZxTlNqNnQtYWs1Zmd4Uzh1ekZsdkZGaFBlcXJTc1B5M0FtblRRS1V3UTVkSUpZZ0U3YnluZ01kVVFFRUZZQnJWUFpDRFZqTVppZkl6Y1hweS0ybkZkM0J0ejRiSXF6STRXMzFaNm9vWHhGZDdfMmt0YjVIRHEtSzNWTExkZEkw?oc=5",
@@ -139,17 +150,6 @@
       "source": "Google News: agentic commerce",
       "published": "Wed, 09 Dec 2026 08:00:00 GMT",
       "summary": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services &nbsp;&nbsp; Amazon Web Services",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1796803200.0
-    },
-    {
-      "title": "Agentic Commerce Runs On Trust - Cybercrime Magazine",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00WjVBTmo0dmhzMGJQUlFFR25rMVkwVWRSMGtQYXFBZVh1S1NHYW5RaGNQV2NZRDZqNDg1T1ZMUU00UTJXRXFUZWo1dnFXdHNMLVVYSDBGYVJfOFZ6a0J4ZmFjdnRsQnlDckJ0Si1MMUFBUHc?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "summary": "Agentic Commerce Runs On Trust &nbsp;&nbsp; Cybercrime Magazine",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
@@ -321,6 +321,28 @@
       "published_ts": 1797755854.0
     },
     {
+      "title": "‘LET US BE VERY ATTENTIVE IN THE PREPARATION OF OUR SALNS’\n\nHouse lead prosecutor Batangas Rep. Gerville Luistro reminded government officials to take their wealth declarations seriously, considering that it caused the ouster of former vice president Sara Duterte.\n\nLuistro said public officials must personally ensure that their statements of assets, liabilities and net worth (SALNs) are complete and accurate.\n\n“Let us be very attentive in the preparation of our SALNs. As much as possible, you should contribute your personal participation, especially for those who have a lot of properties to declare,” she said at a news forum.\n\nFULL STORY: http://tiny.cc/ebcf101 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZzZoTlNsX0N4Q3o2Q0Z5NmpoM3RONjJxVHZSXzdRUzEzMjFLbGN0eHlVa1ctb0J4aWNGdm1xTlRHLUNYelo3bmF4YzR3aXppRmlOTkxJZ2doMXhIX25vREh4RzVpMFU0YlRPY1VhYWNGX2NpTE5YVUVMSHRDemg0TExESEFnRFhGdmdqMllOSXhuZEJfRmlxdDdJQk9HRDRiUDQ3dlFTM2l6ZUtENW9FOEVRQTNweE5qX3l6TUlvTXl5cm0xMWNDOFZUQ0hIWFFBYUZ0emltQkx5ZVBU?oc=5",
+      "source": "Google News: Attentive",
+      "published": "Sun, 20 Dec 2026 08:11:01 GMT",
+      "summary": "‘LET US BE VERY ATTENTIVE IN THE PREPARATION OF OUR SALNS’ House lead prosecutor Batangas Rep. Gerville Luistro reminded government officials to take their wealth declarations seriously, considering that it caused the ouster of former vice president Sara Duterte. Luistro said public officials must personally ensure that their statements of assets, liabilities and net worth (SALNs) are complete and accurate. “Let us be very attentive in the preparation of our SALNs. As much as possible, you shoul",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Attentive",
+      "published_ts": 1797754261.0
+    },
+    {
+      "title": "Yotpo data breach hits Australian major retailers. Here's what you should know - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
+      "source": "Google News: Yotpo",
+      "published": "Thu, 17 Dec 2026 04:25:54 GMT",
+      "summary": "Yotpo data breach hits Australian major retailers. Here's what you should know &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Yotpo",
+      "published_ts": 1797481554.0
+    },
+    {
       "title": "Attentive - Company Level (AENVZZX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81SjdNQ0NhV0dNaVpaQldTQXl5eUJ2WF9nekk1anhSRTVVX2QzUDlyLW9sOXVkVmp1MlBKNlQ2dlhIZ0pJYzhwNFB1eklLMmVkVGU2WjdB?oc=5",
       "source": "Google News: Attentive",
@@ -398,17 +420,6 @@
       "published_ts": 1791270000.0
     },
     {
-      "title": "ShipStation LTL Launch: The Time-Saving Play for SMBs - FreightWaves",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNekRlTjg0MUVGOEUxQW9tNWlwQ2t4TzFvRF9TTEtzR1VSYVM2SU03M25oZ2NJZWJTTG85MThRSWFxVmFyVkh2Qm56QjNpMjdIVVBDMkRKTDRUVGlma1BvSU1mX2xCNjFNMklZUkxsc2lEaUVSZWVsQ0RJOWdaYkZ3Rk1jSGhJemRwZ0dtT1ZScw?oc=5",
-      "source": "Google News: ShipStation",
-      "published": "Thu, 03 Sep 2026 07:00:00 GMT",
-      "summary": "ShipStation LTL Launch: The Time-Saving Play for SMBs &nbsp;&nbsp; FreightWaves",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Shipstation",
-      "published_ts": 1788418800.0
-    },
-    {
       "title": "Postscript: Mark Singer - The New Yorker",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZcGpGUW4zU0RKSV9ZbmpSSFdybFFEdG1YdWxIakNzTHpPQTFRaUJHXzQzLUxzTlBJQ0lVZHowU1dhWEFHclJLZS11X1J4UWVMNTlMeTlDaWN3Z2xNWDBlSW1ZUHlEa0RwU1dHc0NTb1BLaGVZOC1j?oc=5",
       "source": "Google News: Postscript",
@@ -465,11 +476,11 @@
     }
   ],
   "stats": {
-    "total_fetched": 250,
-    "kept": 42,
+    "total_fetched": 249,
+    "kept": 43,
     "opportunities": 27,
-    "threats": 15,
+    "threats": 16,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.4
+    "runtime_seconds": 14.4
   }
 }
