@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:55:22.367590+00:00",
+  "updated": "2026-12-20T18:02:45.530250+00:00",
   "items": [
     {
       "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales - PYMNTS.com",
@@ -139,6 +139,17 @@
       "source": "Google News: agentic commerce",
       "published": "Wed, 09 Dec 2026 08:00:00 GMT",
       "summary": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services &nbsp;&nbsp; Amazon Web Services",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1796803200.0
+    },
+    {
+      "title": "Agentic Commerce Runs On Trust - Cybercrime Magazine",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00WjVBTmo0dmhzMGJQUlFFR25rMVkwVWRSMGtQYXFBZVh1S1NHYW5RaGNQV2NZRDZqNDg1T1ZMUU00UTJXRXFUZWo1dnFXdHNMLVVYSDBGYVJfOFZ6a0J4ZmFjdnRsQnlDckJ0Si1MMUFBUHc?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "summary": "Agentic Commerce Runs On Trust &nbsp;&nbsp; Cybercrime Magazine",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
@@ -455,10 +466,10 @@
   ],
   "stats": {
     "total_fetched": 250,
-    "kept": 41,
-    "opportunities": 26,
+    "kept": 42,
+    "opportunities": 27,
     "threats": 15,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.8
+    "runtime_seconds": 9.4
   }
 }
