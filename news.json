@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-21T16:26:16.464993+00:00",
+  "updated": "2026-12-21T23:20:59.844605+00:00",
   "items": [
+    {
+      "title": "Pickle, Meta's Muse spur Korean payment firms to prepare for agentic commerce - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORXhJMEZ4LUFvQ2FwWG5id0otVHNSUk00U0pMdW80TDViY0d0bFN5SnVCY3laT2x6d2FYbUJmVDZNcWFKTUpuZnhIX2twSGZranljUDM2aXN2NXRSSTdfRHAzbG5DamFyeDNJS0xyU1Q3eldzTl9ycWNGenhSdE44bTMtdlBYUXRjaVp0UTFaaU04UzR3WDl6MXUxbEllN0EwM05SQjhtVlVzZWVwUl9WQmxBdTRoVWRlUjQyNTBRNVJ5N3NORjZlV2xIUk9zckRVbmgtNNIB2gFBVV95cUxOeDZmMVYtSXIwSTVZMUJQVUpweDVQNERLNVNmTHgwbmlCMS1DNW15MnZGTUp1S3hIamozZnpxb096dzZxY1VLQ3k5cjZVLXdtSHU4NUJHU2F2Qm5mZnF1VFFINFFYTFlwUUZGOGZ5R2xIX3NPTFlMdUZZNm5pVEQtNVhLLXJkTXR6N0JUYVdJamRyNk9JeENHckV6WnlPc1RRZi02OEY4OUNVblhLdEpWTzhtNmxDdnRSbVAzSnpRQ3lFMDRKVFFncGhaU2MxM3dBY0VNaElIeUZWUQ?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Mon, 21 Dec 2026 22:00:00 GMT",
+      "summary": "Pickle, Meta's Muse spur Korean payment firms to prepare for agentic commerce &nbsp;&nbsp; The Korea Times",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1797890400.0
+    },
+    {
+      "title": "Amazon opens up to outside AI shopping agents — as long as they show its ads and leave out rivals - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPallLSmdqRVlMNUhSeTczU242ZVpfZlIzUEZkRkpLR1FiTmxFV3hjeDVTNXZLUl95MjZBWGtMWlNkdFdhbEZ1TWszbGtlNHp5QVBmNEtJRnZCRm5ObVNuNjl5ZjVxS3dkcnp4dFkxUDVKdVpZUlh1Wmhya2FWMk1jeGdtZmxrVFpIUXgtN01Pd2ZtVklSWXJKbnRqOXExcTFmLVo5eFplYS1DZHBfbURtYlQxcjhxR0tqazdEVy1Eb1V6NEU0RFFVcUJaMkhBNng1eGt4UTNDYzlLSmwxc2JDN3VQc2h6LUFObWJkVg?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Mon, 21 Dec 2026 17:48:00 GMT",
+      "summary": "Amazon opens up to outside AI shopping agents — as long as they show its ads and leave out rivals &nbsp;&nbsp; Yahoo Finance",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1797875280.0
+    },
     {
       "title": "Amazon Opens Its Store to an External AI Shopping Agent - TipRanks",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdGd4RThvU2NvOWd0ZkstTUhkTlN1WGlMVjh4WFNkVS1OUS13NXJ3Sl9BTHA2T1ByOTZFaGVxcDZlTjgwOTd0OEF3aHhpQ1pua1hTaGFIT3YwRHJoM2s1OXRsbFB1aVpFSF8wTHVJeU4tb2lfWjBvb2VBcWtGT2IySTFnLVFOek4yY0ZqdUl3?oc=5",
@@ -11,6 +33,17 @@
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1797868188.0
+    },
+    {
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45a05qLWViQU5jLVNZbVJudlZ0VUlXWThrd0lYVjZrZzlSZHlYVzNZazRXazZNamhRR0pmNEtQWkV1dlpLeVJHX3NJLUJpa2F1SFpXMUlwZEJUR1p2RWdSSWNrMDRSazBDdEF3NTFn0gFzQVVfeXFMTWx2OGM5Nk8xSXZpaEJ5dlBmUDJXeFhDQkN0QTNvczNLd0U0REpHdDJEZnJ5MmJZVnJEZFRnR243WlRoY1BnOWlld1FxQ3JEWlg5RVo3dGdXbUZGYWxPUF9nNlRKS0dOUE1xSFNXYldpc0xUUQ?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Mon, 21 Dec 2026 14:22:15 GMT",
+      "summary": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents &nbsp;&nbsp; CNBC",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1797862935.0
     },
     {
       "title": "Amazon strikes AI shopping deal with Instinct, keeps the checkout - GeekWire",
@@ -27,23 +60,12 @@
       "title": "Gary Vaynerchuk on rise of agentic commerce: Whenever you fight what the consumer wants, you lose - CNBC",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMmxmQXl5TUFTQmlLTWNMcG5Qa09pN2JvbUpMMENXWWdzMnl1aWFDUGk2eVhoTUJ3S1VLNkNrQkpzcHZFT1d4TFBjU2x2MkFkNGllSEpiZDBXY2Y5TVFmczRsOUh1U09QM0JTYUNUZ0ZlYl9PNFJrckxER2pXV2kzVkRxZEpjMGRxUE14X1dwWHB6YmktMWVSQlY0ZjBVSkwtSm9lZEFNUTgtOTdZc21WYU1STkRURHFIZWpyT0lQbVpvNVUtLWFOUC1oUG50ZGR0bXh6NA?oc=5",
       "source": "Google News: agentic commerce",
-      "published": "Mon, 21 Dec 2026 13:31:03 GMT",
+      "published": "Mon, 21 Dec 2026 13:30:00 GMT",
       "summary": "Gary Vaynerchuk on rise of agentic commerce: Whenever you fight what the consumer wants, you lose &nbsp;&nbsp; CNBC",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797859863.0
-    },
-    {
-      "title": "AhaPay’s Harold Chen on the trust gap in Malaysia’s agentic commerce [Q&A] - TNGlobal",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWlJyRlpVVkNXTmFfV3EyQ3JVOGNHOFE4MmFwbmtLamtKY0pDZ2ttLTN4ZlNiMlZzNFlIRmxHWjQ0LUZNakl3SV8zNlg4TUVvNHlhSXNNT2w5SUJqaUtMWjlmOGJDeF9jbHEtWGZESjNZV205cl95eXlhOFd4SklEOG5RSXJDLWs?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Mon, 21 Dec 2026 12:44:24 GMT",
-      "summary": "AhaPay’s Harold Chen on the trust gap in Malaysia’s agentic commerce [Q&amp;A] &nbsp;&nbsp; TNGlobal",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797857064.0
+      "published_ts": 1797859800.0
     },
     {
       "title": "Retailers Scramble To Navigate The Messy New World Of AI Shopping Agents - Forbes",
@@ -66,17 +88,6 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1797848113.0
-    },
-    {
-      "title": "Clarity forecasts 100x agentic commerce by 2027 and gives no baseline - PPC Land",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNczBMVHVndlBhTkhTWUh3N0RJZ1VWQUNoRmdiU0J0TzROX2VPb3lKSHZLdW1IanhqY1plSzRKNlRpWmZFVHA5NTB2M2tiLUFTbjVNYTNIckZhdk00Q05CdmVQR2xUZmFiU1M4UmZTNlJQSDVWZWRoaG14MXdzREJPM3paS25uak5aNU9keGQwQ1A?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Sun, 20 Dec 2026 21:46:25 GMT",
-      "summary": "Clarity forecasts 100x agentic commerce by 2027 and gives no baseline &nbsp;&nbsp; PPC Land",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797803185.0
     },
     {
       "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales - PYMNTS.com",
@@ -156,17 +167,6 @@
       "published_ts": 1797428638.0
     },
     {
-      "title": "The biggest barrier to agentic commerce is your org chart - Ad Age",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM3NkbGpWaktnckdoYzBvSlhPRG1fLUkzZ3FzWlJyeWttTTZXempfSC1tR2FGWDVIRFdUVzBfQU9Ic1A2U3ZJeDN3ZXVxSmpnOWltN1pDWWcyeEgweXpSUVp2NFRYd0M4Vk1uNEVGbHFWX3ZfRmtaWk5rZWFBcTZTSXFRaGJMcGprOVVzYTA4SF80N3BQd1E?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Tue, 15 Dec 2026 19:00:00 GMT",
-      "summary": "The biggest barrier to agentic commerce is your org chart &nbsp;&nbsp; Ad Age",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797361200.0
-    },
-    {
       "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services - Amazon Web Services",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUZoUkZuNFFLTVJyeVhBSG9zbWNsRzQ4cFVkbE5lZHNMVTBNekRpSGlsX3lGVkl3NnhQWEc1azlYQkJsZW1QWnd3SHFpdHRNOUtXYTNLdkQtY2NlUHRFdzZsa3FfdURwZ1VnUnRGXzhqLTZKNWM2cmJGRlc4TDU0Ym40YnBNQmJ2VExnSXdaYWxQMlBBRXAzaDFnNU42T280elZiRUk3QmFoaFJPVHJtdjdRdll6ZEFWa0FrVjlNUzJIa1NJeHFOTw?oc=5",
       "source": "Google News: agentic commerce",
@@ -200,17 +200,6 @@
       "published_ts": 1796284800.0
     },
     {
-      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81SWVicExUOUJTVEpMVHg2YmU1dUE4bENWTnh5aE9NR2RQX1hkZ3dqbTdpdkZhYjBPMjZaUHlKeUttSWdZbHcwRElJVGIyMGdqWTFFZ3RDaHJKSmNhYnNMcWFxNnRfQzN5SnZOQkRGcEprd9IBd0FVX3lxTE5PRG1LNDk3X19tamYyZkFKWGhOUXhac3Jwc2lZMVpfODBmUnBjZDZLY0JRbmlrWHJmVmViTkJINlFoUTRscHNXTndZdWotYmM3S3dqcnpXcWRGMS1zRzZLc1Rpa2RBY2syX2JmTEY4WjU5RF9PeWdv?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "summary": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud &nbsp;&nbsp; CNBC",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1796284800.0
-    },
-    {
       "title": "Klaviyo Co-Founder & CEO Andrew Bialecki on holiday sales and AI shopping - CNBC",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUhpdnoxRExPaHVCc2poMEsxS2J6eFRjMUpNVHJ4N3FqVG5YY0VJZHVXQm84OW1UampzQ0hNZUVSdHQtVk1nZ1VMa1FoNnBpV2prWWRZeTF2QlBiMm9namxIcENOZm5uVDM3bFpKbmlod3NhNnk2Z1V0VEhtdWE4UUx0cHR0Wl9QQ29zU2U3YnBZXzg1b1NmM3dwMGNsczZIbGhKbW5fTXpOQ25fX1RZMDZYMTI?oc=5",
       "source": "Google News: Klaviyo",
@@ -219,17 +208,6 @@
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
-      "published_ts": 1796025600.0
-    },
-    {
-      "title": "Agentic Commerce on Shopify: How It Works (2027) - Shopify",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xRGg2YjlxbHgySXF6ZXRBV3RUSFlVZVBNSDVyUWRrMDRQUjdnUzh6WnhCUmVPeWRVMXVpOEpYUklWRnV5UzROMTBjSmRub1JGNjlqWEs2SFpFQThVWHJmM1NBNXhoZw?oc=5",
-      "source": "Google News: Shopify",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "summary": "Agentic Commerce on Shopify: How It Works (2027) &nbsp;&nbsp; Shopify",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
       "published_ts": 1796025600.0
     },
     {
@@ -244,6 +222,17 @@
       "published_ts": 1795946430.0
     },
     {
+      "title": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? - ClickPost",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JVTVMYkpjVHNQQjFQTG5kZ1ltQVZ6WDdDZ0M2N0xTVHJPWE03RmlJTUR3ZXZEai1SUTRHSkxjZzBGNkhEa1UxYTlTbi1XTkhicjQtYmc5MHpweXYtMkc2dl8wRjl0dw?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "summary": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? &nbsp;&nbsp; ClickPost",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1795766400.0
+    },
+    {
       "title": "8 Best Post-Purchase Experience Platforms for US DTC Brands (2026) - ClickPost",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DYm5GYlVpM0FteVdIcXpPSmN3dTlub0N2OHFjeGJsRmRtazAxNDU2elZiQ2x0SE5rczFTbU94bVBnOVBscjl2UnJlMkE1VDNWMkdfS20tS2lncnZ5Q0NUTGxiZi1SNEIzV0E?oc=5",
       "source": "Google News: post-purchase ecommerce",
@@ -253,6 +242,17 @@
       "confidence": "medium",
       "reasoning": "Matched: post-purchase",
       "published_ts": 1793865600.0
+    },
+    {
+      "title": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO - Retail Technology Innovation Hub",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2RlbGNreXg5cmN5Y3c0b2JQOUtBNEYtNHRfb2hwY1B6ODE4eGNMakhGVXFRdlZ2WGtxVFROT2NzNm9ETkZGSFFxeWQ3QW1MOEFjVXFjMEFwNFpscjFXcHJwWFJZODFtelJGUm9JVHFmNHBVMzZlclc1RlhNYjBxRTlxdDZ5Z203d2ZPWmFRaDNNWWZOTmdVWmdrdE5UdWlpMUpBX01NUVg4MXJyUktYdG1kLXJwaGxXOVU3aUxpemVUQThDVWtzb2F4OUpKWUQ4T1JiQTdyWHZGYzVGWlE?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "summary": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO &nbsp;&nbsp; Retail Technology Innovation Hub",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1792479600.0
     },
     {
       "title": "Post-Purchase Experience: Best Practices for Ecommerce - Salesforce",
@@ -299,6 +299,17 @@
       "published_ts": 1768464000.0
     },
     {
+      "title": "PSG attentive to the goalkeeper market in event of Lucas Chevalier exit - Get French Football News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWFHRUdQMnNtNmtkQ3JRTWNTQVVoUkUwNDMzSi1ETlJwX0ZWR3duYmdBLUdRT0M3SUVqMUJWU3NYU2lCYTczeXRVb3ZUd2E3a3E0TXFqVWdKZmpXeTB3N01Cak8xeTA3VXV3WVptUkN1SFl5S3RTdVh3MEVLdlhjUjg3a010c2t2VjlQX3V1WmhCdzRseWNfc29mbkdfRW5rdTlOY0ozRi1rRG05cVZ3cFVPSmN5dw?oc=5",
+      "source": "Google News: Attentive",
+      "published": "Mon, 21 Dec 2026 18:06:08 GMT",
+      "summary": "PSG attentive to the goalkeeper market in event of Lucas Chevalier exit &nbsp;&nbsp; Get French Football News",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Attentive",
+      "published_ts": 1797876368.0
+    },
+    {
       "title": "\"Maybe the question is: on what matters are we attentive? To what do we pay attention?\"\n\nAddressing complaints about short attention spans, Cardinal Luis Antonio Tagle noted that people still focus closely on gossip, long broadcasts, and shopping prices—before posing a challenge for Advent.\n\nAmid last-minute Christmas preparations, he urged the congregation to look beyond surface displays and reflect on God's word.\n\n\"Ang bawat puto bumbong, bawat bibingka ay parang patikim ng paraiso. Pero kapag wala ang pagninilay sa salita ng Diyos, cholesterol lang 'yan.\"\n\nTagle presided over the Simbang Gabi at a packed St. Peter’s Basilica on Sunday, December 20. | via Bea Cuadra, ABS-CBN News - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS05RWV9pRHVZdkUzMmc3WXBEUVpzRnN4d1o0UmZBVU5hdXp6bGVyeGFZa3hCU2lSbGV3OVRTVldUSWI1dktTTlg5c1dkZ2F5RmZXUDc5U1dsdk80U1JaU3M4MXAyMGk2WS0tdWVMUnNzVElEWHlYVzh3ekEwaG5yYzZjRVZGY013U3BWSnU4b09RWlJPT3VxWFV0ZnZ5eHVTOEowQlM5akVpVUJGMTc3QnhiR2I1N2lPcFFhMVBXbFluWU9sRElWZHN2cFVyVi14cDdHaTJpM0w5dw?oc=5",
       "source": "Google News: Attentive",
@@ -308,6 +319,17 @@
       "confidence": "low",
       "reasoning": "Mentions Attentive",
       "published_ts": 1797807340.0
+    },
+    {
+      "title": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cc0p5VkNQYmtJa0NFS2ZZQmMyUUtFdlI4a2RQT2hNOWRUUmFyRVEtcG5DaGo4aHlTVnBna2dURnFBZkRqQnRKSnBublkxNHZwekE?oc=5",
+      "source": "Google News: Klaviyo",
+      "published": "Sat, 19 Dec 2026 17:11:12 GMT",
+      "summary": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History &nbsp;&nbsp; Yahoo! Finance Canada",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Klaviyo",
+      "published_ts": 1797700272.0
     },
     {
       "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance Singapore",
@@ -321,15 +343,37 @@
       "published_ts": 1797692645.0
     },
     {
-      "title": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers - The Florida Times-Union",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcndOOUFyVjk5OWYxRDFJcjFDeW90UjBLa1F3TTV3bGFyR21QTkZKaG5nR2FGNTFrc012ZmhEcE9LYUxLcW1yTF9hMjBnUlk3TTRiZ05aSFplQnktNzQ2dnpndk5INDdYZThqcXJiMTM3TEx6R1p6N2hMc2w1ZnRBUmJUR1o5S09rZE5wYVZ3eTJ5VHZmcGtsR0NNdGlBSll1S0NSeEdaOGRxVDNrN2JlVmZ4ZXRiYVN1b3FWSjRmRjZTZnktam8zSkRiN29Odm9NeV9jVlFWeldvdnhoajdxS3VNN3A?oc=5",
+      "title": "Attentive Mobile - 2026 Funding Rounds & List of Investors - Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUjhpU05FZk1OWXJYdGJxSERjVkhfdV9ILXczeV9Ga3dXdVpFWlRlYzVpeVhjSWU2YU5jR285eS0tSmR4aks0MFd5enUwa1prM25lanJhX2o5SzNET2FUUFcwVk5iT2ZjcmtVSHU5V093aUxveUZ3b0VmUXhqLXVQSHN0ajlrN0pwWnV3em0xNW8xLThWb0h0emY3dkZjWlU1LWRURlpvaFVoc1ViVjRBc0t4cjF0dw?oc=5",
+      "source": "Google News: Attentive",
+      "published": "Fri, 18 Dec 2026 19:30:12 GMT",
+      "summary": "Attentive Mobile - 2026 Funding Rounds & List of Investors &nbsp;&nbsp; Tracxn",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Attentive + funding round",
+      "published_ts": 1797622212.0
+    },
+    {
+      "title": "Attentive - Company Level (AENVZZX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81SjdNQ0NhV0dNaVpaQldTQXl5eUJ2WF9nekk1anhSRTVVX2QzUDlyLW9sOXVkVmp1MlBKNlQ2dlhIZ0pJYzhwNFB1eklLMmVkVGU2WjdB?oc=5",
+      "source": "Google News: Attentive",
+      "published": "Wed, 16 Dec 2026 22:46:44 GMT",
+      "summary": "Attentive - Company Level (AENVZZX) Stock Price, News, Quote & History &nbsp;&nbsp; Yahoo! Finance Canada",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Attentive",
+      "published_ts": 1797461204.0
+    },
+    {
+      "title": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVjc0V3JyZ3YxVWdBek9ENVo1aVlqMWs2MndZVXlvVi1hRTBUdEhNTm9FNXNmdlZpVmpyQkVsSlVrS0pNUVlGamZRMXFsbGhrVkdVOVdtek9xNXdDMjJUQ3p1ekNlUzRSSjdISnBWUjBOcnpieGRyNHpqVi1PS2k0ZUNxTXJ2MTdHZVFVeVJKU00yeW9fR2dob19veG5qZ3RZYnEzZ1IwRkVia1ZnTmlZ?oc=5",
       "source": "Google News: ShipStation",
-      "published": "Wed, 16 Dec 2026 06:20:47 GMT",
-      "summary": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers &nbsp;&nbsp; The Florida Times-Union",
+      "published": "Wed, 16 Dec 2026 11:36:49 GMT",
+      "summary": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers &nbsp;&nbsp; The National Law Review",
       "classification": "threat",
       "confidence": "medium",
       "reasoning": "Shipstation + launches",
-      "published_ts": 1797402047.0
+      "published_ts": 1797421009.0
     },
     {
       "title": "Omnisend Launches Instagram-to-email Automation and Gamified Popups to Help Merchants Prepare for the Holiday Season - CustomerThink",
@@ -341,17 +385,6 @@
       "confidence": "medium",
       "reasoning": "Omnisend + launches",
       "published_ts": 1795161600.0
-    },
-    {
-      "title": "Attentive.ai acquires Takeoff Monkey to expand AI landscaping takeoffs - Landscape Management",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2J4Vkt1eFBqSC1xaExkYl9WOTYzUGVEOUZiQW5hckNkS0YtREtYRWN0djVvbGpvNkx1Rlk0U2VkR3ZEemZjdEk1a0YzYXU2QmdfRnZPTHpzZ0Mta3NPeEtTaDFVYnpaU09DLXkyd3JfaFozMzlzbHc1b0RLLV9XSXRnVTdVaHIzWDh5bTdqbkN2cGh6Z1RJRy15dGZLMjIwT2NPbTllb1U3TTA?oc=5",
-      "source": "Google News: Attentive",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "summary": "Attentive.ai acquires Takeoff Monkey to expand AI landscaping takeoffs &nbsp;&nbsp; Landscape Management",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Attentive + acquires",
-      "published_ts": 1794902400.0
     },
     {
       "title": "Attentive.ai acquires Takeoff Monkey - Lawn & Landscape",
@@ -429,14 +462,36 @@
       "confidence": "low",
       "reasoning": "Mentions Omnisend",
       "published_ts": 1769673600.0
+    },
+    {
+      "title": "Returns Tech Company Narvar Launches Pickup Service - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWZhTjNSUTdWVWdzS1Q0RHZGTjdoZW9Wc2J6cjBIRDhTSjB6ZVI1RDRVOEh3T0ZoSzdQQUpBRnp6c0FOVEltYXJIbk51b1V1SV9kM3RtVHBhaUtVTlJEOXNwbkxOaWdiSkhoUHJlZmhuWlZObTk0Z2N3a1lnbmFtM0R3dlZLZVlRVzVCMDAzVkFoY0M4?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Mon, 07 Mar 2022 08:00:00 GMT",
+      "summary": "Returns Tech Company Narvar Launches Pickup Service &nbsp;&nbsp; Business Insider",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Narvar + launches",
+      "published_ts": 1646640000.0
+    },
+    {
+      "title": "Post-purchase firm Narvar raises $30M - Retail Dive",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUWE1d2V5bF9GazRHODdJNmRIcjd4bUpoZll3S19oM0NOUk1NRmsxRWlTV2puTllvY2Z2eFNlS1dFMlkxVVNJQVd0ZWJfaVF4R1lfaUh1NGNGWEJPZlFLa25iRkwwNTlVMHZUYjh5Z2FfZUpiQTBjOXNpci1aNW9Wbkt3?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Wed, 29 Aug 2018 07:00:00 GMT",
+      "summary": "Post-purchase firm Narvar raises $30M &nbsp;&nbsp; Retail Dive",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Narvar + raises",
+      "published_ts": 1535526000.0
     }
   ],
   "stats": {
-    "total_fetched": 229,
-    "kept": 39,
+    "total_fetched": 200,
+    "kept": 44,
     "opportunities": 27,
-    "threats": 12,
+    "threats": 17,
     "classifier_mode": "keyword",
-    "runtime_seconds": 10.6
+    "runtime_seconds": 9.4
   }
 }
