@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:46:20.777793+00:00",
+  "updated": "2026-12-22T12:17:51.178836+00:00",
   "items": [
     {
       "title": "Pickle, Meta's Muse spur Korean payment firms to prepare for agentic commerce - The Korea Times",
@@ -57,6 +57,17 @@
       "published_ts": 1797862935.0
     },
     {
+      "title": "Amazon strikes AI shopping deal with Instinct, keeps the checkout - GeekWire",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTI2VGtSNDZvR3RDeHRjdVczb2p3NFhSYkoyc3BhZTcwYUI5djM3MTJDY1Q5eHlfQ1o5cjhRNC1lQUpUdkFCWExQY2RVMjM4WmUzUzd6dFh5UHE3c0JaM1pNU3k5WWdPd0g2YWxCYV95OWRuWUVMQWFlOGlQSmVQRUZQVF9BbWV3Uzg2cVdFci1TNDUtSnI1UEFtNA?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Mon, 21 Dec 2026 14:02:10 GMT",
+      "summary": "Amazon strikes AI shopping deal with Instinct, keeps the checkout &nbsp;&nbsp; GeekWire",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1797861730.0
+    },
+    {
       "title": "Gary Vaynerchuk on rise of agentic commerce: Whenever you fight what the consumer wants, you lose - CNBC",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMmxmQXl5TUFTQmlLTWNMcG5Qa09pN2JvbUpMMENXWWdzMnl1aWFDUGk2eVhoTUJ3S1VLNkNrQkpzcHZFT1d4TFBjU2x2MkFkNGllSEpiZDBXY2Y5TVFmczRsOUh1U09QM0JTYUNUZ0ZlYl9PNFJrckxER2pXV2kzVkRxZEpjMGRxUE14X1dwWHB6YmktMWVSQlY0ZjBVSkwtSm9lZEFNUTgtOTdZc21WYU1STkRURHFIZWpyT0lQbVpvNVUtLWFOUC1oUG50ZGR0bXh6NA?oc=5",
       "source": "Google News: agentic commerce",
@@ -79,17 +90,6 @@
       "published_ts": 1797852600.0
     },
     {
-      "title": "Is banking infrastructure ready for the rise of agentic commerce? - TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3d6RDV4dHl1WEw1QXlsZDdWSktxMmRkWU9oYUlXNmY0dEhfZzhkdFIzWHRVNUFyXzZDOTMtZWhCNF9ydmZvQ1doSzVlZXNZekFDNHJfOEgteUNzQlFhVFhndldyTEpVVjRRZExRVWtkUzJUT0pkRXUwMFNCU3FEU1RIR1dKSG5wTl9ZVTVBZGNqOWJxS1VMODVR?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Mon, 21 Dec 2026 10:15:13 GMT",
-      "summary": "Is banking infrastructure ready for the rise of agentic commerce? &nbsp;&nbsp; TechRadar",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797848113.0
-    },
-    {
       "title": "Stripe Lets AI Shopping Agents Take a Cut of Sales - PYMNTS.com",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTMxMzF3VzJFU0VZVXJlMGRzRml5OVc3aDk0ZW5yNzZDYWNPNVZxTlNqNnQtYWs1Zmd4Uzh1ekZsdkZGaFBlcXJTc1B5M0FtblRRS1V3UTVkSUpZZ0U3YnluZ01kVVFFRUZZQnJWUFpDRFZqTVppZkl6Y1hweS0ybkZkM0J0ejRiSXF6STRXMzFaNm9vWHhGZDdfMmt0YjVIRHEtSzNWTExkZEkw?oc=5",
       "source": "Google News: AI shopping agent",
@@ -110,17 +110,6 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1797616335.0
-    },
-    {
-      "title": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it - Modern Retail",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUDl4VkVzMk5rclM2OXVfMlFaUDFObFhVMGpKdm9lMkNGRzlpek5ONE9nUW42OElZUEVWTmh1Mm9SUzFRdk5GSU9yOGZBWWg0Vm5PT1puMFRRcUwySGpCUTBKRGFqUEF5OXBWT25IeEZGWEFINUJNdkV2WjdRTlp2S2x2MXlzdHRrYTJjSkljRHJ5T3U3azZpNm5Zb2lTamtoRm54UVF1Tm9EdEViLWk5N1VNaVBJQQ?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Thu, 17 Dec 2026 21:20:26 GMT",
-      "summary": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it &nbsp;&nbsp; Modern Retail",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797542426.0
     },
     {
       "title": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it",
@@ -321,17 +310,6 @@
       "published_ts": 1797807340.0
     },
     {
-      "title": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cc0p5VkNQYmtJa0NFS2ZZQmMyUUtFdlI4a2RQT2hNOWRUUmFyRVEtcG5DaGo4aHlTVnBna2dURnFBZkRqQnRKSnBublkxNHZwekE?oc=5",
-      "source": "Google News: Klaviyo",
-      "published": "Sat, 19 Dec 2026 17:11:12 GMT",
-      "summary": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History &nbsp;&nbsp; Yahoo! Finance Canada",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Klaviyo",
-      "published_ts": 1797700272.0
-    },
-    {
       "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance Singapore",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wTkJENUlJTXQ4WEVRUl81RTFCM2hNNkZQWmgzeXM0em5tb2cyUnVKalBEb05NbUNWYzAzd2IyNkpvYmhkM3ktOVJxSldBYkNSTGc?oc=5",
       "source": "Google News: Klaviyo",
@@ -341,6 +319,28 @@
       "confidence": "low",
       "reasoning": "Mentions Klaviyo",
       "published_ts": 1797692645.0
+    },
+    {
+      "title": "Attentive Mobile - 2026 Funding Rounds & List of Investors - Tracxn",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUjhpU05FZk1OWXJYdGJxSERjVkhfdV9ILXczeV9Ga3dXdVpFWlRlYzVpeVhjSWU2YU5jR285eS0tSmR4aks0MFd5enUwa1prM25lanJhX2o5SzNET2FUUFcwVk5iT2ZjcmtVSHU5V093aUxveUZ3b0VmUXhqLXVQSHN0ajlrN0pwWnV3em0xNW8xLThWb0h0emY3dkZjWlU1LWRURlpvaFVoc1ViVjRBc0t4cjF0dw?oc=5",
+      "source": "Google News: Attentive",
+      "published": "Fri, 18 Dec 2026 19:30:12 GMT",
+      "summary": "Attentive Mobile - 2026 Funding Rounds & List of Investors &nbsp;&nbsp; Tracxn",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Attentive + funding round",
+      "published_ts": 1797622212.0
+    },
+    {
+      "title": "Yotpo data breach hits Australian major retailers. Here's what you should know - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
+      "source": "Google News: Yotpo",
+      "published": "Thu, 17 Dec 2026 04:25:54 GMT",
+      "summary": "Yotpo data breach hits Australian major retailers. Here's what you should know &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Yotpo",
+      "published_ts": 1797481554.0
     },
     {
       "title": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers - The Florida Times-Union",
@@ -420,17 +420,6 @@
       "published_ts": 1791270000.0
     },
     {
-      "title": "Postscript: Mark Singer - The New Yorker",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZcGpGUW4zU0RKSV9ZbmpSSFdybFFEdG1YdWxIakNzTHpPQTFRaUJHXzQzLUxzTlBJQ0lVZHowU1dhWEFHclJLZS11X1J4UWVMNTlMeTlDaWN3Z2xNWDBlSW1ZUHlEa0RwU1dHc0NTb1BLaGVZOC1j?oc=5",
-      "source": "Google News: Postscript",
-      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
-      "summary": "Postscript: Mark Singer &nbsp;&nbsp; The New Yorker",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Postscript",
-      "published_ts": 1782716400.0
-    },
-    {
       "title": "Reward or threat? Omnisend offers quarterly raises for employees who use AI to drive business impact—and says those who don’t will get left behind - Fortune",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1hOVXJRczdUYnE3Y0xMWkVjR2UwbWFtY29DQTZWdDBBNElMcDVCeHg0YlRVRXZjM1U2bGJHTzZMaTRYTXR3OEJ6T0h5cFlFbTVrZTdpQktRbkxtVmJQVEJvRUx6bG1aTmU3bi1hSHFHTUJqbVJEVllEbWdHeXMtaGpUYkItNjZ4Z0g4OUJYNERsNjdnZmtZNVhQU2xfX1lhbV9icjJR?oc=5",
       "source": "Google News: Omnisend",
@@ -476,11 +465,11 @@
     }
   ],
   "stats": {
-    "total_fetched": 239,
-    "kept": 43,
-    "opportunities": 27,
+    "total_fetched": 249,
+    "kept": 42,
+    "opportunities": 26,
     "threats": 16,
     "classifier_mode": "keyword",
-    "runtime_seconds": 10.4
+    "runtime_seconds": 9.6
   }
 }
