@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:20:59.844605+00:00",
+  "updated": "2026-12-22T04:46:20.777793+00:00",
   "items": [
     {
       "title": "Pickle, Meta's Muse spur Korean payment firms to prepare for agentic commerce - The Korea Times",
@@ -13,11 +13,11 @@
       "published_ts": 1797890400.0
     },
     {
-      "title": "Amazon opens up to outside AI shopping agents — as long as they show its ads and leave out rivals - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPallLSmdqRVlMNUhSeTczU242ZVpfZlIzUEZkRkpLR1FiTmxFV3hjeDVTNXZLUl95MjZBWGtMWlNkdFdhbEZ1TWszbGtlNHp5QVBmNEtJRnZCRm5ObVNuNjl5ZjVxS3dkcnp4dFkxUDVKdVpZUlh1Wmhya2FWMk1jeGdtZmxrVFpIUXgtN01Pd2ZtVklSWXJKbnRqOXExcTFmLVo5eFplYS1DZHBfbURtYlQxcjhxR0tqazdEVy1Eb1V6NEU0RFFVcUJaMkhBNng1eGt4UTNDYzlLSmwxc2JDN3VQc2h6LUFObWJkVg?oc=5",
+      "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa1JLLXlMTV9ick9LeE9RN1FmVzBwektlM19hSFFPRlc0QWRPaU5JbHgxUFh3Tk5iNENyS3hOWm5fUHA4eEcwYmU4eE44V3J5UVRpcUU3eFBMVE1aeU9sazV5MklRMjJXc2FSQnlxNndLSk1sTFFnS1FIOWtZVFhaaTk4ZHROTUQ5a0VpZk9MbERodW1WbWdBMzB3cHhmcTVRTXdpZlM1eC0zTW5JQlVHU253WjlYS0FOenZ4UUktcUI5RHBNYkpOOGE2TWZxdGpBSmoxSzJ3?oc=5",
       "source": "Google News: AI shopping agent",
       "published": "Mon, 21 Dec 2026 17:48:00 GMT",
-      "summary": "Amazon opens up to outside AI shopping agents — as long as they show its ads and leave out rivals &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals &nbsp;&nbsp; Yahoo Finance",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -35,6 +35,17 @@
       "published_ts": 1797868188.0
     },
     {
+      "title": "The Hidden Economics of Agentic Commerce | - Opus Research |",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjc2Tmtfem1kOUtXNlBzVjEtVUlBQlJqVHR6LVpQenJZQnJTbjhuNE9IZWVqUGdPamVQdmtPZTFFTy1zY25HNU9NVHZoY0pTWGdITWIwMC1lT2hFRFNpbHVrS2ZOaF9LSW1VbHhEd2VKd051a1dUY1dBZDhmZkFrSTRCVQ?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Mon, 21 Dec 2026 15:28:48 GMT",
+      "summary": "The Hidden Economics of Agentic Commerce | &nbsp;&nbsp; Opus Research |",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1797866928.0
+    },
+    {
       "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents - CNBC",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45a05qLWViQU5jLVNZbVJudlZ0VUlXWThrd0lYVjZrZzlSZHlYVzNZazRXazZNamhRR0pmNEtQWkV1dlpLeVJHX3NJLUJpa2F1SFpXMUlwZEJUR1p2RWdSSWNrMDRSazBDdEF3NTFn0gFzQVVfeXFMTWx2OGM5Nk8xSXZpaEJ5dlBmUDJXeFhDQkN0QTNvczNLd0U0REpHdDJEZnJ5MmJZVnJEZFRnR243WlRoY1BnOWlld1FxQ3JEWlg5RVo3dGdXbUZGYWxPUF9nNlRKS0dOUE1xSFNXYldpc0xUUQ?oc=5",
       "source": "Google News: AI shopping agent",
@@ -44,17 +55,6 @@
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1797862935.0
-    },
-    {
-      "title": "Amazon strikes AI shopping deal with Instinct, keeps the checkout - GeekWire",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOTI2VGtSNDZvR3RDeHRjdVczb2p3NFhSYkoyc3BhZTcwYUI5djM3MTJDY1Q5eHlfQ1o5cjhRNC1lQUpUdkFCWExQY2RVMjM4WmUzUzd6dFh5UHE3c0JaM1pNU3k5WWdPd0g2YWxCYV95OWRuWUVMQWFlOGlQSmVQRUZQVF9BbWV3Uzg2cVdFci1TNDUtSnI1UEFtNA?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Mon, 21 Dec 2026 14:02:10 GMT",
-      "summary": "Amazon strikes AI shopping deal with Instinct, keeps the checkout &nbsp;&nbsp; GeekWire",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1797861730.0
     },
     {
       "title": "Gary Vaynerchuk on rise of agentic commerce: Whenever you fight what the consumer wants, you lose - CNBC",
@@ -343,37 +343,26 @@
       "published_ts": 1797692645.0
     },
     {
-      "title": "Attentive Mobile - 2026 Funding Rounds & List of Investors - Tracxn",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUjhpU05FZk1OWXJYdGJxSERjVkhfdV9ILXczeV9Ga3dXdVpFWlRlYzVpeVhjSWU2YU5jR285eS0tSmR4aks0MFd5enUwa1prM25lanJhX2o5SzNET2FUUFcwVk5iT2ZjcmtVSHU5V093aUxveUZ3b0VmUXhqLXVQSHN0ajlrN0pwWnV3em0xNW8xLThWb0h0emY3dkZjWlU1LWRURlpvaFVoc1ViVjRBc0t4cjF0dw?oc=5",
-      "source": "Google News: Attentive",
-      "published": "Fri, 18 Dec 2026 19:30:12 GMT",
-      "summary": "Attentive Mobile - 2026 Funding Rounds & List of Investors &nbsp;&nbsp; Tracxn",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Attentive + funding round",
-      "published_ts": 1797622212.0
-    },
-    {
-      "title": "Attentive - Company Level (AENVZZX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81SjdNQ0NhV0dNaVpaQldTQXl5eUJ2WF9nekk1anhSRTVVX2QzUDlyLW9sOXVkVmp1MlBKNlQ2dlhIZ0pJYzhwNFB1eklLMmVkVGU2WjdB?oc=5",
-      "source": "Google News: Attentive",
-      "published": "Wed, 16 Dec 2026 22:46:44 GMT",
-      "summary": "Attentive - Company Level (AENVZZX) Stock Price, News, Quote & History &nbsp;&nbsp; Yahoo! Finance Canada",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Attentive",
-      "published_ts": 1797461204.0
-    },
-    {
-      "title": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers - The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVjc0V3JyZ3YxVWdBek9ENVo1aVlqMWs2MndZVXlvVi1hRTBUdEhNTm9FNXNmdlZpVmpyQkVsSlVrS0pNUVlGamZRMXFsbGhrVkdVOVdtek9xNXdDMjJUQ3p1ekNlUzRSSjdISnBWUjBOcnpieGRyNHpqVi1PS2k0ZUNxTXJ2MTdHZVFVeVJKU00yeW9fR2dob19veG5qZ3RZYnEzZ1IwRkVia1ZnTmlZ?oc=5",
+      "title": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers - The Florida Times-Union",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcndOOUFyVjk5OWYxRDFJcjFDeW90UjBLa1F3TTV3bGFyR21QTkZKaG5nR2FGNTFrc012ZmhEcE9LYUxLcW1yTF9hMjBnUlk3TTRiZ05aSFplQnktNzQ2dnpndk5INDdYZThqcXJiMTM3TEx6R1p6N2hMc2w1ZnRBUmJUR1o5S09rZE5wYVZ3eTJ5VHZmcGtsR0NNdGlBSll1S0NSeEdaOGRxVDNrN2JlVmZ4ZXRiYVN1b3FWSjRmRjZTZnktam8zSkRiN29Odm9NeV9jVlFWeldvdnhoajdxS3VNN3A?oc=5",
       "source": "Google News: ShipStation",
-      "published": "Wed, 16 Dec 2026 11:36:49 GMT",
-      "summary": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers &nbsp;&nbsp; The National Law Review",
+      "published": "Wed, 16 Dec 2026 06:20:47 GMT",
+      "summary": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers &nbsp;&nbsp; The Florida Times-Union",
       "classification": "threat",
       "confidence": "medium",
       "reasoning": "Shipstation + launches",
-      "published_ts": 1797421009.0
+      "published_ts": 1797402047.0
+    },
+    {
+      "title": "Intuit: Great Valuation, Especially As Mailchimp Sale Refocuses The Business (NASDAQ:INTU) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQVBjb2Y3NlNxOU5JdGlLWGVqdzZUckNmQkR3UFFnZUZVMTRjemR1SGZ6YWt3NXo1eC1JU0pLRnF5emp6QWpBblFTUW1RaFUyWHJjY2VaY0YxbkhncmE4OEdINHc0R3d1TEhxZDlMcTFITy16T1F3dVNMR0Z2SVo4SXVRQWNDUG1BMDFtNWRVMFdTeURXQUV5MlNtNWd3UQ?oc=5",
+      "source": "Google News: Mailchimp",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "summary": "Intuit: Great Valuation, Especially As Mailchimp Sale Refocuses The Business (NASDAQ:INTU) &nbsp;&nbsp; Seeking Alpha",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Mailchimp + valuation",
+      "published_ts": 1795939200.0
     },
     {
       "title": "Omnisend Launches Instagram-to-email Automation and Gamified Popups to Help Merchants Prepare for the Holiday Season - CustomerThink",
@@ -487,11 +476,11 @@
     }
   ],
   "stats": {
-    "total_fetched": 200,
-    "kept": 44,
+    "total_fetched": 239,
+    "kept": 43,
     "opportunities": 27,
-    "threats": 17,
+    "threats": 16,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.4
+    "runtime_seconds": 10.4
   }
 }
