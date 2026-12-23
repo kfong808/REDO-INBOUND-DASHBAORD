@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T06:43:59.404547+00:00",
+  "updated": "2026-12-23T14:30:06.567073+00:00",
   "items": [
     {
       "title": "Optimizing Retail Data Feed Refresh Rates for Agentic Commerce - CryptoRank",
@@ -22,17 +22,6 @@
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1798002260.0
-    },
-    {
-      "title": "Optimizing Retail Data Feed Refresh Rates for Agentic Commerce - Forkast News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbmEzcjZlSk1vOHdydGY4dFlrN2MxdDRUZWdJel9HcVZQTGJ2eC1BQy1ienRwd2p4dURiUnJKMk5laUh1V3pKY3V4ZUE1aXdGRGdSQUxBcm1kbTU0YUc2dHlaN1dGWTBWRkI0a3gxU3U3NnFsOVhlZzNnNFU0UGQ1YnhOZHlDUE9vODhyVQ?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Tue, 22 Dec 2026 18:32:28 GMT",
-      "summary": "Optimizing Retail Data Feed Refresh Rates for Agentic Commerce &nbsp;&nbsp; Forkast News",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797964348.0
     },
     {
       "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping - Finextra Research",
@@ -66,6 +55,17 @@
       "confidence": "medium",
       "reasoning": "Matched: post-purchase",
       "published_ts": 1797944425.0
+    },
+    {
+      "title": "Global Payments: Securing the Age of Agentic Commerce - FinTech Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLWFkV0l3MDM3V3pSMnhZQWt3WDZuU2xRTGxVQjJxUUFYWHRSX2pXRzJQTDlORW4yOTRRY1hyNFNpdXRLSnZzMFJlUzh1b3JROWY0Znh0N0xKSnpuTVV4ZGlwUUdtTFhkWDMyYUJzazY1OXRaeExJbjNYb3dXSzZYRlZaMVl3YVJaUTRqRmNB?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Tue, 22 Dec 2026 08:41:00 GMT",
+      "summary": "Global Payments: Securing the Age of Agentic Commerce &nbsp;&nbsp; FinTech Magazine",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1797928860.0
     },
     {
       "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals - Yahoo Finance",
@@ -167,17 +167,6 @@
       "published_ts": 1797616335.0
     },
     {
-      "title": "The Relationship Between Agentic Commerce And Consumer Behavior - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM21mRmVPUWZOaTczdmNkYXVtc2N0M2tpUzF6djNnWnFCVFhqaEc2TlRPZk1ZMFBrTWhfQUpqZF9UeG4xUXZOdV9zNVF5NmNWZkNELU5tZFRDc21aSm9hOGNUaEpxeGdOZ1VwdEtsZkEwY3BmQmRnM3pXa0NQNnNjd01ydVdlTE5YT01HcmpzLUFiaDlKOEhpY3RhVjdFbjBrb2NRWGRaWXdaMFUtbE5rWDN1VmExUQ?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Thu, 17 Dec 2026 15:00:00 GMT",
-      "summary": "The Relationship Between Agentic Commerce And Consumer Behavior &nbsp;&nbsp; Forbes",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797519600.0
-    },
-    {
       "title": "New Ecommerce Tools: December 16, 2026",
       "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
       "source": "Practical Ecommerce",
@@ -211,17 +200,6 @@
       "published_ts": 1796561503.0
     },
     {
-      "title": "My AI shopping agent failed me on Black Friday - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2FUZktoWXUxLWgyS1dBUENuTUl5MmN2aFZxcW9ZN3ZXQ1M0TUZlU1VIZW5QTFlUb3VFbzVZU21zQVVaM0c4S29ZQWFFLUc0Mkx6Rkh2amlCTG5lOGdub2lQLU5SSkw1Y3hfcDBlTVZXNERUbm5RLWZYcE5mUFE4dGJzTXhkT05qa3QxVXBQNS1QODFw?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "summary": "My AI shopping agent failed me on Black Friday &nbsp;&nbsp; The Verge",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1796284800.0
-    },
-    {
       "title": "Klaviyo Co-Founder & CEO Andrew Bialecki on holiday sales and AI shopping - CNBC",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUhpdnoxRExPaHVCc2poMEsxS2J6eFRjMUpNVHJ4N3FqVG5YY0VJZHVXQm84OW1UampzQ0hNZUVSdHQtVk1nZ1VMa1FoNnBpV2prWWRZeTF2QlBiMm9namxIcENOZm5uVDM3bFpKbmlod3NhNnk2Z1V0VEhtdWE4UUx0cHR0Wl9QQ29zU2U3YnBZXzg1b1NmM3dwMGNsczZIbGhKbW5fTXpOQ25fX1RZMDZYMTI?oc=5",
       "source": "Google News: Klaviyo",
@@ -242,17 +220,6 @@
       "confidence": "medium",
       "reasoning": "Matched: post-purchase",
       "published_ts": 1795766400.0
-    },
-    {
-      "title": "Are CPG Companies Ready for Agentic Commerce? - Boston Consulting Group",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb2R6V0stTUZVQ0VNNndHTFNLWm94QjlNNzFZbVN2a0ZwOVBwd3VfcTg1TWJKNXFKSGg2cDJmLXBsY1h3VVo1Rm1xYk5lRjRuc1lQSXVvVDNzY3JiYkR3eWR3dkNzbkVWenFfdThuQkU1Qm1nb25Wd0xNUHdJWG03NGpR?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "summary": "Are CPG Companies Ready for Agentic Commerce? &nbsp;&nbsp; Boston Consulting Group",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1793343600.0
     },
     {
       "title": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO - Retail Technology Innovation Hub",
@@ -308,6 +275,28 @@
       "confidence": "medium",
       "reasoning": "Matched: post-purchase",
       "published_ts": 1768464000.0
+    },
+    {
+      "title": "8 Best Post-Purchase Experience Platforms for US DTC Brands (2026) - ClickPost",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DYm5GYlVpM0FteVdIcXpPSmN3dTlub0N2OHFjeGJsRmRtazAxNDU2elZiQ2x0SE5rczFTbU94bVBnOVBscjl2UnJlMkE1VDNWMkdfS20tS2lncnZ5Q0NUTGxiZi1SNEIzV0E?oc=5",
+      "source": "Google News: post-purchase ecommerce",
+      "published": "Thu, 01 Jan 1970 00:00:00 GMT",
+      "summary": "8 Best Post-Purchase Experience Platforms for US DTC Brands (2026) &nbsp;&nbsp; ClickPost",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 0.0
+    },
+    {
+      "title": "Klaviyo, Inc. Series A Market Cap – NYSE:KVYO - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LUEVLUXUtSDE4NVlpUXgtejB4ZU52Vjd5cF9qalhBOVM4SVE1UnBlRjhZeDd5aHBsNUNLZWdEMDJBSENXMTVJLUFDRURybzl3dmkzUktPZ2VJMTl5NF96SThuRmhTNUhlR2lWeWxQbGc0M3NTalFn?oc=5",
+      "source": "Google News: Klaviyo",
+      "published": "Wed, 23 Dec 2026 02:57:27 GMT",
+      "summary": "Klaviyo, Inc. Series A Market Cap – NYSE:KVYO &nbsp;&nbsp; TradingView",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Klaviyo + series a",
+      "published_ts": 1797994647.0
     },
     {
       "title": "PSG attentive to the goalkeeper market in event of Lucas Chevalier exit - Get French Football News",
@@ -499,10 +488,10 @@
   ],
   "stats": {
     "total_fetched": 249,
-    "kept": 45,
-    "opportunities": 28,
-    "threats": 17,
+    "kept": 44,
+    "opportunities": 26,
+    "threats": 18,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.6
+    "runtime_seconds": 11.0
   }
 }
