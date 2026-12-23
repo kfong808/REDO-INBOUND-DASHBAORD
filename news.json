@@ -1,50 +1,6 @@
 {
-  "updated": "2026-12-22T19:44:35.640253+00:00",
+  "updated": "2026-12-23T00:02:01.163326+00:00",
   "items": [
-    {
-      "title": "Optimizing Retail Data Feed Refresh Rates for Agentic Commerce - Forkast News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbmEzcjZlSk1vOHdydGY4dFlrN2MxdDRUZWdJel9HcVZQTGJ2eC1BQy1ienRwd2p4dURiUnJKMk5laUh1V3pKY3V4ZUE1aXdGRGdSQUxBcm1kbTU0YUc2dHlaN1dGWTBWRkI0a3gxU3U3NnFsOVhlZzNnNFU0UGQ1YnhOZHlDUE9vODhyVQ?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Tue, 22 Dec 2026 18:32:28 GMT",
-      "summary": "Optimizing Retail Data Feed Refresh Rates for Agentic Commerce &nbsp;&nbsp; Forkast News",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797964348.0
-    },
-    {
-      "title": "Amazon has partnered with Instinct to bring agentic commerce into shopping - Finextra Research",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdFdaWVU1ZENlWTZvdHloeXVRc3cwSUp6RDNJX05na2pWLWVtVG5uWmdYa2UxZ0cyb29TRzRyNUJpbDR3Y2JwNUhjUWxTTHhoQUlvVkFDQnEwTXZSaUNvVEJLUlA2WUZtbk91RklpcFlyNDhpQ2tnUUthZm9xY1B6ckItSFpXSXhodEhhS19XcmVGMXNPa3VUQVdFODU5RFNhMmtPQXNtUktSVzB5S2hJbTJKd1dBWk9S?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Tue, 22 Dec 2026 17:16:00 GMT",
-      "summary": "Amazon has partnered with Instinct to bring agentic commerce into shopping &nbsp;&nbsp; Finextra Research",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797959760.0
-    },
-    {
-      "title": "Amazon’s AI Agent Reversal Could Set the Course for Agentic Commerce - PaymentsJournal",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaWdwVjZyZ3NEc2lEaEg2YlR2ZFlDcnNmOGtFa2ktSEtENU1Kd3RZMmV2UDBWd1VtS3ZCWmZnNC1BSl9OMXAzUWZ4M0Q0Vm5ESFNWQTVrNUJBeU16eFNtMnh6bG5fLWxTN2ZfTE9hZkVLd3F4bUFtYkhJM0JhVDYzVVdHYkZKMmVlZXhWREowNFBDWk1NM3V0SU1tbGE1QkZRTEHSAacBQVVfeXFMT2F2YkUyX2dibUFHOEhpRDY2U0gtUlNZZ3pjZXprUEk0UjZTWlhCblZVTFJyV29GVGtreXJPVlY1RGl4U1czNWFLV2FvUjVNWFZhRTFOOVMxcG9pYkRydTZ2Y3pibS1tekMtSmI3MERGSUNvN2ZObmdoWjh2MUtoY1Jpd2xUcl9xOHFoOHFrUk9LcENIakhGXzJhaUg0V3ZHS2VyVjZkV3c?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Tue, 22 Dec 2026 14:00:00 GMT",
-      "summary": "Amazon’s AI Agent Reversal Could Set the Course for Agentic Commerce &nbsp;&nbsp; PaymentsJournal",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797948000.0
-    },
-    {
-      "title": "Why Post-Purchase Intelligence Is Becoming the New Frontline of AI-Driven Retail - WWD",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGZYbEhoYlY3RFdrTi1WQ1V6M2VwVEFGS190V2pGbmVzSDk4MFBqYkZJaTM3a09YMHNlbXByMTh0NzFZNlBSaDAzb1IwWlRoTVQxWmNuZWRsODVzNTRFSHpzdnkxdW9JOG9iMjJsRDNLNzFFcmNnOTBOU0MzUkljZHZhX1RJaGNRQ1VleVg1VkM1cDdVRGlVT2dXWWJEV2wwZmllQmtzS2t0MmNVd00xa25MTEtWRENTNk5z?oc=5",
-      "source": "Google News: Narvar",
-      "published": "Tue, 22 Dec 2026 13:00:25 GMT",
-      "summary": "Why Post-Purchase Intelligence Is Becoming the New Frontline of AI-Driven Retail &nbsp;&nbsp; WWD",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: post-purchase",
-      "published_ts": 1797944425.0
-    },
     {
       "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa1JLLXlMTV9ick9LeE9RN1FmVzBwektlM19hSFFPRlc0QWRPaU5JbHgxUFh3Tk5iNENyS3hOWm5fUHA4eEcwYmU4eE44V3J5UVRpcUU3eFBMVE1aeU9sazV5MklRMjJXc2FSQnlxNndLSk1sTFFnS1FIOWtZVFhaaTk4ZHROTUQ5a0VpZk9MbERodW1WbWdBMzB3cHhmcTVRTXdpZlM1eC0zTW5JQlVHU253WjlYS0FOenZ4UUktcUI5RHBNYkpOOGE2TWZxdGpBSmoxSzJ3?oc=5",
@@ -66,17 +22,6 @@
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1797868188.0
-    },
-    {
-      "title": "The Hidden Economics of Agentic Commerce | - Opus Research |",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUjc2Tmtfem1kOUtXNlBzVjEtVUlBQlJqVHR6LVpQenJZQnJTbjhuNE9IZWVqUGdPamVQdmtPZTFFTy1zY25HNU9NVHZoY0pTWGdITWIwMC1lT2hFRFNpbHVrS2ZOaF9LSW1VbHhEd2VKd051a1dUY1dBZDhmZkFrSTRCVQ?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Mon, 21 Dec 2026 15:28:48 GMT",
-      "summary": "The Hidden Economics of Agentic Commerce | &nbsp;&nbsp; Opus Research |",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797866928.0
     },
     {
       "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents - CNBC",
@@ -101,17 +46,6 @@
       "published_ts": 1797861730.0
     },
     {
-      "title": "Gary Vaynerchuk on rise of agentic commerce: Whenever you fight what the consumer wants, you lose - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMmxmQXl5TUFTQmlLTWNMcG5Qa09pN2JvbUpMMENXWWdzMnl1aWFDUGk2eVhoTUJ3S1VLNkNrQkpzcHZFT1d4TFBjU2x2MkFkNGllSEpiZDBXY2Y5TVFmczRsOUh1U09QM0JTYUNUZ0ZlYl9PNFJrckxER2pXV2kzVkRxZEpjMGRxUE14X1dwWHB6YmktMWVSQlY0ZjBVSkwtSm9lZEFNUTgtOTdZc21WYU1STkRURHFIZWpyT0lQbVpvNVUtLWFOUC1oUG50ZGR0bXh6NA?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Mon, 21 Dec 2026 13:30:00 GMT",
-      "summary": "Gary Vaynerchuk on rise of agentic commerce: Whenever you fight what the consumer wants, you lose &nbsp;&nbsp; CNBC",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797859800.0
-    },
-    {
       "title": "Retailers Scramble To Navigate The Messy New World Of AI Shopping Agents - Forbes",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWEJRa2I0ZFhLWDdBN1RyRmNGMy1oRXZReDlNZkZlaVJqUDk3cHlCZG5GbElMeXZtU1FjS2ZLQl9wWGtBZHVwQTFpTjVKVGVzRVdKWXRtTGVJem9EUGU2MkEtTGViajFBRFBDbXpQbTRFU3dVSEM1eENqTnp0UGVLMWJHdlRTb1J1QV80MHotZ0xhVDE4WE9mQmdkdkczaFJGaXMxem84VDZIR0VhcU1NU3ZYcTZXRDh0X3BGT3A3MFEydkk5MVE?oc=5",
       "source": "Google News: AI shopping agent",
@@ -134,17 +68,6 @@
       "published_ts": 1797624851.0
     },
     {
-      "title": "How banks can make agentic commerce trustworthy - American Banker",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUhtdjllc1pYaEZkclhZZTQ2NERaY2N3UDdzVy1IcGpBcjNXMHRELWF0M0N5QmFfazc3X2thbVJId1B5SjhreGVwSjhOWmxUckZZWVJ4cWR4ZmRNUmJtamxMVVVLU0dhNElPQ2xENXphbWMxR1ZROFpmT2tXbXAyMFF0bnhrTVJURGU0?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Fri, 18 Dec 2026 17:52:15 GMT",
-      "summary": "How banks can make agentic commerce trustworthy &nbsp;&nbsp; American Banker",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797616335.0
-    },
-    {
       "title": "Unpacked: The cart abandonment crisis and how agentic commerce helps solve it",
       "url": "https://www.modernretail.co/sponsored/unpacked-the-cart-abandonment-crisis-and-how-agentic-commerce-helps-solve-it/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
       "source": "Modern Retail",
@@ -154,50 +77,6 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1797538120.0
-    },
-    {
-      "title": "The Relationship Between Agentic Commerce And Consumer Behavior - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM21mRmVPUWZOaTczdmNkYXVtc2N0M2tpUzF6djNnWnFCVFhqaEc2TlRPZk1ZMFBrTWhfQUpqZF9UeG4xUXZOdV9zNVF5NmNWZkNELU5tZFRDc21aSm9hOGNUaEpxeGdOZ1VwdEtsZkEwY3BmQmRnM3pXa0NQNnNjd01ydVdlTE5YT01HcmpzLUFiaDlKOEhpY3RhVjdFbjBrb2NRWGRaWXdaMFUtbE5rWDN1VmExUQ?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Thu, 17 Dec 2026 15:00:00 GMT",
-      "summary": "The Relationship Between Agentic Commerce And Consumer Behavior &nbsp;&nbsp; Forbes",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797519600.0
-    },
-    {
-      "title": "New Ecommerce Tools: December 16, 2026",
-      "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
-      "source": "Practical Ecommerce",
-      "published": "Wed, 16 Dec 2026 13:43:58 +0000",
-      "summary": "This week: Opera browser AI, checkout from YouTube ads, agent payments, AI shopping assistants, ad creative scoring, U.K. fulfillment, international returns, and more. The post New Ecommerce Tools: December 16, 2026 appeared first on Practical Ecommerce .",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1797428638.0
-    },
-    {
-      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services - Amazon Web Services",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOUZoUkZuNFFLTVJyeVhBSG9zbWNsRzQ4cFVkbE5lZHNMVTBNekRpSGlsX3lGVkl3NnhQWEc1azlYQkJsZW1QWnd3SHFpdHRNOUtXYTNLdkQtY2NlUHRFdzZsa3FfdURwZ1VnUnRGXzhqLTZKNWM2cmJGRlc4TDU0Ym40YnBNQmJ2VExnSXdaYWxQMlBBRXAzaDFnNU42T280elZiRUk3QmFoaFJPVHJtdjdRdll6ZEFWa0FrVjlNUzJIa1NJeHFOTw?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "summary": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | Amazon Web Services &nbsp;&nbsp; Amazon Web Services",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1796803200.0
-    },
-    {
-      "title": "AI Agents Blur Ecommerce Authorization",
-      "url": "https://www.practicalecommerce.com/ai-agents-blur-ecommerce-authorization",
-      "source": "Practical Ecommerce",
-      "published": "Sun, 06 Dec 2026 12:51:43 +0000",
-      "summary": "With agentic commerce, authentication is not the same as authorization. The post AI Agents Blur Ecommerce Authorization appeared first on Practical Ecommerce .",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1796561503.0
     },
     {
       "title": "My AI shopping agent failed me on Black Friday - The Verge",
@@ -211,28 +90,6 @@
       "published_ts": 1796284800.0
     },
     {
-      "title": "Klaviyo Co-Founder & CEO Andrew Bialecki on holiday sales and AI shopping - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSUhpdnoxRExPaHVCc2poMEsxS2J6eFRjMUpNVHJ4N3FqVG5YY0VJZHVXQm84OW1UampzQ0hNZUVSdHQtVk1nZ1VMa1FoNnBpV2prWWRZeTF2QlBiMm9namxIcENOZm5uVDM3bFpKbmlod3NhNnk2Z1V0VEhtdWE4UUx0cHR0Wl9QQ29zU2U3YnBZXzg1b1NmM3dwMGNsczZIbGhKbW5fTXpOQ25fX1RZMDZYMTI?oc=5",
-      "source": "Google News: Klaviyo",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "summary": "Klaviyo Co-Founder & CEO Andrew Bialecki on holiday sales and AI shopping &nbsp;&nbsp; CNBC",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1796025600.0
-    },
-    {
-      "title": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? - ClickPost",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JVTVMYkpjVHNQQjFQTG5kZ1ltQVZ6WDdDZ0M2N0xTVHJPWE03RmlJTUR3ZXZEai1SUTRHSkxjZzBGNkhEa1UxYTlTbi1XTkhicjQtYmc5MHpweXYtMkc2dl8wRjl0dw?oc=5",
-      "source": "Google News: Narvar",
-      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "summary": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? &nbsp;&nbsp; ClickPost",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: post-purchase",
-      "published_ts": 1795766400.0
-    },
-    {
       "title": "8 Best Post-Purchase Experience Platforms for US DTC Brands (2026) - ClickPost",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DYm5GYlVpM0FteVdIcXpPSmN3dTlub0N2OHFjeGJsRmRtazAxNDU2elZiQ2x0SE5rczFTbU94bVBnOVBscjl2UnJlMkE1VDNWMkdfS20tS2lncnZ5Q0NUTGxiZi1SNEIzV0E?oc=5",
       "source": "Google News: post-purchase ecommerce",
@@ -242,17 +99,6 @@
       "confidence": "medium",
       "reasoning": "Matched: post-purchase",
       "published_ts": 1793865600.0
-    },
-    {
-      "title": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO - Retail Technology Innovation Hub",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2RlbGNreXg5cmN5Y3c0b2JQOUtBNEYtNHRfb2hwY1B6ODE4eGNMakhGVXFRdlZ2WGtxVFROT2NzNm9ETkZGSFFxeWQ3QW1MOEFjVXFjMEFwNFpscjFXcHJwWFJZODFtelJGUm9JVHFmNHBVMzZlclc1RlhNYjBxRTlxdDZ5Z203d2ZPWmFRaDNNWWZOTmdVWmdrdE5UdWlpMUpBX01NUVg4MXJyUktYdG1kLXJwaGxXOVU3aUxpemVUQThDVWtzb2F4OUpKWUQ4T1JiQTdyWHZGYzVGWlE?oc=5",
-      "source": "Google News: Narvar",
-      "published": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "summary": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO &nbsp;&nbsp; Retail Technology Innovation Hub",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: post-purchase",
-      "published_ts": 1792479600.0
     },
     {
       "title": "Post-Purchase Experience: Best Practices for Ecommerce - Salesforce",
@@ -299,39 +145,6 @@
       "published_ts": 1768464000.0
     },
     {
-      "title": "PSG attentive to the goalkeeper market in event of Lucas Chevalier exit - Get French Football News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWFHRUdQMnNtNmtkQ3JRTWNTQVVoUkUwNDMzSi1ETlJwX0ZWR3duYmdBLUdRT0M3SUVqMUJWU3NYU2lCYTczeXRVb3ZUd2E3a3E0TXFqVWdKZmpXeTB3N01Cak8xeTA3VXV3WVptUkN1SFl5S3RTdVh3MEVLdlhjUjg3a010c2t2VjlQX3V1WmhCdzRseWNfc29mbkdfRW5rdTlOY0ozRi1rRG05cVZ3cFVPSmN5dw?oc=5",
-      "source": "Google News: Attentive",
-      "published": "Mon, 21 Dec 2026 18:06:08 GMT",
-      "summary": "PSG attentive to the goalkeeper market in event of Lucas Chevalier exit &nbsp;&nbsp; Get French Football News",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Attentive",
-      "published_ts": 1797876368.0
-    },
-    {
-      "title": "\"Maybe the question is: on what matters are we attentive? To what do we pay attention?\"\n\nAddressing complaints about short attention spans, Cardinal Luis Antonio Tagle noted that people still focus closely on gossip, long broadcasts, and shopping prices—before posing a challenge for Advent.\n\nAmid last-minute Christmas preparations, he urged the congregation to look beyond surface displays and reflect on God's word.\n\n\"Ang bawat puto bumbong, bawat bibingka ay parang patikim ng paraiso. Pero kapag wala ang pagninilay sa salita ng Diyos, cholesterol lang 'yan.\"\n\nTagle presided over the Simbang Gabi at a packed St. Peter’s Basilica on Sunday, December 20. | via Bea Cuadra, ABS-CBN News - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS05RWV9pRHVZdkUzMmc3WXBEUVpzRnN4d1o0UmZBVU5hdXp6bGVyeGFZa3hCU2lSbGV3OVRTVldUSWI1dktTTlg5c1dkZ2F5RmZXUDc5U1dsdk80U1JaU3M4MXAyMGk2WS0tdWVMUnNzVElEWHlYVzh3ekEwaG5yYzZjRVZGY013U3BWSnU4b09RWlJPT3VxWFV0ZnZ5eHVTOEowQlM5akVpVUJGMTc3QnhiR2I1N2lPcFFhMVBXbFluWU9sRElWZHN2cFVyVi14cDdHaTJpM0w5dw?oc=5",
-      "source": "Google News: Attentive",
-      "published": "Sun, 20 Dec 2026 22:55:40 GMT",
-      "summary": "\"Maybe the question is: on what matters are we attentive? To what do we pay attention?\" Addressing complaints about short attention spans, Cardinal Luis Antonio Tagle noted that people still focus closely on gossip, long broadcasts, and shopping prices—before posing a challenge for Advent. Amid last-minute Christmas preparations, he urged the congregation to look beyond surface displays and reflect on God's word. \"Ang bawat puto bumbong, bawat bibingka ay parang patikim ng paraiso. Pero kapag wa",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Attentive",
-      "published_ts": 1797807340.0
-    },
-    {
-      "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wTkJENUlJTXQ4WEVRUl81RTFCM2hNNkZQWmgzeXM0em5tb2cyUnVKalBEb05NbUNWYzAzd2IyNkpvYmhkM3ktOVJxSldBYkNSTGc?oc=5",
-      "source": "Google News: Klaviyo",
-      "published": "Sat, 19 Dec 2026 15:04:05 GMT",
-      "summary": "Klaviyo, Inc. (KVYO) stock price, news, quote and history &nbsp;&nbsp; Yahoo Finance Singapore",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Klaviyo",
-      "published_ts": 1797692645.0
-    },
-    {
       "title": "Yotpo data breach hits Australian major retailers. Here's what you should know - ABC News & Headlines – Australian Broadcasting Corporation",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
       "source": "Google News: Yotpo",
@@ -374,28 +187,6 @@
       "confidence": "medium",
       "reasoning": "Omnisend + launches",
       "published_ts": 1795161600.0
-    },
-    {
-      "title": "Attentive.ai acquires Takeoff Monkey to expand AI landscaping takeoffs - Landscape Management",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2J4Vkt1eFBqSC1xaExkYl9WOTYzUGVEOUZiQW5hckNkS0YtREtYRWN0djVvbGpvNkx1Rlk0U2VkR3ZEemZjdEk1a0YzYXU2QmdfRnZPTHpzZ0Mta3NPeEtTaDFVYnpaU09DLXkyd3JfaFozMzlzbHc1b0RLLV9XSXRnVTdVaHIzWDh5bTdqbkN2cGh6Z1RJRy15dGZLMjIwT2NPbTllb1U3TTA?oc=5",
-      "source": "Google News: Attentive",
-      "published": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "summary": "Attentive.ai acquires Takeoff Monkey to expand AI landscaping takeoffs &nbsp;&nbsp; Landscape Management",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Attentive + acquires",
-      "published_ts": 1794902400.0
-    },
-    {
-      "title": "Attentive.ai acquires Takeoff Monkey - Lawn & Landscape",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1N6ZGRUR3pBZ1RJOWdYQTVodk41dmFScWs3TVpwQmpBaWRraHJPU3Nqdm9zQVgzeGtHejBLM3FsODRuTnFoVWtYZkQwcFhSN3Q0YVhxazN6ajh6YXdNTkMxZDNvV0JIaG5RSjFHSmJvQTZrZjhDRlo4QWItdnBndg?oc=5",
-      "source": "Google News: Attentive",
-      "published": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "summary": "Attentive.ai acquires Takeoff Monkey &nbsp;&nbsp; Lawn & Landscape",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Attentive + acquires",
-      "published_ts": 1794470400.0
     },
     {
       "title": "This Week in Retail: Zendaya × On Pop-Ups, Omnisend Tracks Holiday Spending, Dwyane Wade Joins REVOLVE, Lacoste’s Foundation Activations, Golden Goose’s Padel Launch, and AMIRI’s Barcelona Wardrobe - RETAILBOSS | Substack",
@@ -462,25 +253,14 @@
       "confidence": "low",
       "reasoning": "Mentions Omnisend",
       "published_ts": 1769673600.0
-    },
-    {
-      "title": "Returns Tech Company Narvar Launches Pickup Service - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORWZhTjNSUTdWVWdzS1Q0RHZGTjdoZW9Wc2J6cjBIRDhTSjB6ZVI1RDRVOEh3T0ZoSzdQQUpBRnp6c0FOVEltYXJIbk51b1V1SV9kM3RtVHBhaUtVTlJEOXNwbkxOaWdiSkhoUHJlZmhuWlZObTk0Z2N3a1lnbmFtM0R3dlZLZVlRVzVCMDAzVkFoY0M4?oc=5",
-      "source": "Google News: Narvar",
-      "published": "Mon, 07 Mar 2022 08:00:00 GMT",
-      "summary": "Returns Tech Company Narvar Launches Pickup Service &nbsp;&nbsp; Business Insider",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Narvar + launches",
-      "published_ts": 1646640000.0
     }
   ],
   "stats": {
-    "total_fetched": 249,
-    "kept": 43,
-    "opportunities": 27,
-    "threats": 16,
+    "total_fetched": 169,
+    "kept": 23,
+    "opportunities": 13,
+    "threats": 10,
     "classifier_mode": "keyword",
-    "runtime_seconds": 10.1
+    "runtime_seconds": 9.6
   }
 }
