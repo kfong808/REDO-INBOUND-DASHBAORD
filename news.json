@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:06:25.913279+00:00",
+  "updated": "2026-12-24T15:13:30.377181+00:00",
   "items": [
     {
       "title": "Why Post-Purchase Intelligence Is Becoming the New Frontline of AI-Driven Retail - WWD",
@@ -11,17 +11,6 @@
       "confidence": "medium",
       "reasoning": "Matched: post-purchase",
       "published_ts": 1798066892.0
-    },
-    {
-      "title": "Agentic commerce is here to stay, so how can merchants get agent-ready? - The Paypers",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdmVUYjRHTElDcUhQUEFSTjRoZHFfVXczYjR6M0tIYW05X2NuMWlsa3VvZ3VwbzEtRGI2TU9fd1F4cHlYcTFDbUcyVmJDVTdKd0pGc29wZmUwa20yZDV5Umphc0VQRTFEbnprVG5rQlJ6ME1Ebk1xeHFHaWJiMkVQS0FHLU5yRkRCOWZpaHRBNXlvaEliQXRuY05CcXJlNTJqVUFMMUlOM0Jaa3dfRm1FNURGSFJ1Q2hsYUd5TGtIVQ?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Wed, 23 Dec 2026 14:54:57 GMT",
-      "summary": "Agentic commerce is here to stay, so how can merchants get agent-ready? &nbsp;&nbsp; The Paypers",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1798037697.0
     },
     {
       "title": "Fashion’s AI shopping agents need a better brief from brands - Digiday",
@@ -68,11 +57,11 @@
       "published_ts": 1797928860.0
     },
     {
-      "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa1JLLXlMTV9ick9LeE9RN1FmVzBwektlM19hSFFPRlc0QWRPaU5JbHgxUFh3Tk5iNENyS3hOWm5fUHA4eEcwYmU4eE44V3J5UVRpcUU3eFBMVE1aeU9sazV5MklRMjJXc2FSQnlxNndLSk1sTFFnS1FIOWtZVFhaaTk4ZHROTUQ5a0VpZk9MbERodW1WbWdBMzB3cHhmcTVRTXdpZlM1eC0zTW5JQlVHU253WjlYS0FOenZ4UUktcUI5RHBNYkpOOGE2TWZxdGpBSmoxSzJ3?oc=5",
+      "title": "Amazon opens up to outside AI shopping agents — as long as they show its ads and leave out rivals - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPallLSmdqRVlMNUhSeTczU242ZVpfZlIzUEZkRkpLR1FiTmxFV3hjeDVTNXZLUl95MjZBWGtMWlNkdFdhbEZ1TWszbGtlNHp5QVBmNEtJRnZCRm5ObVNuNjl5ZjVxS3dkcnp4dFkxUDVKdVpZUlh1Wmhya2FWMk1jeGdtZmxrVFpIUXgtN01Pd2ZtVklSWXJKbnRqOXExcTFmLVo5eFplYS1DZHBfbURtYlQxcjhxR0tqazdEVy1Eb1V6NEU0RFFVcUJaMkhBNng1eGt4UTNDYzlLSmwxc2JDN3VQc2h6LUFObWJkVg?oc=5",
       "source": "Google News: AI shopping agent",
       "published": "Mon, 21 Dec 2026 17:48:00 GMT",
-      "summary": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals &nbsp;&nbsp; Yahoo Finance",
+      "summary": "Amazon opens up to outside AI shopping agents — as long as they show its ads and leave out rivals &nbsp;&nbsp; Yahoo Finance",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -233,6 +222,17 @@
       "published_ts": 1793865600.0
     },
     {
+      "title": "Are CPG Companies Ready for Agentic Commerce? - Boston Consulting Group",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb2R6V0stTUZVQ0VNNndHTFNLWm94QjlNNzFZbVN2a0ZwOVBwd3VfcTg1TWJKNXFKSGg2cDJmLXBsY1h3VVo1Rm1xYk5lRjRuc1lQSXVvVDNzY3JiYkR3eWR3dkNzbkVWenFfdThuQkU1Qm1nb25Wd0xNUHdJWG03NGpR?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "summary": "Are CPG Companies Ready for Agentic Commerce? &nbsp;&nbsp; Boston Consulting Group",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1793343600.0
+    },
+    {
       "title": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO - Retail Technology Innovation Hub",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2RlbGNreXg5cmN5Y3c0b2JQOUtBNEYtNHRfb2hwY1B6ODE4eGNMakhGVXFRdlZ2WGtxVFROT2NzNm9ETkZGSFFxeWQ3QW1MOEFjVXFjMEFwNFpscjFXcHJwWFJZODFtelJGUm9JVHFmNHBVMzZlclc1RlhNYjBxRTlxdDZ5Z203d2ZPWmFRaDNNWWZOTmdVWmdrdE5UdWlpMUpBX01NUVg4MXJyUktYdG1kLXJwaGxXOVU3aUxpemVUQThDVWtzb2F4OUpKWUQ4T1JiQTdyWHZGYzVGWlE?oc=5",
       "source": "Google News: Narvar",
@@ -299,15 +299,15 @@
       "published_ts": 1797807340.0
     },
     {
-      "title": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers - The Florida Times-Union",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcndOOUFyVjk5OWYxRDFJcjFDeW90UjBLa1F3TTV3bGFyR21QTkZKaG5nR2FGNTFrc012ZmhEcE9LYUxLcW1yTF9hMjBnUlk3TTRiZ05aSFplQnktNzQ2dnpndk5INDdYZThqcXJiMTM3TEx6R1p6N2hMc2w1ZnRBUmJUR1o5S09rZE5wYVZ3eTJ5VHZmcGtsR0NNdGlBSll1S0NSeEdaOGRxVDNrN2JlVmZ4ZXRiYVN1b3FWSjRmRjZTZnktam8zSkRiN29Odm9NeV9jVlFWeldvdnhoajdxS3VNN3A?oc=5",
-      "source": "Google News: ShipStation",
-      "published": "Wed, 16 Dec 2026 06:20:47 GMT",
-      "summary": "inFlow Inventory launches direct ShipStation integration for ecommerce and wholesale sellers &nbsp;&nbsp; The Florida Times-Union",
+      "title": "Yotpo data breach hits Australian major retailers. Here's what you should know - ABC News & Headlines – Australian Broadcasting Corporation",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
+      "source": "Google News: Yotpo",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT",
+      "summary": "Yotpo data breach hits Australian major retailers. Here's what you should know &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
       "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Shipstation + launches",
-      "published_ts": 1797402047.0
+      "confidence": "low",
+      "reasoning": "Mentions Yotpo",
+      "published_ts": 1797408000.0
     },
     {
       "title": "Omnisend Launches Instagram-to-email Automation and Gamified Popups to Help Merchants Prepare for the Holiday Season - CustomerThink",
@@ -376,6 +376,17 @@
       "published_ts": 1791270000.0
     },
     {
+      "title": "Francesca Brittan Publishes New Book, The Attentive Ear Department of Music - Case Western Reserve University",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91N1BveEVRMk9IakdKYU43S0hVQ2pHWVlfRHNrcVdZdHFrbjRxQ3lrbVdqdkhvOVBtdTFqU0pNYkVBd3F3dmVXS2RDWFBfVFVHVHFUUzJYU0dJQUZyOEp6emdZQ0plQ0dLUTNFR1hrMGdtelRpYmc?oc=5",
+      "source": "Google News: Attentive",
+      "published": "Wed, 23 Sep 2026 07:00:00 GMT",
+      "summary": "Francesca Brittan Publishes New Book, The Attentive Ear Department of Music &nbsp;&nbsp; Case Western Reserve University",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Attentive",
+      "published_ts": 1790146800.0
+    },
+    {
       "title": "Reward or threat? Omnisend offers quarterly raises for employees who use AI to drive business impact—and says those who don’t will get left behind - Fortune",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1hOVXJRczdUYnE3Y0xMWkVjR2UwbWFtY29DQTZWdDBBNElMcDVCeHg0YlRVRXZjM1U2bGJHTzZMaTRYTXR3OEJ6T0h5cFlFbTVrZTdpQktRbkxtVmJQVEJvRUx6bG1aTmU3bi1hSHFHTUJqbVJEVllEbWdHeXMtaGpUYkItNjZ4Z0g4OUJYNERsNjdnZmtZNVhQU2xfX1lhbV9icjJR?oc=5",
       "source": "Google News: Omnisend",
@@ -421,10 +432,10 @@
     }
   ],
   "stats": {
-    "total_fetched": 239,
-    "kept": 38,
+    "total_fetched": 249,
+    "kept": 39,
     "opportunities": 25,
-    "threats": 13,
+    "threats": 14,
     "classifier_mode": "keyword",
     "runtime_seconds": 10.3
   }
