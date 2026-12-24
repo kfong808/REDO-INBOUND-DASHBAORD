@@ -1,16 +1,27 @@
 {
-  "updated": "2026-12-24T15:13:30.377181+00:00",
+  "updated": "2026-12-24T20:56:43.487688+00:00",
   "items": [
     {
-      "title": "Why Post-Purchase Intelligence Is Becoming the New Frontline of AI-Driven Retail - WWD",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGZYbEhoYlY3RFdrTi1WQ1V6M2VwVEFGS190V2pGbmVzSDk4MFBqYkZJaTM3a09YMHNlbXByMTh0NzFZNlBSaDAzb1IwWlRoTVQxWmNuZWRsODVzNTRFSHpzdnkxdW9JOG9iMjJsRDNLNzFFcmNnOTBOU0MzUkljZHZhX1RJaGNRQ1VleVg1VkM1cDdVRGlVT2dXWWJEV2wwZmllQmtzS2t0MmNVd00xa25MTEtWRENTNk5z?oc=5",
-      "source": "Google News: Narvar",
-      "published": "Wed, 23 Dec 2026 23:01:32 GMT",
-      "summary": "Why Post-Purchase Intelligence Is Becoming the New Frontline of AI-Driven Retail &nbsp;&nbsp; WWD",
+      "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGZnQTBLVkFRZ05ELU1UaGNEZnJiM1hSV2UyekxfTnBrZVBhRHpQdXA2T0laMnZQWGVNWFctZUk0WVI4SjUzNzEyb0tOOWZZS1VtRXZKWEthQzE5YUsyX3ZMMmEtRk42cy1fUzN4b0dGa0tDODBteVZMNlkwdmVlWjh6WG8wYl9ULWlNWDZlX0RyazFjWU9ld1VvNl9jMUJPbFJ6R1hBdw?oc=5",
+      "source": "Google News: Shopify",
+      "published": "Thu, 24 Dec 2026 16:47:17 GMT",
+      "summary": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure &nbsp;&nbsp; Yahoo Finance",
       "classification": "opportunity",
       "confidence": "medium",
-      "reasoning": "Matched: post-purchase",
-      "published_ts": 1798066892.0
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1798130837.0
+    },
+    {
+      "title": "9 agentic commerce pioneers solving retail's AI agent challenges | CX Network - CX Network",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcTJOWU9VbldYLW45bXJYSEMwcE9PejgwOXpIWXpnSkNvZjdVVVNUUmFnRjJIbXpacjRpZDNzSkthSVRmVmRiWHNyaFJ3T0diMHp3a0NLNE92ckxPdmlHYVZsWURuU0ljTFRtMlc2UF9aNXhuQmFISFJUNWlOMW42bEdWMk5aRVJvREHSAY8BQVVfeXFMTVVucGduLU5BRnJwdG5ZZ1A5ejN2TWtZV0c3RXF2akxKaWdQMXNqdlNkd0ZrS0xmckVack5URFZlQ1hRTGFkZUpNMUN0My1DRHpMRk1ORGpRN3F4WTJSOVNpc2tsaTMtZzVWU0UxNktaeGo4cmYxdmpkTXJvT3RUbkNwZE1Ib2ZuamJmVGRCYkk?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Thu, 24 Dec 2026 00:32:00 GMT",
+      "summary": "9 agentic commerce pioneers solving retail's AI agent challenges | CX Network &nbsp;&nbsp; CX Network",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1798072320.0
     },
     {
       "title": "Fashion’s AI shopping agents need a better brief from brands - Digiday",
@@ -44,6 +55,17 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1797948000.0
+    },
+    {
+      "title": "Why Post-Purchase Intelligence Is Becoming the New Frontline of AI-Driven Retail - WWD",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbGZYbEhoYlY3RFdrTi1WQ1V6M2VwVEFGS190V2pGbmVzSDk4MFBqYkZJaTM3a09YMHNlbXByMTh0NzFZNlBSaDAzb1IwWlRoTVQxWmNuZWRsODVzNTRFSHpzdnkxdW9JOG9iMjJsRDNLNzFFcmNnOTBOU0MzUkljZHZhX1RJaGNRQ1VleVg1VkM1cDdVRGlVT2dXWWJEV2wwZmllQmtzS2t0MmNVd00xa25MTEtWRENTNk5z?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Tue, 22 Dec 2026 13:00:25 GMT",
+      "summary": "Why Post-Purchase Intelligence Is Becoming the New Frontline of AI-Driven Retail &nbsp;&nbsp; WWD",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1797944425.0
     },
     {
       "title": "Global Payments: Securing the Age of Agentic Commerce - FinTech Magazine",
@@ -145,17 +167,6 @@
       "published_ts": 1797624851.0
     },
     {
-      "title": "How banks can make agentic commerce trustworthy - American Banker",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUhtdjllc1pYaEZkclhZZTQ2NERaY2N3UDdzVy1IcGpBcjNXMHRELWF0M0N5QmFfazc3X2thbVJId1B5SjhreGVwSjhOWmxUckZZWVJ4cWR4ZmRNUmJtamxMVVVLU0dhNElPQ2xENXphbWMxR1ZROFpmT2tXbXAyMFF0bnhrTVJURGU0?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Fri, 18 Dec 2026 17:52:15 GMT",
-      "summary": "How banks can make agentic commerce trustworthy &nbsp;&nbsp; American Banker",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1797616335.0
-    },
-    {
       "title": "New Ecommerce Tools: December 16, 2026",
       "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
       "source": "Practical Ecommerce",
@@ -222,17 +233,6 @@
       "published_ts": 1793865600.0
     },
     {
-      "title": "Are CPG Companies Ready for Agentic Commerce? - Boston Consulting Group",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb2R6V0stTUZVQ0VNNndHTFNLWm94QjlNNzFZbVN2a0ZwOVBwd3VfcTg1TWJKNXFKSGg2cDJmLXBsY1h3VVo1Rm1xYk5lRjRuc1lQSXVvVDNzY3JiYkR3eWR3dkNzbkVWenFfdThuQkU1Qm1nb25Wd0xNUHdJWG03NGpR?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "summary": "Are CPG Companies Ready for Agentic Commerce? &nbsp;&nbsp; Boston Consulting Group",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1793343600.0
-    },
-    {
       "title": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO - Retail Technology Innovation Hub",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2RlbGNreXg5cmN5Y3c0b2JQOUtBNEYtNHRfb2hwY1B6ODE4eGNMakhGVXFRdlZ2WGtxVFROT2NzNm9ETkZGSFFxeWQ3QW1MOEFjVXFjMEFwNFpscjFXcHJwWFJZODFtelJGUm9JVHFmNHBVMzZlclc1RlhNYjBxRTlxdDZ5Z203d2ZPWmFRaDNNWWZOTmdVWmdrdE5UdWlpMUpBX01NUVg4MXJyUktYdG1kLXJwaGxXOVU3aUxpemVUQThDVWtzb2F4OUpKWUQ4T1JiQTdyWHZGYzVGWlE?oc=5",
       "source": "Google News: Narvar",
@@ -277,17 +277,6 @@
       "published_ts": 1768464000.0
     },
     {
-      "title": "Klaviyo, Inc. Series A Market Cap – NYSE:KVYO - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1LUEVLUXUtSDE4NVlpUXgtejB4ZU52Vjd5cF9qalhBOVM4SVE1UnBlRjhZeDd5aHBsNUNLZWdEMDJBSENXMTVJLUFDRURybzl3dmkzUktPZ2VJMTl5NF96SThuRmhTNUhlR2lWeWxQbGc0M3NTalFn?oc=5",
-      "source": "Google News: Klaviyo",
-      "published": "Wed, 23 Dec 2026 02:57:27 GMT",
-      "summary": "Klaviyo, Inc. Series A Market Cap – NYSE:KVYO &nbsp;&nbsp; TradingView",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Klaviyo + series a",
-      "published_ts": 1797994647.0
-    },
-    {
       "title": "\"Maybe the question is: on what matters are we attentive? To what do we pay attention?\"\n\nAddressing complaints about short attention spans, Cardinal Luis Antonio Tagle noted that people still focus closely on gossip, long broadcasts, and shopping prices—before posing a challenge for Advent.\n\nAmid last-minute Christmas preparations, he urged the congregation to look beyond surface displays and reflect on God's word.\n\n\"Ang bawat puto bumbong, bawat bibingka ay parang patikim ng paraiso. Pero kapag wala ang pagninilay sa salita ng Diyos, cholesterol lang 'yan.\"\n\nTagle presided over the Simbang Gabi at a packed St. Peter’s Basilica on Sunday, December 20. | via Bea Cuadra, ABS-CBN News - Facebook",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS05RWV9pRHVZdkUzMmc3WXBEUVpzRnN4d1o0UmZBVU5hdXp6bGVyeGFZa3hCU2lSbGV3OVRTVldUSWI1dktTTlg5c1dkZ2F5RmZXUDc5U1dsdk80U1JaU3M4MXAyMGk2WS0tdWVMUnNzVElEWHlYVzh3ekEwaG5yYzZjRVZGY013U3BWSnU4b09RWlJPT3VxWFV0ZnZ5eHVTOEowQlM5akVpVUJGMTc3QnhiR2I1N2lPcFFhMVBXbFluWU9sRElWZHN2cFVyVi14cDdHaTJpM0w5dw?oc=5",
       "source": "Google News: Attentive",
@@ -308,6 +297,17 @@
       "confidence": "low",
       "reasoning": "Mentions Yotpo",
       "published_ts": 1797408000.0
+    },
+    {
+      "title": "Intuit: Great Valuation, Especially As Mailchimp Sale Refocuses The Business (NASDAQ:INTU) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQVBjb2Y3NlNxOU5JdGlLWGVqdzZUckNmQkR3UFFnZUZVMTRjemR1SGZ6YWt3NXo1eC1JU0pLRnF5emp6QWpBblFTUW1RaFUyWHJjY2VaY0YxbkhncmE4OEdINHc0R3d1TEhxZDlMcTFITy16T1F3dVNMR0Z2SVo4SXVRQWNDUG1BMDFtNWRVMFdTeURXQUV5MlNtNWd3UQ?oc=5",
+      "source": "Google News: Mailchimp",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "summary": "Intuit: Great Valuation, Especially As Mailchimp Sale Refocuses The Business (NASDAQ:INTU) &nbsp;&nbsp; Seeking Alpha",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Mailchimp + valuation",
+      "published_ts": 1795939200.0
     },
     {
       "title": "Omnisend Launches Instagram-to-email Automation and Gamified Popups to Help Merchants Prepare for the Holiday Season - CustomerThink",
@@ -432,11 +432,11 @@
     }
   ],
   "stats": {
-    "total_fetched": 249,
+    "total_fetched": 248,
     "kept": 39,
     "opportunities": 25,
     "threats": 14,
     "classifier_mode": "keyword",
-    "runtime_seconds": 10.3
+    "runtime_seconds": 9.2
   }
 }
