@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T20:56:43.487688+00:00",
+  "updated": "2026-12-25T00:59:02.763140+00:00",
   "items": [
     {
       "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure - Yahoo Finance",
@@ -233,6 +233,17 @@
       "published_ts": 1793865600.0
     },
     {
+      "title": "Are CPG Companies Ready for Agentic Commerce? - Boston Consulting Group",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb2R6V0stTUZVQ0VNNndHTFNLWm94QjlNNzFZbVN2a0ZwOVBwd3VfcTg1TWJKNXFKSGg2cDJmLXBsY1h3VVo1Rm1xYk5lRjRuc1lQSXVvVDNzY3JiYkR3eWR3dkNzbkVWenFfdThuQkU1Qm1nb25Wd0xNUHdJWG03NGpR?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "summary": "Are CPG Companies Ready for Agentic Commerce? &nbsp;&nbsp; Boston Consulting Group",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1793343600.0
+    },
+    {
       "title": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO - Retail Technology Innovation Hub",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2RlbGNreXg5cmN5Y3c0b2JQOUtBNEYtNHRfb2hwY1B6ODE4eGNMakhGVXFRdlZ2WGtxVFROT2NzNm9ETkZGSFFxeWQ3QW1MOEFjVXFjMEFwNFpscjFXcHJwWFJZODFtelJGUm9JVHFmNHBVMzZlclc1RlhNYjBxRTlxdDZ5Z203d2ZPWmFRaDNNWWZOTmdVWmdrdE5UdWlpMUpBX01NUVg4MXJyUktYdG1kLXJwaGxXOVU3aUxpemVUQThDVWtzb2F4OUpKWUQ4T1JiQTdyWHZGYzVGWlE?oc=5",
       "source": "Google News: Narvar",
@@ -255,17 +266,6 @@
       "published_ts": 1787642568.0
     },
     {
-      "title": "How Shipway Is Using AI To Drive Post-Purchase Efficiency For India’s D2C Brands - Inc42",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOGxIVEwwRFcwREs4UUhlY2N6ZlVyeTJ0T0EyNEdvR1diZjZwYVk3T1dkRGZFZXNUX3ItSjNkR2IyQlB5bkhCU0Zyd2dSRG84OTlGcjdOTjk1eTRjMTJBdUFSZ29mZ3l6UjdBQ3ozUWVYZWwzM1BleVpvSDE2VThQUVlKdkJZU1pEcVRHVlNaN3ZQbExXYzJZWVdCTUJEYmtSYnVKbGgzeVRpLXM?oc=5",
-      "source": "Google News: post-purchase ecommerce",
-      "published": "Mon, 22 Jun 2026 07:00:00 GMT",
-      "summary": "How Shipway Is Using AI To Drive Post-Purchase Efficiency For India’s D2C Brands &nbsp;&nbsp; Inc42",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: post-purchase",
-      "published_ts": 1782111600.0
-    },
-    {
       "title": "PinchAI develops an ecommerce post-purchase risk operating system - FreightWaves",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDNSRWxxMjk0NFhJcm9CODF1N3hCVVhXTnU1NXJpTVVmd0FvS3dERVdkWUJUQzZWenhsa0NtQTkyWkJQTVJ5WWlGYjNhQUZGbkNRRVhmVHNHd2xPRlJqRWs3OWtZVzVsTFZEYTU1eDYzX2tNTk5GeEdnOGwwVU5hX1p2Z1ptcXJSbE9DUDNCTDlFaVFTQ3RKMFY4cDhMXzRY?oc=5",
       "source": "Google News: post-purchase ecommerce",
@@ -286,17 +286,6 @@
       "confidence": "low",
       "reasoning": "Mentions Attentive",
       "published_ts": 1797807340.0
-    },
-    {
-      "title": "Yotpo data breach hits Australian major retailers. Here's what you should know - ABC News & Headlines – Australian Broadcasting Corporation",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU3FzRDdVVHRCbGpENEVxclN0enZXbHNZbjdZU2hMUkliN0ljVHBHVmZ6cU5pZ0FYWVFqMXh1c3lIZksyWldHNUJpNE81eE5EdHFVWlFVbGV6Vnh2aTFtMEpPaGdhaHBxN0F1RFRReEozLVk3RFByb2VtQ0V3VHAzNEF4dS1PZmdlRkRRQUxGSTN3ZVU4QzBKdGV0bkFXTXk3c3lWMV92alg?oc=5",
-      "source": "Google News: Yotpo",
-      "published": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "summary": "Yotpo data breach hits Australian major retailers. Here's what you should know &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Yotpo",
-      "published_ts": 1797408000.0
     },
     {
       "title": "Intuit: Great Valuation, Especially As Mailchimp Sale Refocuses The Business (NASDAQ:INTU) - Seeking Alpha",
@@ -387,6 +376,17 @@
       "published_ts": 1790146800.0
     },
     {
+      "title": "Postscript: Mark Singer - The New Yorker",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZcGpGUW4zU0RKSV9ZbmpSSFdybFFEdG1YdWxIakNzTHpPQTFRaUJHXzQzLUxzTlBJQ0lVZHowU1dhWEFHclJLZS11X1J4UWVMNTlMeTlDaWN3Z2xNWDBlSW1ZUHlEa0RwU1dHc0NTb1BLaGVZOC1j?oc=5",
+      "source": "Google News: Postscript",
+      "published": "Mon, 29 Jun 2026 07:00:00 GMT",
+      "summary": "Postscript: Mark Singer &nbsp;&nbsp; The New Yorker",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Postscript",
+      "published_ts": 1782716400.0
+    },
+    {
       "title": "Reward or threat? Omnisend offers quarterly raises for employees who use AI to drive business impact—and says those who don’t will get left behind - Fortune",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1hOVXJRczdUYnE3Y0xMWkVjR2UwbWFtY29DQTZWdDBBNElMcDVCeHg0YlRVRXZjM1U2bGJHTzZMaTRYTXR3OEJ6T0h5cFlFbTVrZTdpQktRbkxtVmJQVEJvRUx6bG1aTmU3bi1hSHFHTUJqbVJEVllEbWdHeXMtaGpUYkItNjZ4Z0g4OUJYNERsNjdnZmtZNVhQU2xfX1lhbV9icjJR?oc=5",
       "source": "Google News: Omnisend",
@@ -437,6 +437,6 @@
     "opportunities": 25,
     "threats": 14,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.2
+    "runtime_seconds": 9.3
   }
 }
