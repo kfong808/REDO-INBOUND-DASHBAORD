@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-26T06:53:53.475989+00:00",
+  "updated": "2026-12-26T13:53:02.248634+00:00",
   "items": [
+    {
+      "title": "Time-Bound Invoice Verification for Agentic Commerce - HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0cwMUpuSXZkbk8zaG5tLWVPcldSY3NfbU8wbUx3SE54ZkpKMVBYeVkyYUVhQ3VXdnlsVHV1RFRET0pVNGpRS05Kb3dmYnF6MzgxLTRXVC0yenI5NVpiNVJEYllaSi1VQmk3MF9oUTdOTWE4LUZsbjlEZjNxRkFXOA?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Sat, 26 Dec 2026 11:58:58 GMT",
+      "summary": "Time-Bound Invoice Verification for Agentic Commerce &nbsp;&nbsp; HackerNoon",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1798286338.0
+    },
     {
       "title": "Amazon opens door to AI shopping assistants despite ad revenue threat - Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5",
@@ -88,6 +99,17 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1797928860.0
+    },
+    {
+      "title": "Branded Tracking Page: Redefining the Post-Purchase Journey in 2026 - ClickPost",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84UmM0b0JXeFJYZU1XanJiSUFFRnVtMlg1WjdmWnExXzFkd0ZFbnIwWG5wa1ZZMHVTaXNLN0VtcF9kWEZzLWppU0ZoWkpWV0pqUGFHdldUQlg3Q0JtXzlCWGlmYXRnNVJh?oc=5",
+      "source": "Google News: post-purchase ecommerce",
+      "published": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "summary": "Branded Tracking Page: Redefining the Post-Purchase Journey in 2026 &nbsp;&nbsp; ClickPost",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1797926400.0
     },
     {
       "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals - Yahoo Finance",
@@ -208,17 +230,6 @@
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
-      "published_ts": 1796025600.0
-    },
-    {
-      "title": "Agentic Commerce on Shopify: How It Works (2027) - Shopify",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xRGg2YjlxbHgySXF6ZXRBV3RUSFlVZVBNSDVyUWRrMDRQUjdnUzh6WnhCUmVPeWRVMXVpOEpYUklWRnV5UzROMTBjSmRub1JGNjlqWEs2SFpFQThVWHJmM1NBNXhoZw?oc=5",
-      "source": "Google News: Shopify",
-      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
-      "summary": "Agentic Commerce on Shopify: How It Works (2027) &nbsp;&nbsp; Shopify",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
       "published_ts": 1796025600.0
     },
     {
@@ -476,11 +487,11 @@
     }
   ],
   "stats": {
-    "total_fetched": 248,
-    "kept": 43,
-    "opportunities": 27,
+    "total_fetched": 249,
+    "kept": 44,
+    "opportunities": 28,
     "threats": 16,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.9
+    "runtime_seconds": 10.1
   }
 }
