@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:56:30.199117+00:00",
+  "updated": "2026-12-26T06:53:53.475989+00:00",
   "items": [
     {
       "title": "Amazon opens door to AI shopping assistants despite ad revenue threat - Financial Times",
@@ -211,6 +211,17 @@
       "published_ts": 1796025600.0
     },
     {
+      "title": "Agentic Commerce on Shopify: How It Works (2027) - Shopify",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xRGg2YjlxbHgySXF6ZXRBV3RUSFlVZVBNSDVyUWRrMDRQUjdnUzh6WnhCUmVPeWRVMXVpOEpYUklWRnV5UzROMTBjSmRub1JGNjlqWEs2SFpFQThVWHJmM1NBNXhoZw?oc=5",
+      "source": "Google News: Shopify",
+      "published": "Mon, 30 Nov 2026 08:00:00 GMT",
+      "summary": "Agentic Commerce on Shopify: How It Works (2027) &nbsp;&nbsp; Shopify",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1796025600.0
+    },
+    {
       "title": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? - ClickPost",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JVTVMYkpjVHNQQjFQTG5kZ1ltQVZ6WDdDZ0M2N0xTVHJPWE03RmlJTUR3ZXZEai1SUTRHSkxjZzBGNkhEa1UxYTlTbi1XTkhicjQtYmc5MHpweXYtMkc2dl8wRjl0dw?oc=5",
       "source": "Google News: Narvar",
@@ -291,12 +302,23 @@
       "title": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cc0p5VkNQYmtJa0NFS2ZZQmMyUUtFdlI4a2RQT2hNOWRUUmFyRVEtcG5DaGo4aHlTVnBna2dURnFBZkRqQnRKSnBublkxNHZwekE?oc=5",
       "source": "Google News: Klaviyo",
-      "published": "Fri, 25 Dec 2026 03:00:04 GMT",
+      "published": "Fri, 25 Dec 2026 04:21:23 GMT",
       "summary": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History &nbsp;&nbsp; Yahoo! Finance Canada",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Klaviyo",
-      "published_ts": 1798167604.0
+      "published_ts": 1798172483.0
+    },
+    {
+      "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEdlZUNExDUV9fZkNzMFg3SzUwSXBlanR2bXRmY29ZNGJlWGFadWJtZjhHZGZOVWlRVzBNdXA5T3h2OXhxWEVVUDBUS1lxaW8wQ2c?oc=5",
+      "source": "Google News: Klaviyo",
+      "published": "Fri, 25 Dec 2026 01:02:42 GMT",
+      "summary": "Klaviyo, Inc. (KVYO) stock price, news, quote and history &nbsp;&nbsp; Yahoo Finance Australia",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Klaviyo",
+      "published_ts": 1798160562.0
     },
     {
       "title": "Klaviyo, Inc. Series A Market Cap – NYSE:KVYO - TradingView",
@@ -308,6 +330,17 @@
       "confidence": "medium",
       "reasoning": "Klaviyo + series a",
       "published_ts": 1797994647.0
+    },
+    {
+      "title": "Intuit: Great Valuation, Especially As Mailchimp Sale Refocuses The Business (NASDAQ:INTU) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQVBjb2Y3NlNxOU5JdGlLWGVqdzZUckNmQkR3UFFnZUZVMTRjemR1SGZ6YWt3NXo1eC1JU0pLRnF5emp6QWpBblFTUW1RaFUyWHJjY2VaY0YxbkhncmE4OEdINHc0R3d1TEhxZDlMcTFITy16T1F3dVNMR0Z2SVo4SXVRQWNDUG1BMDFtNWRVMFdTeURXQUV5MlNtNWd3UQ?oc=5",
+      "source": "Google News: Mailchimp",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT",
+      "summary": "Intuit: Great Valuation, Especially As Mailchimp Sale Refocuses The Business (NASDAQ:INTU) &nbsp;&nbsp; Seeking Alpha",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Mailchimp + valuation",
+      "published_ts": 1795939200.0
     },
     {
       "title": "Omnisend Launches Instagram-to-email Automation and Gamified Popups to Help Merchants Prepare for the Holiday Season - CustomerThink",
@@ -444,10 +477,10 @@
   ],
   "stats": {
     "total_fetched": 248,
-    "kept": 40,
-    "opportunities": 26,
-    "threats": 14,
+    "kept": 43,
+    "opportunities": 27,
+    "threats": 16,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.6
+    "runtime_seconds": 9.9
   }
 }
