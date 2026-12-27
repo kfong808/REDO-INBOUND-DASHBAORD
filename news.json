@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:32:14.205907+00:00",
+  "updated": "2026-12-27T02:05:55.727714+00:00",
   "items": [
     {
       "title": "Time-Bound Invoice Verification for Agentic Commerce - HackerNoon",
@@ -277,48 +277,26 @@
       "published_ts": 1787642568.0
     },
     {
-      "title": "How Shipway Is Using AI To Drive Post-Purchase Efficiency For India’s D2C Brands - Inc42",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOGxIVEwwRFcwREs4UUhlY2N6ZlVyeTJ0T0EyNEdvR1diZjZwYVk3T1dkRGZFZXNUX3ItSjNkR2IyQlB5bkhCU0Zyd2dSRG84OTlGcjdOTjk1eTRjMTJBdUFSZ29mZ3l6UjdBQ3ozUWVYZWwzM1BleVpvSDE2VThQUVlKdkJZU1pEcVRHVlNaN3ZQbExXYzJZWVdCTUJEYmtSYnVKbGgzeVRpLXM?oc=5",
-      "source": "Google News: post-purchase ecommerce",
-      "published": "Mon, 22 Jun 2026 07:00:00 GMT",
-      "summary": "How Shipway Is Using AI To Drive Post-Purchase Efficiency For India’s D2C Brands &nbsp;&nbsp; Inc42",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: post-purchase",
-      "published_ts": 1782111600.0
-    },
-    {
-      "title": "PinchAI develops an ecommerce post-purchase risk operating system - FreightWaves",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDNSRWxxMjk0NFhJcm9CODF1N3hCVVhXTnU1NXJpTVVmd0FvS3dERVdkWUJUQzZWenhsa0NtQTkyWkJQTVJ5WWlGYjNhQUZGbkNRRVhmVHNHd2xPRlJqRWs3OWtZVzVsTFZEYTU1eDYzX2tNTk5GeEdnOGwwVU5hX1p2Z1ptcXJSbE9DUDNCTDlFaVFTQ3RKMFY4cDhMXzRY?oc=5",
-      "source": "Google News: post-purchase ecommerce",
-      "published": "Thu, 15 Jan 2026 08:00:00 GMT",
-      "summary": "PinchAI develops an ecommerce post-purchase risk operating system &nbsp;&nbsp; FreightWaves",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: post-purchase",
-      "published_ts": 1768464000.0
-    },
-    {
       "title": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History - Yahoo! Finance Canada",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Cc0p5VkNQYmtJa0NFS2ZZQmMyUUtFdlI4a2RQT2hNOWRUUmFyRVEtcG5DaGo4aHlTVnBna2dURnFBZkRqQnRKSnBublkxNHZwekE?oc=5",
       "source": "Google News: Klaviyo",
-      "published": "Fri, 25 Dec 2026 04:21:23 GMT",
+      "published": "Fri, 25 Dec 2026 22:32:09 GMT",
       "summary": "Klaviyo, Inc. (KVYO) Stock Price, News, Quote & History &nbsp;&nbsp; Yahoo! Finance Canada",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Klaviyo",
-      "published_ts": 1798172483.0
+      "published_ts": 1798237929.0
     },
     {
       "title": "Klaviyo, Inc. (KVYO) stock price, news, quote and history - Yahoo Finance Australia",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBEdlZUNExDUV9fZkNzMFg3SzUwSXBlanR2bXRmY29ZNGJlWGFadWJtZjhHZGZOVWlRVzBNdXA5T3h2OXhxWEVVUDBUS1lxaW8wQ2c?oc=5",
       "source": "Google News: Klaviyo",
-      "published": "Fri, 25 Dec 2026 01:02:42 GMT",
+      "published": "Fri, 25 Dec 2026 00:32:28 GMT",
       "summary": "Klaviyo, Inc. (KVYO) stock price, news, quote and history &nbsp;&nbsp; Yahoo Finance Australia",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Klaviyo",
-      "published_ts": 1798160562.0
+      "published_ts": 1798158748.0
     },
     {
       "title": "Klaviyo, Inc. Series A Market Cap – NYSE:KVYO - TradingView",
@@ -466,10 +444,10 @@
   ],
   "stats": {
     "total_fetched": 248,
-    "kept": 42,
-    "opportunities": 27,
+    "kept": 40,
+    "opportunities": 25,
     "threats": 15,
     "classifier_mode": "keyword",
-    "runtime_seconds": 10.1
+    "runtime_seconds": 10.0
   }
 }
