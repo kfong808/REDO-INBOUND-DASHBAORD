@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T18:24:18.459522+00:00",
+  "updated": "2026-12-29T23:59:45.733323+00:00",
   "items": [
     {
       "title": "Shopify Shares Jump 45% in a Month as Merchants Win AI Shopping Agent Sales - PYMNTS.com",
@@ -13,22 +13,11 @@
       "published_ts": 1798559985.0
     },
     {
-      "title": "Shopify stock hits record high on AI shopping optimism - Quartz",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96TFcyX0F3TGV5QkhGcnNsbnBJNEwwNjZ1aldzVUJ6dlo0bUJOaEFsN1ZnenZrZkxSNU16bFNISUNsWjJvbkNzTEY3YnVIQTdHT1UxTWJFTXJxMndMQ1JKSUpXLTEwY2VIV0YxSS1aZEp5WC1mZ0ow?oc=5",
-      "source": "Google News: Shopify",
-      "published": "Tue, 29 Dec 2026 14:19:45 GMT",
-      "summary": "Shopify stock hits record high on AI shopping optimism &nbsp;&nbsp; Quartz",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1798553985.0
-    },
-    {
-      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism - Bloomberg.com",
+      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa09OYUUzM09OZkRZX3k4bnB2N2J4UElEa21raVBnVTQzWVE4V0xHMVlQNS1kLUs5Q2R4N04wUF9SOVpyOGlzZk1QQXYzLWstS0FJcXRnaEk4SHVyNTBKT0hTQTRGdXBxUmFMR3ZuVDhWYXJSUW16N2RMc0MwSjVkTnJLYXlMSXhIOU1JckdISGt0cG9UdFVsT2k1VmlPRzljRHNkbzV2cDlvckI3dEZQSVJR?oc=5",
       "source": "Google News: Shopify",
       "published": "Tue, 29 Dec 2026 13:39:31 GMT",
-      "summary": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism &nbsp;&nbsp; Bloomberg.com",
+      "summary": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism &nbsp;&nbsp; Bloomberg",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -68,6 +57,17 @@
       "published_ts": 1798434000.0
     },
     {
+      "title": "Amazon reportedly in early talks to let outside AI shopping agents recommend its products - Digg",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE54azNYaFBkYWVnUXkxMTZfOFk4QlVrSlIwcjNCWVpGb3FhUEdjSmlKQ2wySWotUzlCZ3NxaXJRa0JDUQ?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Sat, 26 Dec 2026 16:59:37 GMT",
+      "summary": "Amazon reportedly in early talks to let outside AI shopping agents recommend its products &nbsp;&nbsp; Digg",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1798304377.0
+    },
+    {
       "title": "Amazon opens door to AI shopping assistants despite ad revenue threat - Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5",
       "source": "Google News: AI shopping agent",
@@ -81,7 +81,7 @@
     {
       "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGZnQTBLVkFRZ05ELU1UaGNEZnJiM1hSV2UyekxfTnBrZVBhRHpQdXA2T0laMnZQWGVNWFctZUk0WVI4SjUzNzEyb0tOOWZZS1VtRXZKWEthQzE5YUsyX3ZMMmEtRk42cy1fUzN4b0dGa0tDODBteVZMNlkwdmVlWjh6WG8wYl9ULWlNWDZlX0RyazFjWU9ld1VvNl9jMUJPbFJ6R1hBdw?oc=5",
-      "source": "Google News: agentic commerce",
+      "source": "Google News: Shopify",
       "published": "Thu, 24 Dec 2026 16:47:17 GMT",
       "summary": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure &nbsp;&nbsp; Yahoo Finance",
       "classification": "opportunity",
@@ -145,17 +145,6 @@
       "published_ts": 1797840000.0
     },
     {
-      "title": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa1JLLXlMTV9ick9LeE9RN1FmVzBwektlM19hSFFPRlc0QWRPaU5JbHgxUFh3Tk5iNENyS3hOWm5fUHA4eEcwYmU4eE44V3J5UVRpcUU3eFBMVE1aeU9sazV5MklRMjJXc2FSQnlxNndLSk1sTFFnS1FIOWtZVFhaaTk4ZHROTUQ5a0VpZk9MbERodW1WbWdBMzB3cHhmcTVRTXdpZlM1eC0zTW5JQlVHU253WjlYS0FOenZ4UUktcUI5RHBNYkpOOGE2TWZxdGpBSmoxSzJ3?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "summary": "Amazon opens up to outside AI shopping agents — as long as they leave out rivals &nbsp;&nbsp; Yahoo Finance",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1797840000.0
-    },
-    {
       "title": "New Ecommerce Tools: December 16, 2026",
       "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
       "source": "Practical Ecommerce",
@@ -187,17 +176,6 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1796803200.0
-    },
-    {
-      "title": "Agentic Commerce Creates A New Reality For Banks & Payments Providers - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnl3XzB4WnNhWExOOXBWVk5XZzQtaHViWG1jVnlxSHVCOE5CdmFmLVNtQ1hpSW9IWmh2UEZVeW40MmJWbnBVZjAyMVRraVlXNmVwcUw5Zi12NmwxMDR2ZV93cVlYSlg0VFpiTnFOaVFlaXQ5SVFKQ3JOTExvVzltWFhZMl90NnlILWVxTTJUa2hXcFhmQ281RjNQNVBaYkY5XzI4Sng0YU5UZTgwZzIyYzNPaXpnbk0ySzdiSzBHUQ?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "summary": "Agentic Commerce Creates A New Reality For Banks & Payments Providers &nbsp;&nbsp; Forbes",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1796716800.0
     },
     {
       "title": "AI Agents Blur Ecommerce Authorization",
@@ -253,6 +231,17 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1793343600.0
+    },
+    {
+      "title": "Who wins when AI does the shopping? New evidence on agentic commerce - McKinsey & Company",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWENYYThmT1lvWlNUT25udnNwSWNJLWtEaE42ZjdWalpQZWhhY25yQV92a0VqNW1rd1RaNDF5bW9PTERqYnVUb3Y3NkdwZWJ4bXdUQ2d4dm1zOTNTUkVBTTFqSHF0SmdrTENmUUdkQXJIMWRNT3Z6UU5uMTg2ZXJyTnRsRUo5b2VFWmRqVFJSenhERlpzbF92UDY2czRXdjZ4c2RYai1NRm8yYnNNeG1YZUhYUXNsZjVoNTFhOVRWbGJ4ZklYOWppOFJkeVZnYllLdEJjZlRZQklvOTBSRHc?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "summary": "Who wins when AI does the shopping? New evidence on agentic commerce &nbsp;&nbsp; McKinsey & Company",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1793170800.0
     },
     {
       "title": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO - Retail Technology Innovation Hub",
@@ -466,10 +455,10 @@
   ],
   "stats": {
     "total_fetched": 249,
-    "kept": 42,
-    "opportunities": 29,
+    "kept": 41,
+    "opportunities": 28,
     "threats": 13,
     "classifier_mode": "keyword",
-    "runtime_seconds": 10.0
+    "runtime_seconds": 11.1
   }
 }
