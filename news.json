@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-31T16:52:33.180466+00:00",
+  "updated": "2026-12-31T22:24:37.324366+00:00",
   "items": [
+    {
+      "title": "Amazon Partners With AI Shopping Agent Instinct: Could Meta's Muse Be Next? - inkl",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUx4Z1R2MnUwVDYwcVhRcklTaTllT0dGNUlSMUppdURZLW5jbG5nakZpNUpYbFp0Y29RMFJTNE5jNWdkRldSSThlYU01Wk43Skd2bTNLUzVvVUoyQkhDS29wbWN1T0FtWGZ3NmtNaGMtUnItcmJSd1NVVjRzU0M0OXZ3Ul9DcUg1RHdmVXJkTzNaNUVBN1RiTkhLZk5YZmM?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Thu, 31 Dec 2026 17:20:00 GMT",
+      "summary": "Amazon Partners With AI Shopping Agent Instinct: Could Meta's Muse Be Next? &nbsp;&nbsp; inkl",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1798737600.0
+    },
     {
       "title": "How agentic commerce could shake out in 2027 - Modern Retail",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ094U29lX21WcnZBLVAyM2NfWUMtd25QSHhRTktsUjJCdURqeF9ZaXBtU19FOEM1ZFNQSEhMcnJ0My1TUldaQWp3TmdzYlZDQXYzSmdJYjFQRHhmdllVVWhfUGZfR2g1a3dna0hxODRXa010M1ZDam45OHhMRGxXUVo1SGE5cEM3Uk5Veg?oc=5",
@@ -46,17 +57,6 @@
       "published_ts": 1798663479.0
     },
     {
-      "title": "New York City asks whose side AI shopping agents are on - PPC Land",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE14MmktTHVqWjhtUF9UbXRoR2FFVzh1dEp3QUpxenVrLUlPMlZYanJ5LTVjckJid3d5amQwM2hteTRHdTZieEM5MXhNMW1SWW03aFZsM0xvbTFRRTllNDZqeWpUdERuZF9Nc1R2SS1zTThmSl90dGhLNFY4eS1oUQ?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Wed, 30 Dec 2026 11:18:14 GMT",
-      "summary": "New York City asks whose side AI shopping agents are on &nbsp;&nbsp; PPC Land",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1798629494.0
-    },
-    {
       "title": "The enterprise value shift: How the rise of agentic commerce is reframing the role of CX, marketing, and brand as proven growth drivers - Fortune",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR011MEZnYUJBcTQtZkd1aWVvNVoxNHZTMkd3eUdXRlFQUmZmWFJJUFhfOFFqM3FVVTJLVlNtYUszTnhEQzBocnpiU3VuaFVjeW5HNElaN3FBdDJEb0JFdVNHSWw5R05zc3hfU0VDVms0OXZ3QUNlbU5neUpLdGhaUVd3T1hvZzVHcmhWR3VDS1NfaDRueVRieFZGV1F1bDlUTlhxNjlxTUNvVUwtVUlZNTZZNDdTcTUxTWRQX2Q3dVFtVGM?oc=5",
       "source": "Google News: agentic commerce",
@@ -68,11 +68,11 @@
       "published_ts": 1798621680.0
     },
     {
-      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism - Bloomberg",
+      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa09OYUUzM09OZkRZX3k4bnB2N2J4UElEa21raVBnVTQzWVE4V0xHMVlQNS1kLUs5Q2R4N04wUF9SOVpyOGlzZk1QQXYzLWstS0FJcXRnaEk4SHVyNTBKT0hTQTRGdXBxUmFMR3ZuVDhWYXJSUW16N2RMc0MwSjVkTnJLYXlMSXhIOU1JckdISGt0cG9UdFVsT2k1VmlPRzljRHNkbzV2cDlvckI3dEZQSVJR?oc=5",
       "source": "Google News: Shopify",
       "published": "Tue, 29 Dec 2026 13:39:31 GMT",
-      "summary": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism &nbsp;&nbsp; Bloomberg",
+      "summary": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism &nbsp;&nbsp; Bloomberg.com",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -121,17 +121,6 @@
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1798196408.0
-    },
-    {
-      "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGZnQTBLVkFRZ05ELU1UaGNEZnJiM1hSV2UyekxfTnBrZVBhRHpQdXA2T0laMnZQWGVNWFctZUk0WVI4SjUzNzEyb0tOOWZZS1VtRXZKWEthQzE5YUsyX3ZMMmEtRk42cy1fUzN4b0dGa0tDODBteVZMNlkwdmVlWjh6WG8wYl9ULWlNWDZlX0RyazFjWU9ld1VvNl9jMUJPbFJ6R1hBdw?oc=5",
-      "source": "Google News: Shopify",
-      "published": "Thu, 24 Dec 2026 16:47:17 GMT",
-      "summary": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure &nbsp;&nbsp; Yahoo Finance",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1798130837.0
     },
     {
       "title": "Why Post-Purchase Intelligence Is Becoming the New Frontline of AI-Driven Retail - WWD",
@@ -277,17 +266,6 @@
       "published_ts": 1793343600.0
     },
     {
-      "title": "Who wins when AI does the shopping? New evidence on agentic commerce - McKinsey & Company",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWENYYThmT1lvWlNUT25udnNwSWNJLWtEaE42ZjdWalpQZWhhY25yQV92a0VqNW1rd1RaNDF5bW9PTERqYnVUb3Y3NkdwZWJ4bXdUQ2d4dm1zOTNTUkVBTTFqSHF0SmdrTENmUUdkQXJIMWRNT3Z6UU5uMTg2ZXJyTnRsRUo5b2VFWmRqVFJSenhERlpzbF92UDY2czRXdjZ4c2RYai1NRm8yYnNNeG1YZUhYUXNsZjVoNTFhOVRWbGJ4ZklYOWppOFJkeVZnYllLdEJjZlRZQklvOTBSRHc?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "summary": "Who wins when AI does the shopping? New evidence on agentic commerce &nbsp;&nbsp; McKinsey & Company",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1793170800.0
-    },
-    {
       "title": "Post-purchase intelligence platform Narvar announces the return of founder Amit Sharma as CEO - Retail Technology Innovation Hub",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT2RlbGNreXg5cmN5Y3c0b2JQOUtBNEYtNHRfb2hwY1B6ODE4eGNMakhGVXFRdlZ2WGtxVFROT2NzNm9ETkZGSFFxeWQ3QW1MOEFjVXFjMEFwNFpscjFXcHJwWFJZODFtelJGUm9JVHFmNHBVMzZlclc1RlhNYjBxRTlxdDZ5Z203d2ZPWmFRaDNNWWZOTmdVWmdrdE5UdWlpMUpBX01NUVg4MXJyUktYdG1kLXJwaGxXOVU3aUxpemVUQThDVWtzb2F4OUpKWUQ4T1JiQTdyWHZGYzVGWlE?oc=5",
       "source": "Google News: Narvar",
@@ -343,15 +321,26 @@
       "published_ts": 1768464000.0
     },
     {
-      "title": "Culture Kings warns customers personal information exposed in Yotpo cyberattack - 7NEWS",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTF9KQWVvaVg4VWItRjZSRDU5MVRuNXM4MnR1ZGRDMUlXYWtWV1NuUGJMZldGbEFHY2t1UTg2S19ESEt4em43TmpxRUlGN0lRdjhobmFLZGwyQ1RxNkRiQXFkUWhiQm9BdkZ6c3ZPVHZWejN4bGpyTlRidHc3RUVpbS1pajgyd0ZFWjhYUHBhOHE3VU5Bbm5RVUtvVnpuY0V6d3ZWUjdaTVkyUzBsQTNMRER3ZTAzM3dtbGVmTzk3SWdPeTZjQlFaMtIBzgFBVV95cUxQZ2MxcGtwNWx5OGtEc3lRbVgwZldUOThTRjBwTVR5d0M0UFB6YlFRV0l3ZkJRU0w2V24tTHV4M0FpbFpnUVNXRWxSa3RIX3JFWXZjaVlDckRlMHp2dWt5S3JFNDhnYTdMU2FjRTdYR1FrVGpYTHJwN3BkeGZtaDRjZHQ5UFJ3QmplTmh0WlBZMTZscXJCcXVJVnN1WnVMNmNrOEgyM1NxaXB3OWNfanBlcEZ3OHlVd3BTRjVjd0ZCbDhabi1oMUItbWh2VkpKdw?oc=5",
+      "title": "Yotpo breach shows who really holds your customers' data - https://newswire.co.nz/",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYVhITzUtZDdDcF9hT3lkUzZCNF9HYmx1Tlk5MkhWRnRPaUg3OVRQeDVUOWIydWlsdmluUmxHZk55cW5GemphUVhRWHhMa2lLNzNtNFV3XzNkUWZyYy1VaE1iWHMzSTVmNjBONjByOFhPQWVTaTJVNEJaRnlFTlFXUkVCS1ZIc2ZIaUQ2VmNVUE1IV2lUMnMyWXhFUlZGeHNEbzZWTQ?oc=5",
       "source": "Google News: Yotpo",
-      "published": "Wed, 30 Dec 2026 09:09:00 GMT",
-      "summary": "Culture Kings warns customers personal information exposed in Yotpo cyberattack &nbsp;&nbsp; 7NEWS",
+      "published": "Thu, 31 Dec 2026 19:37:57 GMT",
+      "summary": "Yotpo breach shows who really holds your customers' data &nbsp;&nbsp; https://newswire.co.nz/",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Yotpo",
-      "published_ts": 1798621740.0
+      "published_ts": 1798745877.0
+    },
+    {
+      "title": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack - 7NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0ZPdXJYb1dPWkQweXBYZlhPWnBfQTlfamY4ZmttLVZrb2MtLVRNVmdsbllaVEk1TVJhOHJHVUNTX1BMSXFCVG9wMXdNYlBjZFF2NXRVREk1b3hzWkFqRm5vanlRMFNJT1BteWxYRzBaZFlIS0FRd1JLVjVwNEJqNFBQdE8xR2NVcHk2U01FR1JMWTFXNm53MUp3bElvZUlENlVaSXd1cm1LMTFSTHNtTlR2clV1Ump1SmN3cmhnSG3SAcYBQVVfeXFMTV9mVHBwSGpFZDR1dVVkcFN4YXdURktLeENBNmJZUVAxVkRQTmpHZ0NSUHg1RWdhd3VqRTI0eGhqME5aa1JXNEhwN0pNN3hCZ0pJRFlLLVZDNzN5S3ZNcTlYV2pCUDhMTnpqVldNUEZzUGhJNGloYVVvYjhmUU9aSmZnVWkyTDE3ZTM5VXI2YXMtUDB0NmNuQVBZYTg2U0pIZnZ5bTQ1a0VUajNCdFhCcWQ1Y3l4MTdSTDg5b3lmN2F3cjU0cU53?oc=5",
+      "source": "Google News: Yotpo",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "summary": "Yotpo hack: Kmart latest Australian retailer exposed in global cyberattack &nbsp;&nbsp; 7NEWS",
+      "classification": "threat",
+      "confidence": "low",
+      "reasoning": "Mentions Yotpo",
+      "published_ts": 1797580800.0
     },
     {
       "title": "Yotpo data breach hits Australian major retailers. Here's what you should know - ABC News & Headlines – Australian Broadcasting Corporation",
@@ -359,17 +348,6 @@
       "source": "Google News: Yotpo",
       "published": "Wed, 16 Dec 2026 08:00:00 GMT",
       "summary": "Yotpo data breach hits Australian major retailers. Here's what you should know &nbsp;&nbsp; ABC News & Headlines – Australian Broadcasting Corporation",
-      "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Yotpo",
-      "published_ts": 1797408000.0
-    },
-    {
-      "title": "New Zealand retailers including Sleepstore, Kathmandu face breach of third-party app Yotpo - RNZ",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU2lYWmFJU29yTngwM2RTOGlkS3FHQzFtcHBJMGNSNTRwbFR6bFktTjk0dU9UdDFXQmNBTk81R0l2aEJaR1VxelZnTncxSldrZlRrYWkxbmxhRUdwX0Y3c0NyLW9jUHZzelVlMXNYZkFOeEJ5dU5BX05SeFFrWENMUU9kX2JvUzZfYVE0T3Y3UmxPMmkwalk3UDJCempnQUpsWXRMOHFaQmtuNDRoVVU3QnhEVnVfQzU1RENqYXdUUE0wZHp6X1BWRWFQV0w0dw?oc=5",
-      "source": "Google News: Yotpo",
-      "published": "Wed, 16 Dec 2026 08:00:00 GMT",
-      "summary": "New Zealand retailers including Sleepstore, Kathmandu face breach of third-party app Yotpo &nbsp;&nbsp; RNZ",
       "classification": "threat",
       "confidence": "low",
       "reasoning": "Mentions Yotpo",
@@ -453,6 +431,17 @@
       "published_ts": 1790146800.0
     },
     {
+      "title": "Klaviyo acquires Elias Torres’ Agency in full-circle reunion for tech founders - TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQa3FKSms3akw1WUlGRFFlSTYtX053UUtiUzBUUnJkUHQ0WkEwOVBwSHBFTWk0bFUycFZxVkJrNGhCUThtb1Z5d29ndUJXUnIxYlE0akcyYlZLZ05FTmVTLWQ5c2FWM3ZRRFRUVmVVSVBtUFJLdEo4NURJTlNoMDV6bThVUlI3YW80WWw0YmRvWjI1SUFzcEdEcnhOcWVYdEJ4MXdhUGIxb3pLejRCd3dtVEdR?oc=5",
+      "source": "Google News: Klaviyo",
+      "published": "Wed, 05 Aug 2026 07:00:00 GMT",
+      "summary": "Klaviyo acquires Elias Torres’ Agency in full-circle reunion for tech founders &nbsp;&nbsp; TechCrunch",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Klaviyo + acquires",
+      "published_ts": 1785913200.0
+    },
+    {
       "title": "Reward or threat? Omnisend offers quarterly raises for employees who use AI to drive business impact—and says those who don’t will get left behind - Fortune",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1hOVXJRczdUYnE3Y0xMWkVjR2UwbWFtY29DQTZWdDBBNElMcDVCeHg0YlRVRXZjM1U2bGJHTzZMaTRYTXR3OEJ6T0h5cFlFbTVrZTdpQktRbkxtVmJQVEJvRUx6bG1aTmU3bi1hSHFHTUJqbVJEVllEbWdHeXMtaGpUYkItNjZ4Z0g4OUJYNERsNjdnZmtZNVhQU2xfX1lhbV9icjJR?oc=5",
       "source": "Google News: Omnisend",
@@ -488,10 +477,10 @@
   ],
   "stats": {
     "total_fetched": 250,
-    "kept": 44,
-    "opportunities": 31,
-    "threats": 13,
+    "kept": 43,
+    "opportunities": 29,
+    "threats": 14,
     "classifier_mode": "keyword",
-    "runtime_seconds": 10.4
+    "runtime_seconds": 10.0
   }
 }
