@@ -1,17 +1,6 @@
 {
-  "updated": "2027-01-01T03:23:20.895604+00:00",
+  "updated": "2027-01-01T11:57:27.677798+00:00",
   "items": [
-    {
-      "title": "Ask HN: Good Alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "source": "Hacker News",
-      "published": "Thu, 31 Dec 2026 22:05:00 +0000",
-      "summary": "Comments",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: alternatives to",
-      "published_ts": 1798754700.0
-    },
     {
       "title": "Amazon Partners With AI Shopping Agent Instinct: Could Meta's Muse Be Next? - inkl",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUx4Z1R2MnUwVDYwcVhRcklTaTllT0dGNUlSMUppdURZLW5jbG5nakZpNUpYbFp0Y29RMFJTNE5jNWdkRldSSThlYU01Wk43Skd2bTNLUzVvVUoyQkhDS29wbWN1T0FtWGZ3NmtNaGMtUnItcmJSd1NVVjRzU0M0OXZ3Ul9DcUg1RHdmVXJkTzNaNUVBN1RiTkhLZk5YZmM?oc=5",
@@ -79,11 +68,11 @@
       "published_ts": 1798621680.0
     },
     {
-      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism - Bloomberg",
+      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa09OYUUzM09OZkRZX3k4bnB2N2J4UElEa21raVBnVTQzWVE4V0xHMVlQNS1kLUs5Q2R4N04wUF9SOVpyOGlzZk1QQXYzLWstS0FJcXRnaEk4SHVyNTBKT0hTQTRGdXBxUmFMR3ZuVDhWYXJSUW16N2RMc0MwSjVkTnJLYXlMSXhIOU1JckdISGt0cG9UdFVsT2k1VmlPRzljRHNkbzV2cDlvckI3dEZQSVJR?oc=5",
       "source": "Google News: Shopify",
       "published": "Tue, 29 Dec 2026 13:39:31 GMT",
-      "summary": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism &nbsp;&nbsp; Bloomberg",
+      "summary": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism &nbsp;&nbsp; Bloomberg.com",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -123,6 +112,17 @@
       "published_ts": 1798434000.0
     },
     {
+      "title": "Amazon opens door to AI shopping assistants despite ad revenue threat - Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Fri, 25 Dec 2026 11:00:08 GMT",
+      "summary": "Amazon opens door to AI shopping assistants despite ad revenue threat &nbsp;&nbsp; Financial Times",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1798196408.0
+    },
+    {
       "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGZnQTBLVkFRZ05ELU1UaGNEZnJiM1hSV2UyekxfTnBrZVBhRHpQdXA2T0laMnZQWGVNWFctZUk0WVI4SjUzNzEyb0tOOWZZS1VtRXZKWEthQzE5YUsyX3ZMMmEtRk42cy1fUzN4b0dGa0tDODBteVZMNlkwdmVlWjh6WG8wYl9ULWlNWDZlX0RyazFjWU9ld1VvNl9jMUJPbFJ6R1hBdw?oc=5",
       "source": "Google News: Shopify",
@@ -154,17 +154,6 @@
       "confidence": "medium",
       "reasoning": "Matched: post-purchase",
       "published_ts": 1797926400.0
-    },
-    {
-      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45a05qLWViQU5jLVNZbVJudlZ0VUlXWThrd0lYVjZrZzlSZHlYVzNZazRXazZNamhRR0pmNEtQWkV1dlpLeVJHX3NJLUJpa2F1SFpXMUlwZEJUR1p2RWdSSWNrMDRSazBDdEF3NTFn0gFzQVVfeXFMTWx2OGM5Nk8xSXZpaEJ5dlBmUDJXeFhDQkN0QTNvczNLd0U0REpHdDJEZnJ5MmJZVnJEZFRnR243WlRoY1BnOWlld1FxQ3JEWlg5RVo3dGdXbUZGYWxPUF9nNlRKS0dOUE1xSFNXYldpc0xUUQ?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
-      "summary": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents &nbsp;&nbsp; CNBC",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1797840000.0
     },
     {
       "title": "New Ecommerce Tools: December 16, 2026",
@@ -200,15 +189,15 @@
       "published_ts": 1796803200.0
     },
     {
-      "title": "Agentic Commerce Creates A New Reality For Banks & Payments Providers - Forbes",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnl3XzB4WnNhWExOOXBWVk5XZzQtaHViWG1jVnlxSHVCOE5CdmFmLVNtQ1hpSW9IWmh2UEZVeW40MmJWbnBVZjAyMVRraVlXNmVwcUw5Zi12NmwxMDR2ZV93cVlYSlg0VFpiTnFOaVFlaXQ5SVFKQ3JOTExvVzltWFhZMl90NnlILWVxTTJUa2hXcFhmQ281RjNQNVBaYkY5XzI4Sng0YU5UZTgwZzIyYzNPaXpnbk0ySzdiSzBHUQ?oc=5",
+      "title": "Agentic Commerce Runs On Trust - Cybercrime Magazine",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00WjVBTmo0dmhzMGJQUlFFR25rMVkwVWRSMGtQYXFBZVh1S1NHYW5RaGNQV2NZRDZqNDg1T1ZMUU00UTJXRXFUZWo1dnFXdHNMLVVYSDBGYVJfOFZ6a0J4ZmFjdnRsQnlDckJ0Si1MMUFBUHc?oc=5",
       "source": "Google News: agentic commerce",
-      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "summary": "Agentic Commerce Creates A New Reality For Banks & Payments Providers &nbsp;&nbsp; Forbes",
+      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "summary": "Agentic Commerce Runs On Trust &nbsp;&nbsp; Cybercrime Magazine",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
-      "published_ts": 1796716800.0
+      "published_ts": 1796803200.0
     },
     {
       "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud - CNBC",
@@ -488,10 +477,10 @@
   ],
   "stats": {
     "total_fetched": 250,
-    "kept": 44,
-    "opportunities": 29,
+    "kept": 43,
+    "opportunities": 28,
     "threats": 15,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.6
+    "runtime_seconds": 9.7
   }
 }
