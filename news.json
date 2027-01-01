@@ -1,6 +1,17 @@
 {
-  "updated": "2027-01-01T11:57:27.677798+00:00",
+  "updated": "2027-01-01T19:22:25.780123+00:00",
   "items": [
+    {
+      "title": "Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "source": "Hacker News",
+      "published": "Fri, 01 Jan 2027 18:48:35 +0000",
+      "summary": "Comments",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: shutting down",
+      "published_ts": 1798829315.0
+    },
     {
       "title": "Amazon Partners With AI Shopping Agent Instinct: Could Meta's Muse Be Next? - inkl",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUx4Z1R2MnUwVDYwcVhRcklTaTllT0dGNUlSMUppdURZLW5jbG5nakZpNUpYbFp0Y29RMFJTNE5jNWdkRldSSThlYU01Wk43Skd2bTNLUzVvVUoyQkhDS29wbWN1T0FtWGZ3NmtNaGMtUnItcmJSd1NVVjRzU0M0OXZ3Ul9DcUg1RHdmVXJkTzNaNUVBN1RiTkhLZk5YZmM?oc=5",
@@ -99,6 +110,17 @@
       "confidence": "medium",
       "reasoning": "Matched: agentic commerce",
       "published_ts": 1798445700.0
+    },
+    {
+      "title": "AmEx’s Next Step for Agentic Commerce Is a Framework; Forter’s Agentic Verification Move - Digital Transactions",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb2M4VV9GTFQ1dW0xV2N6WlllUVMwUVpfRXVWbXo2SDRIUkhzR3o3ZHpIa0o1NXpmRjZOeWFieFdrVXdOZ2dvYmRWTkdLOHR6N0tacHNLeXNDSGRydE82V29DcHdMWGtNQ21RWVF6bHQ4MGxEN1E2ajQzN3FxLS1iNVZsNENqOFE4YW1EV216bHlEa3RTVWI3Vk9ua3RFaHhDS0d6LW5iTnkwZThZZFBqMXE0QXpHTVdsb1NYRS04MA?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Mon, 28 Dec 2026 08:00:00 GMT",
+      "summary": "AmEx’s Next Step for Agentic Commerce Is a Framework; Forter’s Agentic Verification Move &nbsp;&nbsp; Digital Transactions",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1798444800.0
     },
     {
       "title": "The Modern Retail Dictionary, 2026 edition: The real meaning behind the industry’s most overused buzzwords",
@@ -477,10 +499,10 @@
   ],
   "stats": {
     "total_fetched": 250,
-    "kept": 43,
-    "opportunities": 28,
+    "kept": 45,
+    "opportunities": 30,
     "threats": 15,
     "classifier_mode": "keyword",
-    "runtime_seconds": 9.7
+    "runtime_seconds": 10.3
   }
 }
