@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-31T22:24:37.324366+00:00",
+  "updated": "2027-01-01T03:23:20.895604+00:00",
   "items": [
+    {
+      "title": "Ask HN: Good Alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "source": "Hacker News",
+      "published": "Thu, 31 Dec 2026 22:05:00 +0000",
+      "summary": "Comments",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: alternatives to",
+      "published_ts": 1798754700.0
+    },
     {
       "title": "Amazon Partners With AI Shopping Agent Instinct: Could Meta's Muse Be Next? - inkl",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUx4Z1R2MnUwVDYwcVhRcklTaTllT0dGNUlSMUppdURZLW5jbG5nakZpNUpYbFp0Y29RMFJTNE5jNWdkRldSSThlYU01Wk43Skd2bTNLUzVvVUoyQkhDS29wbWN1T0FtWGZ3NmtNaGMtUnItcmJSd1NVVjRzU0M0OXZ3Ul9DcUg1RHdmVXJkTzNaNUVBN1RiTkhLZk5YZmM?oc=5",
@@ -68,11 +79,11 @@
       "published_ts": 1798621680.0
     },
     {
-      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism - Bloomberg.com",
+      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa09OYUUzM09OZkRZX3k4bnB2N2J4UElEa21raVBnVTQzWVE4V0xHMVlQNS1kLUs5Q2R4N04wUF9SOVpyOGlzZk1QQXYzLWstS0FJcXRnaEk4SHVyNTBKT0hTQTRGdXBxUmFMR3ZuVDhWYXJSUW16N2RMc0MwSjVkTnJLYXlMSXhIOU1JckdISGt0cG9UdFVsT2k1VmlPRzljRHNkbzV2cDlvckI3dEZQSVJR?oc=5",
       "source": "Google News: Shopify",
       "published": "Tue, 29 Dec 2026 13:39:31 GMT",
-      "summary": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism &nbsp;&nbsp; Bloomberg.com",
+      "summary": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism &nbsp;&nbsp; Bloomberg",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -112,15 +123,15 @@
       "published_ts": 1798434000.0
     },
     {
-      "title": "Amazon opens door to AI shopping assistants despite ad revenue threat - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY2V3dFVxalBoRlRNM3Faa1MtZ0NlRUNZMW1QaS10MGd2SDAxR3dHYTM5VGlPcFpyVEc0RkdVZFpGLVJ5dUN1dTR3MG9STkJmX25ndW56TkxYTDdzaWtFYUJILWRQcml2bDJKZldpaTh1T1dnQTB4VjNSM3RjWFc2enZ2MXc?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Fri, 25 Dec 2026 11:00:08 GMT",
-      "summary": "Amazon opens door to AI shopping assistants despite ad revenue threat &nbsp;&nbsp; Financial Times",
+      "title": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUGZnQTBLVkFRZ05ELU1UaGNEZnJiM1hSV2UyekxfTnBrZVBhRHpQdXA2T0laMnZQWGVNWFctZUk0WVI4SjUzNzEyb0tOOWZZS1VtRXZKWEthQzE5YUsyX3ZMMmEtRk42cy1fUzN4b0dGa0tDODBteVZMNlkwdmVlWjh6WG8wYl9ULWlNWDZlX0RyazFjWU9ld1VvNl9jMUJPbFJ6R1hBdw?oc=5",
+      "source": "Google News: Shopify",
+      "published": "Thu, 24 Dec 2026 16:47:17 GMT",
+      "summary": "Meta’s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure &nbsp;&nbsp; Yahoo Finance",
       "classification": "opportunity",
       "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1798196408.0
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1798130837.0
     },
     {
       "title": "Why Post-Purchase Intelligence Is Becoming the New Frontline of AI-Driven Retail - WWD",
@@ -189,17 +200,6 @@
       "published_ts": 1796803200.0
     },
     {
-      "title": "Agentic Commerce Runs On Trust - Cybercrime Magazine",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE00WjVBTmo0dmhzMGJQUlFFR25rMVkwVWRSMGtQYXFBZVh1S1NHYW5RaGNQV2NZRDZqNDg1T1ZMUU00UTJXRXFUZWo1dnFXdHNMLVVYSDBGYVJfOFZ6a0J4ZmFjdnRsQnlDckJ0Si1MMUFBUHc?oc=5",
-      "source": "Google News: agentic commerce",
-      "published": "Wed, 09 Dec 2026 08:00:00 GMT",
-      "summary": "Agentic Commerce Runs On Trust &nbsp;&nbsp; Cybercrime Magazine",
-      "classification": "opportunity",
-      "confidence": "medium",
-      "reasoning": "Matched: agentic commerce",
-      "published_ts": 1796803200.0
-    },
-    {
       "title": "Agentic Commerce Creates A New Reality For Banks & Payments Providers - Forbes",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnl3XzB4WnNhWExOOXBWVk5XZzQtaHViWG1jVnlxSHVCOE5CdmFmLVNtQ1hpSW9IWmh2UEZVeW40MmJWbnBVZjAyMVRraVlXNmVwcUw5Zi12NmwxMDR2ZV93cVlYSlg0VFpiTnFOaVFlaXQ5SVFKQ3JOTExvVzltWFhZMl90NnlILWVxTTJUa2hXcFhmQ281RjNQNVBaYkY5XzI4Sng0YU5UZTgwZzIyYzNPaXpnbk0ySzdiSzBHUQ?oc=5",
       "source": "Google News: agentic commerce",
@@ -211,22 +211,22 @@
       "published_ts": 1796716800.0
     },
     {
-      "title": "My AI shopping agent failed me on Black Friday - The Verge",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2FUZktoWXUxLWgyS1dBUENuTUl5MmN2aFZxcW9ZN3ZXQ1M0TUZlU1VIZW5QTFlUb3VFbzVZU21zQVVaM0c4S29ZQWFFLUc0Mkx6Rkh2amlCTG5lOGdub2lQLU5SSkw1Y3hfcDBlTVZXNERUbm5RLWZYcE5mUFE4dGJzTXhkT05qa3QxVXBQNS1QODFw?oc=5",
+      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81SWVicExUOUJTVEpMVHg2YmU1dUE4bENWTnh5aE9NR2RQX1hkZ3dqbTdpdkZhYjBPMjZaUHlKeUttSWdZbHcwRElJVGIyMGdqWTFFZ3RDaHJKSmNhYnNMcWFxNnRfQzN5SnZOQkRGcEprd9IBd0FVX3lxTE5PRG1LNDk3X19tamYyZkFKWGhOUXhac3Jwc2lZMVpfODBmUnBjZDZLY0JRbmlrWHJmVmViTkJINlFoUTRscHNXTndZdWotYmM3S3dqcnpXcWRGMS1zRzZLc1Rpa2RBY2syX2JmTEY4WjU5RF9PeWdv?oc=5",
       "source": "Google News: AI shopping agent",
       "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "summary": "My AI shopping agent failed me on Black Friday &nbsp;&nbsp; The Verge",
+      "summary": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud &nbsp;&nbsp; CNBC",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1796284800.0
     },
     {
-      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81SWVicExUOUJTVEpMVHg2YmU1dUE4bENWTnh5aE9NR2RQX1hkZ3dqbTdpdkZhYjBPMjZaUHlKeUttSWdZbHcwRElJVGIyMGdqWTFFZ3RDaHJKSmNhYnNMcWFxNnRfQzN5SnZOQkRGcEprd9IBd0FVX3lxTE5PRG1LNDk3X19tamYyZkFKWGhOUXhac3Jwc2lZMVpfODBmUnBjZDZLY0JRbmlrWHJmVmViTkJINlFoUTRscHNXTndZdWotYmM3S3dqcnpXcWRGMS1zRzZLc1Rpa2RBY2syX2JmTEY4WjU5RF9PeWdv?oc=5",
+      "title": "My AI shopping agent failed me on Black Friday - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ2FUZktoWXUxLWgyS1dBUENuTUl5MmN2aFZxcW9ZN3ZXQ1M0TUZlU1VIZW5QTFlUb3VFbzVZU21zQVVaM0c4S29ZQWFFLUc0Mkx6Rkh2amlCTG5lOGdub2lQLU5SSkw1Y3hfcDBlTVZXNERUbm5RLWZYcE5mUFE4dGJzTXhkT05qa3QxVXBQNS1QODFw?oc=5",
       "source": "Google News: AI shopping agent",
       "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "summary": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud &nbsp;&nbsp; CNBC",
+      "summary": "My AI shopping agent failed me on Black Friday &nbsp;&nbsp; The Verge",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -442,6 +442,17 @@
       "published_ts": 1785913200.0
     },
     {
+      "title": "Scooping the Loop returns to downtown Ripon - Ripon Commonwealth Press",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUDFwNUc0T0RQZWs3dzRTR1F0dTU0a2ZuQ3R2OWZ6M2cyNjd6STZZZGo3YVVBZVdWTl9Dc1Fzd2hIRHVua3ZieUcyWHlNeV91dmZ3WExVU1EtSzdHLVhNR0JhUTE3MTYwNDY1dFRYT2xHRmFwZUhzTlJfaERPNERCTm1fNTVtS1A4Wl83VTU0ckhiaWV5clBlOGR1bXdIY0ZZQkZNUUE0LVdhWDZxcHJXRTZ0SnVzMkgwUW9sMTc2RUxhZ3c?oc=5",
+      "source": "Google News: Loop Returns",
+      "published": "Thu, 30 Jul 2026 07:00:00 GMT",
+      "summary": "Scooping the Loop returns to downtown Ripon &nbsp;&nbsp; Ripon Commonwealth Press",
+      "classification": "threat",
+      "confidence": "medium",
+      "reasoning": "Loop Returns + ipo",
+      "published_ts": 1785394800.0
+    },
+    {
       "title": "Reward or threat? Omnisend offers quarterly raises for employees who use AI to drive business impact—and says those who don’t will get left behind - Fortune",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ1hOVXJRczdUYnE3Y0xMWkVjR2UwbWFtY29DQTZWdDBBNElMcDVCeHg0YlRVRXZjM1U2bGJHTzZMaTRYTXR3OEJ6T0h5cFlFbTVrZTdpQktRbkxtVmJQVEJvRUx6bG1aTmU3bi1hSHFHTUJqbVJEVllEbWdHeXMtaGpUYkItNjZ4Z0g4OUJYNERsNjdnZmtZNVhQU2xfX1lhbV9icjJR?oc=5",
       "source": "Google News: Omnisend",
@@ -477,10 +488,10 @@
   ],
   "stats": {
     "total_fetched": 250,
-    "kept": 43,
+    "kept": 44,
     "opportunities": 29,
-    "threats": 14,
+    "threats": 15,
     "classifier_mode": "keyword",
-    "runtime_seconds": 10.0
+    "runtime_seconds": 9.6
   }
 }
