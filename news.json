@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T19:22:25.780123+00:00",
+  "updated": "2027-01-02T00:58:38.727607+00:00",
   "items": [
     {
-      "title": "Travis CI shutting down by July 2027",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
       "url": "https://news.ycombinator.com/item?id=51150413",
       "source": "Hacker News",
       "published": "Fri, 01 Jan 2027 18:48:35 +0000",
@@ -13,11 +13,11 @@
       "published_ts": 1798829315.0
     },
     {
-      "title": "Amazon Partners With AI Shopping Agent Instinct: Could Meta's Muse Be Next? - inkl",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUx4Z1R2MnUwVDYwcVhRcklTaTllT0dGNUlSMUppdURZLW5jbG5nakZpNUpYbFp0Y29RMFJTNE5jNWdkRldSSThlYU01Wk43Skd2bTNLUzVvVUoyQkhDS29wbWN1T0FtWGZ3NmtNaGMtUnItcmJSd1NVVjRzU0M0OXZ3Ul9DcUg1RHdmVXJkTzNaNUVBN1RiTkhLZk5YZmM?oc=5",
+      "title": "Amazon Partners With AI Shopping Agent Instinct: Could Meta's Muse Be Next? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa0lFVTYySmxXVnkxcGh0OGxZVzUwT3E1QjhFTzZYQXM4U2VySEJDNGw1ZmJSQXRxRWVDVkd1eEtDT2YwQnRxQzFybEExMENnSXNoOUJZUlkwUG5aY1F5ZnoxdU5Lb0JwWk84WnFUWU1oVjBZWFJQb0MzeFdqMGVZaTJ3bG8xa000dE5CdnAtcU12ZThORzM2N1BTOURkdkdw?oc=5",
       "source": "Google News: AI shopping agent",
       "published": "Thu, 31 Dec 2026 17:20:00 GMT",
-      "summary": "Amazon Partners With AI Shopping Agent Instinct: Could Meta's Muse Be Next? &nbsp;&nbsp; inkl",
+      "summary": "Amazon Partners With AI Shopping Agent Instinct: Could Meta's Muse Be Next? &nbsp;&nbsp; Nasdaq",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -79,11 +79,11 @@
       "published_ts": 1798621680.0
     },
     {
-      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism - Bloomberg.com",
+      "title": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa09OYUUzM09OZkRZX3k4bnB2N2J4UElEa21raVBnVTQzWVE4V0xHMVlQNS1kLUs5Q2R4N04wUF9SOVpyOGlzZk1QQXYzLWstS0FJcXRnaEk4SHVyNTBKT0hTQTRGdXBxUmFMR3ZuVDhWYXJSUW16N2RMc0MwSjVkTnJLYXlMSXhIOU1JckdISGt0cG9UdFVsT2k1VmlPRzljRHNkbzV2cDlvckI3dEZQSVJR?oc=5",
       "source": "Google News: Shopify",
       "published": "Tue, 29 Dec 2026 13:39:31 GMT",
-      "summary": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism &nbsp;&nbsp; Bloomberg.com",
+      "summary": "Shopify Rebounds to Fresh Record High on AI Shopping Optimism &nbsp;&nbsp; Bloomberg",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -178,6 +178,17 @@
       "published_ts": 1797926400.0
     },
     {
+      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45a05qLWViQU5jLVNZbVJudlZ0VUlXWThrd0lYVjZrZzlSZHlYVzNZazRXazZNamhRR0pmNEtQWkV1dlpLeVJHX3NJLUJpa2F1SFpXMUlwZEJUR1p2RWdSSWNrMDRSazBDdEF3NTFn?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Mon, 21 Dec 2026 08:00:00 GMT",
+      "summary": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents &nbsp;&nbsp; CNBC",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1797840000.0
+    },
+    {
       "title": "New Ecommerce Tools: December 16, 2026",
       "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
       "source": "Practical Ecommerce",
@@ -222,15 +233,15 @@
       "published_ts": 1796803200.0
     },
     {
-      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud - CNBC",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81SWVicExUOUJTVEpMVHg2YmU1dUE4bENWTnh5aE9NR2RQX1hkZ3dqbTdpdkZhYjBPMjZaUHlKeUttSWdZbHcwRElJVGIyMGdqWTFFZ3RDaHJKSmNhYnNMcWFxNnRfQzN5SnZOQkRGcEprd9IBd0FVX3lxTE5PRG1LNDk3X19tamYyZkFKWGhOUXhac3Jwc2lZMVpfODBmUnBjZDZLY0JRbmlrWHJmVmViTkJINlFoUTRscHNXTndZdWotYmM3S3dqcnpXcWRGMS1zRzZLc1Rpa2RBY2syX2JmTEY4WjU5RF9PeWdv?oc=5",
-      "source": "Google News: AI shopping agent",
-      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
-      "summary": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud &nbsp;&nbsp; CNBC",
+      "title": "Agentic Commerce Creates A New Reality For Banks & Payments Providers - Forbes",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnl3XzB4WnNhWExOOXBWVk5XZzQtaHViWG1jVnlxSHVCOE5CdmFmLVNtQ1hpSW9IWmh2UEZVeW40MmJWbnBVZjAyMVRraVlXNmVwcUw5Zi12NmwxMDR2ZV93cVlYSlg0VFpiTnFOaVFlaXQ5SVFKQ3JOTExvVzltWFhZMl90NnlILWVxTTJUa2hXcFhmQ281RjNQNVBaYkY5XzI4Sng0YU5UZTgwZzIyYzNPaXpnbk0ySzdiSzBHUQ?oc=5",
+      "source": "Google News: agentic commerce",
+      "published": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "summary": "Agentic Commerce Creates A New Reality For Banks & Payments Providers &nbsp;&nbsp; Forbes",
       "classification": "opportunity",
       "confidence": "medium",
-      "reasoning": "Matched: ai shopping",
-      "published_ts": 1796284800.0
+      "reasoning": "Matched: agentic commerce",
+      "published_ts": 1796716800.0
     },
     {
       "title": "My AI shopping agent failed me on Black Friday - The Verge",
@@ -238,6 +249,17 @@
       "source": "Google News: AI shopping agent",
       "published": "Thu, 03 Dec 2026 08:00:00 GMT",
       "summary": "My AI shopping agent failed me on Black Friday &nbsp;&nbsp; The Verge",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: ai shopping",
+      "published_ts": 1796284800.0
+    },
+    {
+      "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE81SWVicExUOUJTVEpMVHg2YmU1dUE4bENWTnh5aE9NR2RQX1hkZ3dqbTdpdkZhYjBPMjZaUHlKeUttSWdZbHcwRElJVGIyMGdqWTFFZ3RDaHJKSmNhYnNMcWFxNnRfQzN5SnZOQkRGcEprd9IBd0FVX3lxTE5PRG1LNDk3X19tamYyZkFKWGhOUXhac3Jwc2lZMVpfODBmUnBjZDZLY0JRbmlrWHJmVmViTkJINlFoUTRscHNXTndZdWotYmM3S3dqcnpXcWRGMS1zRzZLc1Rpa2RBY2syX2JmTEY4WjU5RF9PeWdv?oc=5",
+      "source": "Google News: AI shopping agent",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "summary": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud &nbsp;&nbsp; CNBC",
       "classification": "opportunity",
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
@@ -253,6 +275,17 @@
       "confidence": "medium",
       "reasoning": "Matched: ai shopping",
       "published_ts": 1796025600.0
+    },
+    {
+      "title": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? - ClickPost",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JVTVMYkpjVHNQQjFQTG5kZ1ltQVZ6WDdDZ0M2N0xTVHJPWE03RmlJTUR3ZXZEai1SUTRHSkxjZzBGNkhEa1UxYTlTbi1XTkhicjQtYmc5MHpweXYtMkc2dl8wRjl0dw?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "summary": "Narvar vs AfterShip: Which Wins for Post-Purchase in 2026? &nbsp;&nbsp; ClickPost",
+      "classification": "opportunity",
+      "confidence": "medium",
+      "reasoning": "Matched: post-purchase",
+      "published_ts": 1795766400.0
     },
     {
       "title": "8 Best Post-Purchase Experience Platforms for US DTC Brands (2026) - ClickPost",
@@ -365,17 +398,6 @@
       "published_ts": 1797408000.0
     },
     {
-      "title": "Attentive MCP Launches on Snowflake Marketplace - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZGZsUW45cDF6LVROS19MVFpiaVcwNXRVWVdXNjVpWWVmS2V5RFZNa1pRWG5MV1ZOZDBJbm9RVm0zUWg3WGxIRTd6ZEVKMmRnSUl0UU5TZXE3VllYMldJRFF3RmdSVFdxM1BaUjRJdkd2NGszN0tqalJleWl1dFJ0SmpkaVdjcWZNUkVPd3pjc0FfeUo4ajJRSm1LdzRzc2VHNlFWYkFaTk1Fd1kx?oc=5",
-      "source": "Google News: Attentive",
-      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
-      "summary": "Attentive MCP Launches on Snowflake Marketplace &nbsp;&nbsp; Yahoo Finance",
-      "classification": "threat",
-      "confidence": "medium",
-      "reasoning": "Attentive + launches",
-      "published_ts": 1795420800.0
-    },
-    {
       "title": "Omnisend Launches Instagram-to-email Automation and Gamified Popups to Help Merchants Prepare for the Holiday Season - CustomerThink",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTjhaZjdSaVMyNVVxRFFPZXIwcDg4enVKUXF2NFkxYm9MMXBPUi1KN0xsSWNWSU1zSFROckE1ZW13Q3l6MXlSTmpfdTQ0dVltRHpicEVfNDZuSkRqX0FYbUNEV3A3X05uM00wNktkcVFJZnA1MERNT1FENkxTR21FcXBwM0FCUkc0aTd6TGVaUnNMbXlnRG1jT3RDZlNDZGQ3TV9tc2JrYjFPR2NSbDRtMnV0WjAxOVZuSHlfU0RuX2ZVUzNlblZfNGJzMFZja2JiYmVZd2ZrYnRYYUU?oc=5",
       "source": "Google News: Omnisend",
@@ -475,15 +497,15 @@
       "published_ts": 1780988400.0
     },
     {
-      "title": "New Omnisend Report Shows eCommerce Shift Toward High-Intent Engagement in 2025 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdXhybTFhVVdQS1ZZVnpwczlpQVAtRGJtRGxwRHVnVzAxY1lrRHBjM0JYNFJGOXlLQS1QVzJfM1pMUDY4S2xrS1MzeDdwMTlHejgxTl9EWUEza0JKaXRHRHpiZ212X2FQRzNjSlNCb2VHbVN3Z3JvOUZ2TVY5Tk16UklqU3llcXljSDQ0?oc=5",
-      "source": "Google News: Omnisend",
-      "published": "Thu, 29 Jan 2026 08:00:00 GMT",
-      "summary": "New Omnisend Report Shows eCommerce Shift Toward High-Intent Engagement in 2025 &nbsp;&nbsp; Yahoo Finance",
+      "title": "Narvar Introduces NAVI, an Agentic Assistant for Post-Purchase Automation - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZWxJbWNoQ2NMS1ozb1RVYXk0RW5wQUJfZzBPX2xXbWJ0TzZjMU9pbm1QaEt4MmVZYl9KemhXUDBrazRsNXNjdWFWdVlzbTY0cFhFZTFBV2tOdU1pN0c5NzdsOFVOV3dOY2hYX3VSYi1mZzRRYURvZXBPOWJLNk42bjZWRk1scVZuOW9tTGxaM0ZRUXpleC10eEJEZXk5VndjWWZubEF3ZlZ3UGhSRmgtcHFPeFpoelkyOHh6VVp2Um5ydVA1WDh3?oc=5",
+      "source": "Google News: Narvar",
+      "published": "Mon, 12 Jan 2026 08:00:00 GMT",
+      "summary": "Narvar Introduces NAVI, an Agentic Assistant for Post-Purchase Automation &nbsp;&nbsp; PR Newswire",
       "classification": "threat",
-      "confidence": "low",
-      "reasoning": "Mentions Omnisend",
-      "published_ts": 1769673600.0
+      "confidence": "medium",
+      "reasoning": "Narvar + introduces",
+      "published_ts": 1768204800.0
     },
     {
       "title": "Returns Tech Company Narvar Launches Pickup Service - Business Insider",
@@ -499,9 +521,9 @@
   ],
   "stats": {
     "total_fetched": 250,
-    "kept": 45,
-    "opportunities": 30,
-    "threats": 15,
+    "kept": 47,
+    "opportunities": 33,
+    "threats": 14,
     "classifier_mode": "keyword",
     "runtime_seconds": 10.3
   }
